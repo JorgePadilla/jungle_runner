@@ -35,7 +35,6 @@ class GameConfig {
   static const double obstacleWidth = 50;
   static const double logHeight = 50;
   static const double vineHeight = 40;
-  static const double gapWidth = 120;
   
   // Collectibles
   static const double coinSize = 20;
@@ -121,7 +120,7 @@ class GameConfig {
   static const int doubleCoinsPrice = 25000;
   
   static const Map<String, String> skinNames = {
-    'default': 'Ninja Frog',
+    'default': 'Jungle Frog',
     'golden': 'Virtual Guy',
     'dark': 'Mask Dude',
     'rainbow': 'Pink Man',

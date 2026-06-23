@@ -1,0 +1,611 @@
+06-23 02:52:40.850   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:40.879  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:RUNNING:9%[9%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:40.879  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:RUNNING:9%[9%]>
+06-23 02:52:40.879  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:RUNNING:9%[9%]>
+06-23 02:52:40.879  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:RUNNING:9%[9%]>
+06-23 02:52:40.879  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 3603915/36144128
+06-23 02:52:40.879  4460  4507 I Finsky:background: [61] DSC: reviveDownload(145)
+06-23 02:52:40.880  4460  4507 I Finsky:background: [61] DS: reviveDownload(request_id=145)
+06-23 02:52:40.883  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=8801327, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:38.628-04:00[America/New_York]])
+06-23 02:52:40.883  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 37715577 / 75042628 for 5 artifacts
+06-23 02:52:40.910  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:RUNNING:24%[24%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:40.910  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:RUNNING:24%[24%]>
+06-23 02:52:40.910  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:RUNNING:24%[24%]>
+06-23 02:52:40.910  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:RUNNING:24%[24%]>
+06-23 02:52:40.910  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 8801327/36144128
+06-23 02:52:40.910  4460  4496 I Finsky:background: [51] DSC: reviveDownload(145)
+06-23 02:52:40.911  4460  4496 I Finsky:background: [51] DS: reviveDownload(request_id=145)
+06-23 02:52:40.911  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=8801327, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:38.628-04:00[America/New_York]])
+06-23 02:52:40.912  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 37715577 / 75042628 for 5 artifacts
+06-23 02:52:40.929  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <148:RUNNING:67%[67%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:40.929  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <148:RUNNING:67%[67%]>
+06-23 02:52:40.929  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <148:RUNNING:67%[67%]>
+06-23 02:52:40.929  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <148:RUNNING:67%[67%]>
+06-23 02:52:40.929  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=148, group_id=com.google.android.gm.apk reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 20596559/30580809
+06-23 02:52:40.930  4460  4507 I Finsky:background: [61] DSC: reviveDownload(148)
+06-23 02:52:40.930  4460  4507 I Finsky:background: [61] DS: reviveDownload(request_id=148)
+06-23 02:52:40.931  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=148, files_to_download=[com.google.android.gm.apk(size:30580809)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=29671039, total_bytes=30580809, retry[count=1, next_retry=2026-06-23T02:52:40.561-04:00[America/New_York]])
+06-23 02:52:40.932  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 46790057 / 75042628 for 5 artifacts
+06-23 02:52:40.947  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <148:RUNNING:97%[97%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:40.948  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <148:RUNNING:97%[97%]>
+06-23 02:52:40.948  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <148:RUNNING:97%[97%]>
+06-23 02:52:40.948  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <148:RUNNING:97%[97%]>
+06-23 02:52:40.948  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=148, group_id=com.google.android.gm.apk reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 29671039/30580809
+06-23 02:52:40.949  4460  4496 I Finsky:background: [51] DSC: reviveDownload(148)
+06-23 02:52:40.949  4460  4496 I Finsky:background: [51] DS: reviveDownload(request_id=148)
+06-23 02:52:40.950  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=148, files_to_download=[com.google.android.gm.apk(size:30580809)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=29671039, total_bytes=30580809, retry[count=1, next_retry=2026-06-23T02:52:40.561-04:00[America/New_York]])
+06-23 02:52:40.953  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 46790057 / 75042628 for 5 artifacts
+06-23 02:52:40.954   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:41.118  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <148:RUNNING:100%[100%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:41.118  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <148:RUNNING:100%[100%]>
+06-23 02:52:41.118  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <148:RUNNING:100%[100%]>
+06-23 02:52:41.118  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <148:RUNNING:100%[100%]>
+06-23 02:52:41.118  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=148, group_id=com.google.android.gm.apk reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 30580809/30580809
+06-23 02:52:41.118  4460  4502 I Finsky:background: [56] DSC: reviveDownload(148)
+06-23 02:52:41.119  4460  4502 I Finsky:background: [56] DS: reviveDownload(request_id=148)
+06-23 02:52:41.122  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=148, files_to_download=[com.google.android.gm.apk(size:30580809)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=30580809, total_bytes=30580809, retry[count=1, next_retry=2026-06-23T02:52:40.561-04:00[America/New_York]])
+06-23 02:52:41.124  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 47699827 / 75042628 for 5 artifacts
+06-23 02:52:41.142  4460  5800 I Finsky:background: [125] DS: Decremented runningDownloadsCount to: 1
+06-23 02:52:41.142  4460  5800 I Finsky:background: [125] DS: Current runningDownloadsCount: 1, maxSimultaneousDownloads: 4
+06-23 02:52:41.143  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <148:SUCCEEDED> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:41.143  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <148:SUCCEEDED>
+06-23 02:52:41.144  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <148:SUCCEEDED>
+06-23 02:52:41.144  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <148:SUCCEEDED>
+06-23 02:52:41.145  4460  4496 I Finsky:background: [51] DSC: reviveDownload(148)
+06-23 02:52:41.146  4460  4507 I Finsky:background: [61] DS: reviveDownload(request_id=148)
+06-23 02:52:41.147  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=148, files_to_download=[com.google.android.gm.apk(size:30580809)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=succeeded, bytes_downloaded=30580809, total_bytes=30580809, retry[count=1, next_retry=2026-06-23T02:52:40.561-04:00[America/New_York]])
+06-23 02:52:41.147  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 47699827 / 75042628 for 5 artifacts
+06-23 02:52:41.148  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 47699827 / 75042628 for 5 artifacts
+06-23 02:52:41.160  4460  5590 I Finsky:background: [106] IQ: Notifying installation update. [Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT8M43.918S, attempt=0
+06-23 02:52:41.182  4322  4322 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING]
+06-23 02:52:41.183  4460  5590 I Finsky:background: [106] IQ: Notifying installation update. [Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT8M43.941S, attempt=0
+06-23 02:52:41.200  4322  4322 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING]
+06-23 02:52:42.164  4460  5800 I Finsky:background: [125] DS: DS: onRemove(request_id=148, files_to_download=[com.google.android.gm.apk(size:30580809)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=succeeded, bytes_downloaded=30580809, total_bytes=30580809, retry[count=1, next_retry=2026-06-23T02:52:40.561-04:00[America/New_York]])
+06-23 02:52:42.891  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:RUNNING:73%[73%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:42.891  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:RUNNING:73%[73%]>
+06-23 02:52:42.891  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:RUNNING:73%[73%]>
+06-23 02:52:42.891  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:RUNNING:73%[73%]>
+06-23 02:52:42.891  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 26707845/36144128
+06-23 02:52:42.892  4460  4507 I Finsky:background: [61] DSC: reviveDownload(145)
+06-23 02:52:42.892  4460  4502 I Finsky:background: [56] DSC: reviveDownload(145)
+06-23 02:52:42.892  4460  4507 I Finsky:background: [61] DS: reviveDownload(request_id=145)
+06-23 02:52:42.893  4460  4502 I Finsky:background: [56] DS: reviveDownload(request_id=145)
+06-23 02:52:42.893  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=26707845, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:38.628-04:00[America/New_York]])
+06-23 02:52:42.893  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=26707845, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:38.628-04:00[America/New_York]])
+06-23 02:52:42.894  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 65606345 / 75042628 for 5 artifacts
+06-23 02:52:42.895  4460  4460 I Finsky:background: [2] Updated time lastBroadcast=2026-06-23T06:52:40.581Z current=2026-06-23T06:52:42.895Z
+06-23 02:52:42.899  4460  5590 I Finsky:background: [106] IQ: Notifying installation update. [Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT8M45.657S, attempt=0
+06-23 02:52:42.920  4322  4322 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING]
+06-23 02:52:43.667   435  4228 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 25054464
+06-23 02:52:43.667   435  4228 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+06-23 02:52:43.667   435 10496 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+06-23 02:52:44.674 10501 10501 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 02:52:44.674 10501 10501 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 02:52:44.675 10501 10501 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 02:52:44.678   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:44.678   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:44.678   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:44.890 10503 10503 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 02:52:44.893 10503 10503 I AndroidRuntime: Using default boot image
+06-23 02:52:44.893 10503 10503 I AndroidRuntime: Leaving lock profiling enabled
+06-23 02:52:44.926 10503 10503 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 02:52:44.930 10503 10503 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:52:44.931 10503 10503 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:52:44.932 10503 10503 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:52:44.934 10503 10503 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 02:52:44.934 10503 10503 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 02:52:44.946 10503 10503 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 02:52:44.947 10503 10503 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 02:52:44.951 10503 10503 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 02:52:44.951 10503 10503 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 02:52:44.952 10503 10503 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 02:52:44.952 10503 10503 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 02:52:44.952 10503 10503 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:52:44.952 10503 10503 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:52:44.953 10503 10503 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 02:52:44.953 10503 10503 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 02:52:44.953 10503 10503 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 02:52:44.953 10503 10503 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 02:52:44.955 10503 10503 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 02:52:44.960   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.960   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.960   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.961   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.961   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.961   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.961   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.961   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.963   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.963   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.963   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.965   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.966   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.966   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.966   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.966   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.966   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.966   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.966   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.966   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:44.967   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:45.068   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:45.990 10503 10503 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@10f03; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(1088, 189 - 1088, 189); boundsInWindow: Rect(1088, 189 - 1088, 189); packageName: com.google.android.contacts; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.contacts:id/ring_wrapper; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:45.992 10503 10503 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@fc3e; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(1079, 252 - 1079, 252); boundsInWindow: Rect(1079, 252 - 1079, 252); packageName: com.google.android.contacts; className: android.support.v7.widget.LinearLayoutCompat; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.contacts:id/more_options; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:46.017   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:46.028  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:RUNNING:99%[99%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:46.028  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:RUNNING:99%[99%]>
+06-23 02:52:46.028  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:RUNNING:99%[99%]>
+06-23 02:52:46.028  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:RUNNING:99%[99%]>
+06-23 02:52:46.028  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 35924468/36144128
+06-23 02:52:46.028  4460  4502 I Finsky:background: [56] DSC: reviveDownload(145)
+06-23 02:52:46.029  4460  4502 I Finsky:background: [56] DS: reviveDownload(request_id=145)
+06-23 02:52:46.033  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=35924468, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:38.628-04:00[America/New_York]])
+06-23 02:52:46.035  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 74822968 / 75042628 for 5 artifacts
+06-23 02:52:46.036  4460  4460 I Finsky:background: [2] Updated time lastBroadcast=2026-06-23T06:52:42.895Z current=2026-06-23T06:52:46.036Z
+06-23 02:52:46.046  4460  5590 I Finsky:background: [106] IQ: Notifying installation update. [Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT8M48.804S, attempt=0
+06-23 02:52:46.060  4322  4322 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING]
+06-23 02:52:46.072 10503 10503 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1085a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(264, 2604 - 673, 2676); boundsInWindow: Rect(264, 2604 - 673, 2676); packageName: com.google.android.contacts; className: android.widget.TextView; text: Abog Daniel Flores; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null]; isTextSelectable: false
+06-23 02:52:46.086 10503 10503 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1294a; boundsInParent: Rect(0, 0 - 1280, 0); boundsInScreen: Rect(0, 2592 - 1280, 2592); boundsInWindow: Rect(0, 2592 - 1280, 2592); packageName: com.google.android.contacts; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.contacts:id/prompt_parent_sheet; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:46.091 10503 10503 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1655a; boundsInParent: Rect(0, 0 - 168, 96); boundsInScreen: Rect(606, 2610 - 674, 2706); boundsInWindow: Rect(606, 2610 - 674, 2706); packageName: com.google.android.contacts; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.contacts:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:46.095 10503 10503 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@18723; boundsInParent: Rect(0, 0 - 168, 96); boundsInScreen: Rect(1033, 2610 - 1101, 2706); boundsInWindow: Rect(1033, 2610 - 1101, 2706); packageName: com.google.android.contacts; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.contacts:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:46.102   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.102   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.102   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.102   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.102 10503 10517 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:52:46.102 10503 10512 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:52:46.102 10503 10516 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:52:46.102 10503 10513 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:52:46.103 10503 10503 D AndroidRuntime: Shutting down VM
+06-23 02:52:46.103   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.103   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.103   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.103   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.107   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.107   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.108   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.108   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:46.118   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:46.219   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:48.369  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:RUNNING:99%[99%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:48.369  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:RUNNING:99%[99%]>
+06-23 02:52:48.369  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:RUNNING:99%[99%]>
+06-23 02:52:48.369  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:RUNNING:99%[99%]>
+06-23 02:52:48.369  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 35925693/36144128
+06-23 02:52:48.370  4460  4496 I Finsky:background: [51] DSC: reviveDownload(145)
+06-23 02:52:48.370  4460  4496 I Finsky:background: [51] DS: reviveDownload(request_id=145)
+06-23 02:52:48.371  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=35925693, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:38.628-04:00[America/New_York]])
+06-23 02:52:48.372  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 74824193 / 75042628 for 5 artifacts
+06-23 02:52:48.375  4460  4460 I Finsky:background: [2] Updated time lastBroadcast=2026-06-23T06:52:46.036Z current=2026-06-23T06:52:48.375Z
+06-23 02:52:48.378  4460  5590 I Finsky:background: [106] IQ: Notifying installation update. [Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT8M51.136S, attempt=0
+06-23 02:52:48.389  4322  4322 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING]
+06-23 02:52:49.709  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:52:49.711  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:52:49.719  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-23 02:52:49.721  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-23 02:52:50.451  4460  7424 E Finsky:background: [182] CronetDownloader: onFailed
+06-23 02:52:50.451  4460  7424 E Finsky:background: org.chromium.net.impl.AndroidQuicExceptionWrapper: Exception in CronetUrlRequest: net::ERR_QUIC_PROTOCOL_ERROR, ErrorCode=10, InternalErrorCode=-356, Retryable=false, QuicDetailedErrorCode=85, Source=1
+06-23 02:52:50.451  4460  7424 E Finsky:background: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-23 02:52:50.451  4460  7424 E Finsky:background: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-23 02:52:50.451  4460  7424 E Finsky:background: 	at java.lang.Thread.run(Thread.java:1572)
+06-23 02:52:50.451  4460  7424 E Finsky:background: Caused by: android.net.http.QuicExceptionWrapper: Exception in CronetUrlRequest: net::ERR_QUIC_PROTOCOL_ERROR, ErrorCode=10, InternalErrorCode=-356, Retryable=false, QuicDetailedErrorCode=85, Source=1
+06-23 02:52:50.451  4460  7424 E Finsky:background: 	at android.net.http.CronetExceptionTranslationUtils.translateException(CronetExceptionTranslationUtils.java:41)
+06-23 02:52:50.451  4460  7424 E Finsky:background: Caused by: android.net.http.internal.org.chromium.net.impl.QuicExceptionImpl: Exception in CronetUrlRequest: net::ERR_QUIC_PROTOCOL_ERROR, ErrorCode=10, InternalErrorCode=-356, Retryable=false, QuicDetailedErrorCode=85, Source=1
+06-23 02:52:50.451  4460  7424 E Finsky:background: 	at android.net.http.internal.org.chromium.net.impl.CronetUrlRequest.onError(CronetUrlRequest.java:798)
+06-23 02:52:50.452  4460  7424 I Finsky:background: [182] DS: Decremented runningDownloadsCount to: 0
+06-23 02:52:50.452  4460  7424 I Finsky:background: [182] DS: Current runningDownloadsCount: 0, maxSimultaneousDownloads: 4
+06-23 02:52:50.454  4460  5800 E Finsky:background: [125] DS::CD: Retrying download <145:RUNNING:9%[9%]> after 6000 millis. Already tried 1 times.
+06-23 02:52:50.454  4460  5800 E Finsky:background: com.google.android.finsky.downloadservicecommon.DownloadServiceException: Download Service Error: HTTP_DATA_ERROR (5)
+06-23 02:52:50.454  4460  5800 E Finsky:background: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-23 02:52:50.454  4460  5800 E Finsky:background: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-23 02:52:50.454  4460  5800 E Finsky:background: 	at java.lang.Thread.run(Thread.java:1572)
+06-23 02:52:50.454  4460  5800 E Finsky:background: Caused by: org.chromium.net.impl.AndroidQuicExceptionWrapper: Exception in CronetUrlRequest: net::ERR_QUIC_PROTOCOL_ERROR, ErrorCode=10, InternalErrorCode=-356, Retryable=false, QuicDetailedErrorCode=85, Source=1
+06-23 02:52:50.454  4460  5800 E Finsky:background: Caused by: android.net.http.QuicExceptionWrapper: Exception in CronetUrlRequest: net::ERR_QUIC_PROTOCOL_ERROR, ErrorCode=10, InternalErrorCode=-356, Retryable=false, QuicDetailedErrorCode=85, Source=1
+06-23 02:52:50.454  4460  5800 E Finsky:background: 	at android.net.http.CronetExceptionTranslationUtils.translateException(CronetExceptionTranslationUtils.java:41)
+06-23 02:52:50.454  4460  5800 E Finsky:background: Caused by: android.net.http.internal.org.chromium.net.impl.QuicExceptionImpl: Exception in CronetUrlRequest: net::ERR_QUIC_PROTOCOL_ERROR, ErrorCode=10, InternalErrorCode=-356, Retryable=false, QuicDetailedErrorCode=85, Source=1
+06-23 02:52:50.454  4460  5800 E Finsky:background: 	at android.net.http.internal.org.chromium.net.impl.CronetUrlRequest.onError(CronetUrlRequest.java:798)
+06-23 02:52:50.454  4460  5800 I Finsky:background: [125] DS: Queuing download (request id: 145) for retry
+06-23 02:52:50.462  4460  5800 I Finsky:background: [125] DS::ISM: Scheduling download retry; job latency: PT5.992S
+06-23 02:52:50.463  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:QUEUED with WAITING_FOR_RETRY:99%[99%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:50.463  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:QUEUED with WAITING_FOR_RETRY:99%[99%]>
+06-23 02:52:50.463  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:QUEUED with WAITING_FOR_RETRY:99%[99%]>
+06-23 02:52:50.463  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:QUEUED with WAITING_FOR_RETRY:99%[99%]>
+06-23 02:52:50.463  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_PENDING, legacy_status_code=194, size: 35925693/36144128
+06-23 02:52:50.463  4460  5800 I Finsky:background: [125] DS::IDC: All invisible downloads are finished.
+06-23 02:52:50.463  4460  5800 I Finsky:background: [125] DS::ISM: Stopping invisible download job
+06-23 02:52:50.464  4460  4502 I Finsky:background: [56] DSC: reviveDownload(145)
+06-23 02:52:50.464  4460  4507 I Finsky:background: [61] DS: reviveDownload(request_id=145)
+06-23 02:52:50.465  4460  5800 I Finsky:background: [125] DS::ISM: Scheduling download retry; job latency: PT5.99S
+06-23 02:52:50.474  4460  4460 I Finsky:background: [2] DS::IDC: has 0 invisibleDownloads
+06-23 02:52:50.505  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=queued[3], bytes_downloaded=35925693, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:56.454-04:00[America/New_York]])
+06-23 02:52:50.506  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 74824193 / 75042628 for 5 artifacts
+06-23 02:52:50.506  4460  4460 I Finsky:background: [2] Updated time lastBroadcast=2026-06-23T06:52:48.375Z current=2026-06-23T06:52:50.506Z
+06-23 02:52:50.509  4460  5590 I Finsky:background: [106] IQ: Notifying installation update. [Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT8M53.267S, attempt=0
+06-23 02:52:50.515  4322  4322 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING]
+06-23 02:52:51.586   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:52.034 10527 10527 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 02:52:52.034 10527 10527 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 02:52:52.034 10527 10527 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 02:52:52.037   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:52.037   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:52.037   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:52.315 10529 10529 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 02:52:52.317 10529 10529 I AndroidRuntime: Using default boot image
+06-23 02:52:52.317 10529 10529 I AndroidRuntime: Leaving lock profiling enabled
+06-23 02:52:52.353 10529 10529 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 02:52:52.358 10529 10529 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:52:52.359 10529 10529 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:52:52.360 10529 10529 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:52:52.361 10529 10529 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 02:52:52.362 10529 10529 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 02:52:52.374 10529 10529 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 02:52:52.374 10529 10529 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 02:52:52.379 10529 10529 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 02:52:52.380 10529 10529 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 02:52:52.380 10529 10529 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 02:52:52.380 10529 10529 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 02:52:52.380 10529 10529 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:52:52.380 10529 10529 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:52:52.381 10529 10529 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 02:52:52.381 10529 10529 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 02:52:52.381 10529 10529 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 02:52:52.381 10529 10529 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 02:52:52.383 10529 10529 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.387   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.393   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.393   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.393   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:52.400   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:52.500   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:53.400 10529 10529 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@10f0a; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(1088, 189 - 1088, 189); boundsInWindow: Rect(1088, 189 - 1088, 189); packageName: com.google.android.contacts; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.contacts:id/ring_wrapper; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:53.401 10529 10529 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@fc45; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(1079, 252 - 1079, 252); boundsInWindow: Rect(1079, 252 - 1079, 252); packageName: com.google.android.contacts; className: android.support.v7.widget.LinearLayoutCompat; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.contacts:id/more_options; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:53.401   650   758 E system_server: Failed to read dmabuf fd references
+06-23 02:52:53.417 10529 10529 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@10861; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(264, 2604 - 673, 2676); boundsInWindow: Rect(264, 2604 - 673, 2676); packageName: com.google.android.contacts; className: android.widget.TextView; text: Abog Daniel Flores; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_SELECTION - null]; isTextSelectable: false
+06-23 02:52:53.422 10529 10529 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@12951; boundsInParent: Rect(0, 0 - 1280, 0); boundsInScreen: Rect(0, 2592 - 1280, 2592); boundsInWindow: Rect(0, 2592 - 1280, 2592); packageName: com.google.android.contacts; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.contacts:id/prompt_parent_sheet; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:53.424 10529 10529 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@16561; boundsInParent: Rect(0, 0 - 168, 96); boundsInScreen: Rect(606, 2610 - 674, 2706); boundsInWindow: Rect(606, 2610 - 674, 2706); packageName: com.google.android.contacts; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.contacts:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:53.425 10529 10529 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1872a; boundsInParent: Rect(0, 0 - 168, 96); boundsInScreen: Rect(1033, 2610 - 1101, 2706); boundsInWindow: Rect(1033, 2610 - 1101, 2706); packageName: com.google.android.contacts; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.contacts:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:53.429   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.430   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.430   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.430   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.430   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.430   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.431 10529 10538 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:52:53.431 10529 10539 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:52:53.431   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.432 10529 10542 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:52:53.432 10529 10529 D AndroidRuntime: Shutting down VM
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.433   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:53.449   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:53.551   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.368   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.378  1065  1065 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+06-23 02:52:54.430   914   931 V WindowManagerShell: onTransitionReady(transaction=2791728747314)
+06-23 02:52:54.431   914   976 V WindowManagerShell: onTransitionReady (#81) android.os.BinderProxy@cf2f99e: {id=81 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+06-23 02:52:54.431   914   976 V WindowManagerShell:         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{63adef5}#53)/@0x44ac95 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}
+06-23 02:52:54.432   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.436   914   976 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=81 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=CLOSE f=NONE leash=Surface(name=Task=15#426)/@0x9b69c7f sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1 winMode=1 userId=0},{m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1#34)/@0xfa9844c sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1 winMode=1 userId=0},{m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{63adef5}#53)/@0x44ac95 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}]}
+06-23 02:52:54.436   914   976 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@849f911 windowingMode=undefined isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5886a76, appThread = android.app.IApplicationThread$Stub$Proxy@8c97877, debugName = overlayBackTransition, filter = {types=[] flags=0x0 notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@849f911 windowingMode=undefined isCrossDisplayMove=false}]} }}
+06-23 02:52:54.436   914   976 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@386bce4, appThread = android.app.IApplicationThread$Stub$Proxy@a44154d, debugName = LauncherToDream, filter = {types=[] flags=0x0 notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false}]} }}
+06-23 02:52:54.436   914   976 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x0 checks=[{atype=standard independent=false modes=[CHANGE] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=true}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@408b802, appThread = android.app.IApplicationThread$Stub$Proxy@3532513, debugName = QuickstepDisplayMove, filter = {types=[] flags=0x0 notFlags=0x0 checks=[{atype=standard independent=false modes=[CHANGE] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=true}]} }}
+06-23 02:52:54.436   914   976 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f64c350, appThread = android.app.IApplicationThread$Stub$Proxy@149b949, debugName = QuickstepLaunchHome, filter = {types=[] flags=0x0 notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined isCrossDisplayMove=false}]} }}
+06-23 02:52:54.436   914   976 D RemoteTransitionHandler: Found filterPair{{types=[] flags=0x0 notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f64c350, appThread = android.app.IApplicationThread$Stub$Proxy@149b949, debugName = QuickstepLaunchHome, filter = {types=[] flags=0x0 notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined isCrossDisplayMove=false}]} }}
+06-23 02:52:54.436   914   976 V WindowManagerShell:  Delegate animation for (#81) to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f64c350, appThread = android.app.IApplicationThread$Stub$Proxy@149b949, debugName = QuickstepLaunchHome, filter = {types=[] flags=0x0 notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined isCrossDisplayMove=false}]} }
+06-23 02:52:54.444   650   670 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] flags= 0 errorCallbackToken=null taskFragmentOrganizer=null }
+06-23 02:52:54.444   650   670 V WindowManager:         {m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{63adef5}#53)/@0x214b923 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}
+06-23 02:52:54.445  1065  1065 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.setCurrentAnimation(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:59)
+06-23 02:52:54.445  1065  1065 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:672)
+06-23 02:52:54.445  1065  1065 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:135)
+06-23 02:52:54.445  1065  1065 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:19)
+06-23 02:52:54.445  1065  1065 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:10)
+06-23 02:52:54.445  1065  1065 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:713)
+06-23 02:52:54.446  1065  1065 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+06-23 02:52:54.454   650   777 W InputChannel-JNI: Channel already disposed.
+06-23 02:52:54.460  9819  9819 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():326 Null input view, cannot update padding!
+06-23 02:52:54.463  1065  1065 I ImeTracker: com.google.android.apps.nexuslauncher:16620647: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+06-23 02:52:54.470   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.470   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.470   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.470   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.470   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.470   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.470   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.471   525   571 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:54.471   525   571 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:54.480   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.480   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.480   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.480   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.480   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.480   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.480   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.487  1065  1065 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+06-23 02:52:54.488   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.488   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.488   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.497   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.497   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.497   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.497   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.497   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.497   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.497   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.516   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.516   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.516   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.516   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.516   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.516   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.516   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.530   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.531   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.531   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.531   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.531   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.531   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.531   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.551   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.551   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.551   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.551   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.551   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.551   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.551   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.565   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.565   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.565   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.565   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.565   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.565   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.565   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.581   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.581   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.581   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.581   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.581   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.581   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.581   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.589   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.589   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.589   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.690   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.690   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.790   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.790   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.801   650   670 V WindowManager: Finish Transition (#81): created at 06-23 02:52:54.366 collect-started=0.022ms request-sent=0.079ms started=2.809ms ready=18.4ms sent=61.622ms commit=19.256ms finished=434.431ms
+06-23 02:52:54.808   914   976 V RecentTasksController: Added fullscreen task: 15
+06-23 02:52:54.808   914   976 V RecentTasksController: Added fullscreen task: 14
+06-23 02:52:54.809   650   888 I Surface : Creating surface for consumer ImageReader-1024x2284f1m1-650-3 with slotExpansion=1 for 64 slots
+06-23 02:52:54.811   650   888 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+06-23 02:52:54.820   650   888 E ConsumerBase: [ImageReader-1024x2284f1m1-650-3] abandonLocked: ConsumerBase is abandoned!
+06-23 02:52:54.867  1065  1065 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+06-23 02:52:54.891   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.891   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.992   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:54.992   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:55.093   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:55.093   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:55.211 10553 10553 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 02:52:55.212 10553 10553 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 02:52:55.212 10553 10553 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 02:52:55.214   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:55.214   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:55.214   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:55.214   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:55.986 10555 10555 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 02:52:55.988 10555 10555 I AndroidRuntime: Using default boot image
+06-23 02:52:55.988 10555 10555 I AndroidRuntime: Leaving lock profiling enabled
+06-23 02:52:56.018 10555 10555 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 02:52:56.024 10555 10555 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:52:56.025 10555 10555 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:52:56.025 10555 10555 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:52:56.026 10555 10555 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 02:52:56.027 10555 10555 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 02:52:56.039 10555 10555 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 02:52:56.039 10555 10555 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 02:52:56.043 10555 10555 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 02:52:56.043 10555 10555 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 02:52:56.044 10555 10555 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 02:52:56.044 10555 10555 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 02:52:56.044 10555 10555 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:52:56.044 10555 10555 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:52:56.044 10555 10555 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 02:52:56.044 10555 10555 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 02:52:56.044 10555 10555 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 02:52:56.044 10555 10555 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 02:52:56.046 10555 10555 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 02:52:56.050   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.050   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.050   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.050   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.050   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.050   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.051   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.054   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.055   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.055   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.055   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.055   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.055   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.056   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.058   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.058   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.058   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.058   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.058   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:56.067   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:56.067   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:56.168   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:56.168   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:56.458  4460  4460 I Finsky:background: [2] Running RetryDownloadJob
+06-23 02:52:56.466  4460  5800 I Finsky:background: [125] DS: downloadState filtering results: {33=false, 34=false, 35=false, 36=false, 37=false, 38=false, 39=false, 40=false, 41=false, 42=false, 43=false, 44=false, 45=false, 46=false, 47=false, 48=false, 49=false, 50=false, 51=false, 52=false, 53=false, 54=false, 55=false, 56=false, 57=false, 58=false, 59=false, 60=false, 61=false, 62=false, 63=false, 64=false, 65=false, 66=false, 67=false, 68=false, 69=false, 70=false, 71=false, 72=false, 73=false, 74=false, 75=false, 76=false, 77=false, 78=false, 79=false, 80=false, 81=false, 82=false, 83=false, 84=false, 85=false, 86=false, 87=false, 88=false, 89=false, 90=false, 91=false, 92=false, 93=false, 94=false, 95=false, 96=false, 97=false, 98=false, 99=false, 100=false, 101=false, 102=false, 103=false, 104=false, 105=false, 106=false, 107=false, 108=false, 109=false, 110=false, 111=false, 112=false, 113=false, 114=false, 115=false, 116=false, 117=false, 118=false, 119=false, 120=false, 121=false, 122=false, 123=false, 124=false, 125=false, 126=false, 127=false, 128=false, 129=false, 130=false, 131=false, 132=false, 133=false, 134=false, 135=false, 136=false, 137=false, 138=false, 139=false, 140=false, 141=false, 142=false, 143=false, 144=false, 145=true, 146=false, 147=false, 148=false}
+06-23 02:52:56.478  4460  5800 I Finsky:background: [125] DS: enqueue with parallel downloads (request_id=145,groupId=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg)
+06-23 02:52:56.478  4460  5800 I Finsky:background: [125] DS::CD: download(145)
+06-23 02:52:56.479  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:QUEUED with WAITING_FOR_START:99%[99%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:56.479  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:QUEUED with WAITING_FOR_START:99%[99%]>
+06-23 02:52:56.479  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:QUEUED with WAITING_FOR_START:99%[99%]>
+06-23 02:52:56.479  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:QUEUED with WAITING_FOR_START:99%[99%]>
+06-23 02:52:56.479  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_PENDING, legacy_status_code=190, size: 35925693/36144128
+06-23 02:52:56.479  4460  5800 I Finsky:background: [125] DS::ISM: Starting invisible download job
+06-23 02:52:56.480  4460  4507 I Finsky:background: [61] DSC: reviveDownload(145)
+06-23 02:52:56.484  4460  4507 I Finsky:background: [61] DS: reviveDownload(request_id=145)
+06-23 02:52:56.485  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=35925693, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:56.454-04:00[America/New_York]])
+06-23 02:52:56.485  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 74824193 / 75042628 for 5 artifacts
+06-23 02:52:56.486  4460  4460 I Finsky:background: [2] Updated time lastBroadcast=2026-06-23T06:52:50.506Z current=2026-06-23T06:52:56.486Z
+06-23 02:52:56.491  4460  5590 I Finsky:background: [106] IQ: Notifying installation update. [Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT8M59.249S, attempt=0
+06-23 02:52:56.491  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:RUNNING:99%[99%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:56.491  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:RUNNING:99%[99%]>
+06-23 02:52:56.491  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:RUNNING:99%[99%]>
+06-23 02:52:56.491  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:RUNNING:99%[99%]>
+06-23 02:52:56.491  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 35925693/36144128
+06-23 02:52:56.492  4460  5800 I Finsky:background: [125] DS: Current runningDownloadsCount: 0, maxSimultaneousDownloads: 4
+06-23 02:52:56.492  4460  5800 I Finsky:background: [125] DS: Incremented runningDownloadsCount to: 1
+06-23 02:52:56.492  4460  4496 I Finsky:background: [51] DSC: reviveDownload(145)
+06-23 02:52:56.492  4460  4496 I Finsky:background: [51] DS: reviveDownload(request_id=145)
+06-23 02:52:56.492  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=35925693, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:56.454-04:00[America/New_York]])
+06-23 02:52:56.494  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 74824193 / 75042628 for 5 artifacts
+06-23 02:52:56.503  4322  4322 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING]
+06-23 02:52:56.569  4460  7424 I Finsky:background: [182] CronetDownloader: onRedirectReceived
+06-23 02:52:56.614  4460  7424 I Finsky:background: [182] CronetDownloader: onRedirectReceived
+06-23 02:52:56.685  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:RUNNING:99%[99%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:56.685  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:RUNNING:99%[99%]>
+06-23 02:52:56.685  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:RUNNING:99%[99%]>
+06-23 02:52:56.685  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:RUNNING:99%[99%]>
+06-23 02:52:56.685  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 35925693/36144128
+06-23 02:52:56.686  4460  4507 I Finsky:background: [61] DSC: reviveDownload(145)
+06-23 02:52:56.686  4460  4507 I Finsky:background: [61] DS: reviveDownload(request_id=145)
+06-23 02:52:56.686  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=35931825, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:56.454-04:00[America/New_York]])
+06-23 02:52:56.687  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 74830325 / 75042628 for 5 artifacts
+06-23 02:52:56.693  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:RUNNING:99%[99%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:56.693  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:RUNNING:99%[99%]>
+06-23 02:52:56.693  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:RUNNING:99%[99%]>
+06-23 02:52:56.693  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:RUNNING:99%[99%]>
+06-23 02:52:56.693  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 35931825/36144128
+06-23 02:52:56.693  4460  4502 I Finsky:background: [56] DSC: reviveDownload(145)
+06-23 02:52:56.694  4460  4496 I Finsky:background: [51] DS: reviveDownload(request_id=145)
+06-23 02:52:56.695  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=35931825, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:56.454-04:00[America/New_York]])
+06-23 02:52:56.697  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 74830325 / 75042628 for 5 artifacts
+06-23 02:52:56.774  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:RUNNING:100%[100%]> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:56.774  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:RUNNING:100%[100%]>
+06-23 02:52:56.774  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:RUNNING:100%[100%]>
+06-23 02:52:56.774  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:RUNNING:100%[100%]>
+06-23 02:52:56.774  4460  5800 I Finsky:background: [125] RM: receive resource status onProgress download_request_id=145, group_id=config.arm64_v8a reason: auto_update isid: O7nzd226QyKfQPZJkNmFGg, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 36144128/36144128
+06-23 02:52:56.775  4460  4496 I Finsky:background: [51] DSC: reviveDownload(145)
+06-23 02:52:56.775  4460  4496 I Finsky:background: [51] DS: reviveDownload(request_id=145)
+06-23 02:52:56.775  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=succeeded, bytes_downloaded=36144128, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:56.454-04:00[America/New_York]])
+06-23 02:52:56.775  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 75042628 / 75042628 for 5 artifacts
+06-23 02:52:56.780  4460  5800 I Finsky:background: [125] DS: Decremented runningDownloadsCount to: 0
+06-23 02:52:56.780  4460  5800 I Finsky:background: [125] DS: Current runningDownloadsCount: 0, maxSimultaneousDownloads: 4
+06-23 02:52:56.780  4460  5800 I Finsky:background: [125] DSC::L: Update all listeners for download <145:SUCCEEDED> in group com.google.android.gm:O7nzd226QyKfQPZJkNmFGg
+06-23 02:52:56.780  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::rzy@ec7d913 for download <145:SUCCEEDED>
+06-23 02:52:56.780  4460  5800 I Finsky:background: [125] DSC::L: Updating listener ucj@6ed6750 for download <145:SUCCEEDED>
+06-23 02:52:56.780  4460  5800 I Finsky:background: [125] DSC::L: Updating listener DownloadServiceManagerListener::amrb@5e4c95a for download <145:SUCCEEDED>
+06-23 02:52:56.781  4460  5800 I Finsky:background: [125] DS::IDC: All invisible downloads are finished.
+06-23 02:52:56.781  4460  5800 I Finsky:background: [125] DS::ISM: Stopping invisible download job
+06-23 02:52:56.781  4460  4496 I Finsky:background: [51] DSC: reviveDownload(145)
+06-23 02:52:56.782  4460  4496 I Finsky:background: [51] DS: reviveDownload(request_id=145)
+06-23 02:52:56.783  4460  5800 I Finsky:background: [125] DS: DS: onReviveDownload(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=succeeded, bytes_downloaded=36144128, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:56.454-04:00[America/New_York]])
+06-23 02:52:56.784  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 75042628 / 75042628 for 5 artifacts
+06-23 02:52:56.784  4460  4460 I Finsky:background: [2] RF: Group=com.google.android.gm totalBytesDownloaded= 75042628 / 75042628 for 5 artifacts
+06-23 02:52:56.786  4460  5590 I Finsky:background: [106] IQ: Notifying installation update. [Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT8M59.544S, attempt=0
+06-23 02:52:56.793  4460  4460 I Finsky:background: [2] DS::IDC: has 0 invisibleDownloads
+06-23 02:52:56.800  4460  5590 I Finsky:background: [106] IQ: Notifying installation update. [Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=auto_update, tsc=PT8M59.558S, attempt=0
+06-23 02:52:56.812  4322  4322 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING]
+06-23 02:52:56.812  4322  4322 I Finsky  : [2] IQ::HLD: if pauseAppUpdates is called now, it must wait for these ongoing installs: [[Package:com.google.android.gm, isid:O7nzd226QyKfQPZJkNmFGg] state:DOWNLOADING]
+06-23 02:52:56.891  4460  5800 I Finsky:background: [125] DS: DS: onRemove(request_id=145, files_to_download=[config.arm64_v8a(size:36144128)], context[group_id=com.google.android.gm:O7nzd226QyKfQPZJkNmFGg], display_data[invisible=true, title=Gmail], network_restrictions=UNMETERED_ONLY status=succeeded, bytes_downloaded=36144128, total_bytes=36144128, retry[count=1, next_retry=2026-06-23T02:52:56.454-04:00[America/New_York]])
+06-23 02:52:56.894  4460  4497 I Finsky:background: [52] RF: With real time bandwidth check, rest nugget is present: false, shouldDownloadRestNugget: false
+06-23 02:52:56.927   650   729 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: persistent_data_block
+06-23 02:52:57.017   650 10571 D FileSystemUtils: Total number of LOAD segments 3
+06-23 02:52:57.017   650 10571 D FileSystemUtils: Total number of LOAD segments 3
+06-23 02:52:57.017   650 10571 D FileSystemUtils: Total number of LOAD segments 2
+06-23 02:52:57.017   650 10571 D FileSystemUtils: Total number of LOAD segments 3
+06-23 02:52:57.017   650 10571 D FileSystemUtils: Total number of LOAD segments 3
+06-23 02:52:57.017   650 10571 D FileSystemUtils: Total number of LOAD segments 3
+06-23 02:52:57.018   650 10571 D FileSystemUtils: Total number of LOAD segments 3
+06-23 02:52:57.018   650 10571 D FileSystemUtils: Total number of LOAD segments 3
+06-23 02:52:57.028  4322  8505 I Finsky  : [280] VerifyApps AdvancedProtection: Verify AP install started
+06-23 02:52:57.028  4322  8505 I Finsky  : [280] VerifyApps AdvancedProtection: Allowing install because there are no Advanced Protection users
+06-23 02:52:57.029  4322  4322 I Finsky  : [2] VerifyApps AdvancedProtection: Reported Advanced Protection verification result: ALLOW
+06-23 02:52:57.038   650   707 W PackageParsing: Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.providers.gsf.permission.READ_GSERVICES in package: com.google.android.gm at: Binary XML file line #357
+06-23 02:52:57.038   650   707 W PackageParsing: Ignoring duplicate uses-permissions/uses-permissions-sdk-m: com.google.android.providers.gsf.permission.READ_GSERVICES in package: com.google.android.gm at: Binary XML file line #362
+06-23 02:52:57.038   650   707 W PackageParsing: Ignoring duplicate uses-permissions/uses-permissions-sdk-m: android.permission.READ_CONTACTS in package: com.google.android.gm at: Binary XML file line #419
+06-23 02:52:57.087  3407  3409 I artd    : Merge skipped because there are no existing profiles
+06-23 02:52:57.111  3407  3454 I artd    : Running dex2oat: /apex/com.android.art/bin/art_exec --drop-capabilities --set-task-profile=Dex2OatBootComplete --set-priority=background --keep-fds=6:7:8:9:10:11:12:13:14:15 -- /apex/com.android.art/bin/dex2oat64 --zip-fd=6 --zip-location=/data/app/~~GorKPVywXHx8hW-lBtcrOQ==/com.google.android.gm-lluZFISNl80mBrG-BXNB8g==/base.apk --oat-fd=7 --oat-location=/data/app/~~GorKPVywXHx8hW-lBtcrOQ==/com.google.android.gm-lluZFISNl80mBrG-BXNB8g==/oat/arm64/base.odex --output-vdex-fd=8 --app-image-fd=9 --image-format=lz4 --swap-fd=10 --class-loader-context-fds=11:12:13 --class-loader-context=PCL[]{PCL[/system/framework/org.apache.http.legacy.jar]#PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]} --classpath-dir=/data/app/~~GorKPVywXHx8hW-lBtcrOQ==/com.google.android.gm-lluZFISNl80mBrG-BXNB8g== --dm-fd=14 --profile-file-fd=15 --instruction-set=arm64 --instruction-set-features=default --instruction-set-variant=generic --compiler-filter=speed-profile --compilation-reason=install-dm --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:37 --runtime-arg -Xhidden-api-policy:enabled --assume-value=Landroid/os/Build$VERSION;->SDK_INT:37 --no-allow-profile-code --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-name:com.google.android.gm,app-version-name:2026.06.08.933264805.Release,app-version-code:65817093,art-version:370399999
+06-23 02:52:57.146 10576 10576 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=6 --zip-location=/data/app/~~GorKPVywXHx8hW-lBtcrOQ==/com.google.android.gm-lluZFISNl80mBrG-BXNB8g==/base.apk --oat-fd=7 --oat-location=/data/app/~~GorKPVywXHx8hW-lBtcrOQ==/com.google.android.gm-lluZFISNl80mBrG-BXNB8g==/oat/arm64/base.odex --output-vdex-fd=8 --app-image-fd=9 --image-format=lz4 --swap-fd=10 --class-loader-context-fds=11:12:13 --class-loader-context=PCL[]{PCL[/system/framework/org.apache.http.legacy.jar]#PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]} --classpath-dir=/data/app/~~GorKPVywXHx8hW-lBtcrOQ==/com.google.android.gm-lluZFISNl80mBrG-BXNB8g== --dm-fd=14 --profile-file-fd=15 --instruction-set=arm64 --instruction-set-features=default --instruction-set-variant=generic --compiler-filter=speed-profile --compilation-reason=install-dm --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:37 --runtime-arg -Xhidden-api-policy:enabled --assume-value=Landroid/os/Build$VERSION;->SDK_INT:37 --no-allow-profile-code --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-name:com.google.android.gm,app-version-name:2026.06.08.933264805.Release,app-version-code:65817093,art-version:370399999
+06-23 02:52:57.151 10576 10576 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --output-vdex-fd=8 --class-loader-context-fds=11:12:13 --class-loader-context=PCL[]{PCL[/system/framework/org.apache.http.legacy.jar]#PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]} --classpath-dir=/data/app/~~GorKPVywXHx8hW-lBtcrOQ==/com.google.android.gm-lluZFISNl80mBrG-BXNB8g== --dm-fd=14 --profile-file-fd=15 --compiler-filter=speed-profile --compilation-reason=install-dm --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --assume-value=Landroid/os/Build$VERSION;->SDK_INT:37 --no-allow-profile-code --comments=app-name:com.google.android.gm,app-version-name:2026.06.08.933264805.Release,app-version-code:65817093,art-version:370399999
+06-23 02:52:57.176 10555 10555 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9ae62; boundsInParent: Rect(0, 0 - 1280, 2556); boundsInScreen: Rect(0, 156 - 1280, 2712); boundsInWindow: Rect(0, 156 - 1280, 2712); packageName: com.google.android.apps.nexuslauncher; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.apps.nexuslauncher:id/empty_recents_message_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:57.179 10555 10555 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@bf43d; boundsInParent: Rect(0, 0 - 0, 144); boundsInScreen: Rect(896, 2563 - 896, 2707); boundsInWindow: Rect(896, 2563 - 896, 2707); packageName: com.google.android.googlequicksearchbox; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 02:52:57.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.201   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.201   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.201   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.201   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.201   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.201   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.201   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.201   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.201   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:52:57.204 10555 10555 D AndroidRuntime: Shutting down VM
+06-23 02:52:57.204 10555 10578 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:52:57.204 10555 10565 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:52:57.204 10555 10564 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:52:57.220   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:57.220   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:57.319   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:57.319   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:52:57.856   650  1578 E TaskPersister: File error accessing recents directory (directory doesn't exist?).

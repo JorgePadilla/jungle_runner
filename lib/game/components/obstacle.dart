@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'dart:math' as math;
 import '../config/game_config.dart';
 
-enum ObstacleType { log, vine, gap, rockHead, fire, saw }
+enum ObstacleType { log, vine, rockHead, fire, saw }
 
 abstract class Obstacle extends PositionComponent {
   double _gameSpeed = 1.0;
@@ -18,7 +18,6 @@ abstract class Obstacle extends PositionComponent {
   bool get requiresSlide;
 
   /// Whether this obstacle participates in lethal collision.
-  /// Override to false for cosmetic-only obstacles (e.g. gap).
   bool get isLethal => true;
   
   @override
@@ -100,36 +99,6 @@ class VineObstacle extends Obstacle {
   }
 }
 
-class GapObstacle extends Obstacle {
-  late SpriteComponent _sprite;
-  @override
-  ObstacleType get type => ObstacleType.gap;
-  
-  @override
-  bool get requiresJump => true;
-  
-  @override
-  bool get requiresSlide => false;
-  
-  /// Gap is cosmetic-only — no falling mechanic implemented yet.
-  @override
-  bool get isLethal => false;
-  
-  GapObstacle() {
-    size = Vector2(GameConfig.gapWidth.toDouble(), GameConfig.groundHeight.toDouble());
-    anchor = Anchor.topLeft;
-  }
-  
-  @override
-  Future<void> onLoad() async {
-    final gapSprite = await Sprite.load('obstacles/gap.png');
-    _sprite = SpriteComponent(
-      sprite: gapSprite,
-      size: size,
-    );
-    add(_sprite);
-  }
-}
 
 /// Rock Head — ground obstacle (jump over), static angry stone face
 class RockHeadObstacle extends Obstacle {
@@ -222,7 +191,6 @@ class ObstacleFactory {
   static final math.Random _random = math.Random();
 
   /// Weighted obstacle pool — jump and slide types mixed for variety.
-  /// Gap removed (cosmetic only, no mechanic).
   static const List<ObstacleType> _weightedPool = [
     // Jump obstacles (60%)
     ObstacleType.log,
@@ -273,11 +241,7 @@ class ObstacleFactory {
         final sawBottomY = position.y - GameConfig.slideHeight - 5;
         obstacle.position = Vector2(position.x, sawBottomY - obstacle.size.y);
         break;
-        
-      case ObstacleType.gap:
-        obstacle = GapObstacle();
-        obstacle.position = Vector2(position.x, position.y);
-        break;
+
     }
     return obstacle;
   }

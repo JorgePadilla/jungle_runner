@@ -1,5 +1,6 @@
 import 'dart:io';
 import 'dart:ui';
+import 'package:flutter/foundation.dart' show debugPrint, kReleaseMode;
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import '../utils/constants.dart';
 
@@ -33,34 +34,49 @@ class AdService {
     _loadRewardedAd();
   }
   
-  /// Get platform-specific banner ad unit ID
+  /// Get platform-specific banner ad unit ID.
+  /// Debug builds use configured TEST ids; release builds use PROD ids.
   String get _bannerAdUnitId {
     if (Platform.isAndroid) {
-      return AdConstants.testBannerId;
+      return kReleaseMode
+          ? AdConstants.prodBannerIdAndroid
+          : AdConstants.testBannerId;
     } else if (Platform.isIOS) {
-      return AdConstants.testBannerId;
+      return kReleaseMode
+          ? AdConstants.prodBannerIdIOS
+          : AdConstants.testBannerId;
     } else {
       throw UnsupportedError('Unsupported platform');
     }
   }
   
-  /// Get platform-specific interstitial ad unit ID
+  /// Get platform-specific interstitial ad unit ID.
+  /// Debug builds use configured TEST ids; release builds use PROD ids.
   String get _interstitialAdUnitId {
     if (Platform.isAndroid) {
-      return AdConstants.testInterstitialId;
+      return kReleaseMode
+          ? AdConstants.prodInterstitialIdAndroid
+          : AdConstants.testInterstitialId;
     } else if (Platform.isIOS) {
-      return AdConstants.testInterstitialId;
+      return kReleaseMode
+          ? AdConstants.prodInterstitialIdIOS
+          : AdConstants.testInterstitialId;
     } else {
       throw UnsupportedError('Unsupported platform');
     }
   }
   
-  /// Get platform-specific rewarded ad unit ID
+  /// Get platform-specific rewarded ad unit ID.
+  /// Debug builds use configured TEST ids; release builds use PROD ids.
   String get _rewardedAdUnitId {
     if (Platform.isAndroid) {
-      return AdConstants.testRewardedId;
+      return kReleaseMode
+          ? AdConstants.prodRewardedIdAndroid
+          : AdConstants.testRewardedId;
     } else if (Platform.isIOS) {
-      return AdConstants.testRewardedId;
+      return kReleaseMode
+          ? AdConstants.prodRewardedIdIOS
+          : AdConstants.testRewardedId;
     } else {
       throw UnsupportedError('Unsupported platform');
     }
@@ -74,17 +90,17 @@ class AdService {
       request: const AdRequest(),
       listener: BannerAdListener(
         onAdLoaded: (ad) {
-          print('Banner ad loaded successfully');
+          debugPrint('Banner ad loaded successfully');
         },
         onAdFailedToLoad: (ad, error) {
-          print('Banner ad failed to load: $error');
+          debugPrint('Banner ad failed to load: $error');
           ad.dispose();
         },
         onAdOpened: (ad) {
-          print('Banner ad opened');
+          debugPrint('Banner ad opened');
         },
         onAdClosed: (ad) {
-          print('Banner ad closed');
+          debugPrint('Banner ad closed');
         },
       ),
     );
@@ -101,12 +117,12 @@ class AdService {
         onAdLoaded: (ad) {
           _interstitialAd = ad;
           _isInterstitialLoaded = true;
-          print('Interstitial ad loaded successfully');
+          debugPrint('Interstitial ad loaded successfully');
           
           _interstitialAd!.setImmersiveMode(true);
         },
         onAdFailedToLoad: (error) {
-          print('Interstitial ad failed to load: $error');
+          debugPrint('Interstitial ad failed to load: $error');
           _isInterstitialLoaded = false;
           _interstitialAd = null;
           
@@ -120,17 +136,17 @@ class AdService {
   /// Show interstitial ad
   Future<void> showInterstitialAd({VoidCallback? onAdClosed}) async {
     if (!_isInterstitialLoaded || _interstitialAd == null) {
-      print('Interstitial ad not ready');
+      debugPrint('Interstitial ad not ready');
       onAdClosed?.call();
       return;
     }
     
     _interstitialAd!.fullScreenContentCallback = FullScreenContentCallback(
       onAdShowedFullScreenContent: (ad) {
-        print('Interstitial ad showed full screen content');
+        debugPrint('Interstitial ad showed full screen content');
       },
       onAdDismissedFullScreenContent: (ad) {
-        print('Interstitial ad dismissed');
+        debugPrint('Interstitial ad dismissed');
         ad.dispose();
         _isInterstitialLoaded = false;
         _interstitialAd = null;
@@ -141,7 +157,7 @@ class AdService {
         onAdClosed?.call();
       },
       onAdFailedToShowFullScreenContent: (ad, error) {
-        print('Interstitial ad failed to show: $error');
+        debugPrint('Interstitial ad failed to show: $error');
         ad.dispose();
         _isInterstitialLoaded = false;
         _interstitialAd = null;
@@ -165,12 +181,12 @@ class AdService {
         onAdLoaded: (ad) {
           _rewardedAd = ad;
           _isRewardedLoaded = true;
-          print('Rewarded ad loaded successfully');
+          debugPrint('Rewarded ad loaded successfully');
           
           _rewardedAd!.setImmersiveMode(true);
         },
         onAdFailedToLoad: (error) {
-          print('Rewarded ad failed to load: $error');
+          debugPrint('Rewarded ad failed to load: $error');
           _isRewardedLoaded = false;
           _rewardedAd = null;
           
@@ -187,17 +203,17 @@ class AdService {
     VoidCallback? onAdClosed,
   }) async {
     if (!_isRewardedLoaded || _rewardedAd == null) {
-      print('Rewarded ad not ready');
+      debugPrint('Rewarded ad not ready');
       onAdClosed?.call();
       return;
     }
     
     _rewardedAd!.fullScreenContentCallback = FullScreenContentCallback(
       onAdShowedFullScreenContent: (ad) {
-        print('Rewarded ad showed full screen content');
+        debugPrint('Rewarded ad showed full screen content');
       },
       onAdDismissedFullScreenContent: (ad) {
-        print('Rewarded ad dismissed');
+        debugPrint('Rewarded ad dismissed');
         ad.dispose();
         _isRewardedLoaded = false;
         _rewardedAd = null;
@@ -208,7 +224,7 @@ class AdService {
         onAdClosed?.call();
       },
       onAdFailedToShowFullScreenContent: (ad, error) {
-        print('Rewarded ad failed to show: $error');
+        debugPrint('Rewarded ad failed to show: $error');
         ad.dispose();
         _isRewardedLoaded = false;
         _rewardedAd = null;

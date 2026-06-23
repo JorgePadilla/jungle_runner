@@ -24,6 +24,7 @@ void main() async {
     DeviceOrientation.portraitUp,
     DeviceOrientation.portraitDown,
   ]);
+  await _applyFullscreenMode();
   
   // Set system UI overlay style
   SystemChrome.setSystemUIOverlayStyle(
@@ -36,6 +37,12 @@ void main() async {
   );
   
   runApp(const JungleRunnerApp());
+}
+
+Future<void> _applyFullscreenMode() {
+  // Use non-sticky immersive mode on Android so the fullscreen education hint
+  // appears once instead of re-triggering repeatedly over gameplay controls.
+  return SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersive);
 }
 
 Future<void> _initializeServices() async {
@@ -51,16 +58,41 @@ Future<void> _initializeServices() async {
     
     // Initialize Play Games (sign in silently)
     await PlayGamesService.instance.init();
-    
-    print('Services initialized successfully');
+
+    debugPrint('Services initialized successfully');
   } catch (e) {
-    print('Error initializing services: $e');
+    debugPrint('Error initializing services: $e');
   }
 }
 
 /// Main application widget
-class JungleRunnerApp extends StatelessWidget {
+class JungleRunnerApp extends StatefulWidget {
   const JungleRunnerApp({super.key});
+
+  @override
+  State<JungleRunnerApp> createState() => _JungleRunnerAppState();
+}
+
+class _JungleRunnerAppState extends State<JungleRunnerApp>
+    with WidgetsBindingObserver {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed) {
+      _applyFullscreenMode();
+    }
+  }
 
   @override
   Widget build(BuildContext context) {

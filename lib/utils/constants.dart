@@ -190,12 +190,34 @@ class GameConstants {
   static const String androidLeaderboardId = 'CgkI5uy33KUPEAIQAA';
 }
 
-/// Ad Unit IDs - Production (Jungle Runner)
+/// Ad Unit IDs (Jungle Runner)
+///
+/// The app uses official Google TEST ids in debug builds and your real
+/// Jungle Runner PRODUCTION ids in release builds (see [AdService], which
+/// switches on `kReleaseMode`).
 class AdConstants {
-  // Production Ad Unit IDs
-  static const String testBannerId = 'ca-app-pub-1170851332113980/6190263855';
-  static const String testInterstitialId = 'ca-app-pub-1170851332113980/4354438009';
-  static const String testRewardedId = 'ca-app-pub-1170851332113980/5513177241';
+  // ── OFFICIAL GOOGLE TEST ad unit IDs (used in debug builds) ─────────
+  // Keep debug builds on these sample IDs to avoid invalid traffic against
+  // your real AdMob account while testing on emulators/devices.
+  static const String testBannerId = 'ca-app-pub-3940256099942544/6300978111';
+  static const String testInterstitialId = 'ca-app-pub-3940256099942544/1033173712';
+  static const String testRewardedId = 'ca-app-pub-3940256099942544/5224354917';
+
+  // ── PRODUCTION Android ad unit IDs (used in release builds) ─────────
+  static const String prodBannerIdAndroid =
+      'ca-app-pub-1170851332113980/6190263855';
+  static const String prodInterstitialIdAndroid =
+      'ca-app-pub-1170851332113980/4354438009';
+  static const String prodRewardedIdAndroid =
+      'ca-app-pub-1170851332113980/5513177241';
+
+  // ── iOS production ad unit IDs ─────────────────────────────────────
+  // No Jungle Runner iOS AdMob units have been provided yet. These fallback
+  // to official Google test IDs so a future iOS release cannot accidentally
+  // ship Android ad unit IDs.
+  static const String prodBannerIdIOS = testBannerId;
+  static const String prodInterstitialIdIOS = testInterstitialId;
+  static const String prodRewardedIdIOS = testRewardedId;
 }
 
 /// Storage keys for SharedPreferences

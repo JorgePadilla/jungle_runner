@@ -22,6 +22,16 @@ class CharacterPreview extends StatefulWidget {
 }
 
 class _CharacterPreviewState extends State<CharacterPreview> {
+  // Default and ninja PNG assets are currently identical. Apply a distinct
+  // shadow-purple tint to the unlockable ninja skin so it reads as different
+  // in the shop/menu previews while preserving the original Jungle Frog art.
+  static const ColorFilter _ninjaColorFilter = ColorFilter.matrix([
+    0.45, 0.00, 0.10, 0, 20,
+    0.00, 0.35, 0.20, 0, 8,
+    0.15, 0.10, 0.65, 0, 45,
+    0.00, 0.00, 0.00, 1, 0,
+  ]);
+
   late Future<SpriteAnimation> _animationFuture;
 
   @override
@@ -63,14 +73,21 @@ class _CharacterPreviewState extends State<CharacterPreview> {
       builder: (context, snapshot) {
         if (snapshot.connectionState == ConnectionState.done && snapshot.hasData) {
           final animation = snapshot.data!;
+          final preview = SpriteAnimationWidget(
+            animation: animation,
+            animationTicker: animation.createTicker(),
+            playing: true,
+          );
+
           return SizedBox(
             width: widget.size,
             height: widget.size,
-            child: SpriteAnimationWidget(
-              animation: animation,
-              animationTicker: animation.createTicker(),
-              playing: true,
-            ),
+            child: widget.skinId == 'ninja'
+                ? ColorFiltered(
+                    colorFilter: _ninjaColorFilter,
+                    child: preview,
+                  )
+                : preview,
           );
         } else if (snapshot.hasError) {
           // Fallback to emoji if asset fails to load

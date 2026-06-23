@@ -305,12 +305,12 @@ class _MainMenuScreenState extends State<MainMenuScreen>
             },
           ),
 
-          const SizedBox(height: GameConstants.spacingXl),
+          const SizedBox(height: GameConstants.spacingMd),
 
           // Character preview area
           _buildCharacterPreview(),
 
-          const SizedBox(height: GameConstants.spacingXl),
+          const SizedBox(height: GameConstants.spacingMd),
 
           // Menu buttons
           SlideTransition(
@@ -328,7 +328,7 @@ class _MainMenuScreenState extends State<MainMenuScreen>
                   onTap: _navigateToGame,
                 ),
 
-                const SizedBox(height: GameConstants.spacingLg),
+                const SizedBox(height: GameConstants.spacingMd),
 
                 // Shop button
                 AnimatedButton(
@@ -427,7 +427,7 @@ class _MainMenuScreenState extends State<MainMenuScreen>
             ),
           ),
 
-          const SizedBox(height: GameConstants.spacingXl),
+          const SizedBox(height: GameConstants.spacingMd),
         ],
       ),
     );
@@ -437,7 +437,7 @@ class _MainMenuScreenState extends State<MainMenuScreen>
     final skinName = GameConfig.skinNames[_selectedCharacter] ?? 'Ninja Frog';
 
     return GlassCard(
-      padding: const EdgeInsets.all(GameConstants.spacingLg),
+      padding: const EdgeInsets.all(GameConstants.spacingMd),
       margin: const EdgeInsets.symmetric(horizontal: GameConstants.spacingXl),
       child: Column(
         children: [
@@ -447,7 +447,7 @@ class _MainMenuScreenState extends State<MainMenuScreen>
               color: GameConstants.onSurface,
             ),
           ),
-          const SizedBox(height: GameConstants.spacingMd),
+          const SizedBox(height: GameConstants.spacingSm),
 
           // Bouncing character sprite
           AnimatedBuilder(
@@ -456,8 +456,8 @@ class _MainMenuScreenState extends State<MainMenuScreen>
               return Transform.translate(
                 offset: Offset(0, _characterBounceAnimation.value),
                 child: Container(
-                  width: 96,
-                  height: 96,
+                  width: 72,
+                  height: 72,
                   decoration: BoxDecoration(
                     gradient: GameConstants.accentGradient,
                     shape: BoxShape.circle,
@@ -472,7 +472,7 @@ class _MainMenuScreenState extends State<MainMenuScreen>
                   child: Center(
                     child: CharacterPreview(
                       skinId: _selectedCharacter,
-                      size: 64,
+                      size: 52,
                       animationType: 'run',
                     ),
                   ),
@@ -498,16 +498,31 @@ class _MainMenuScreenState extends State<MainMenuScreen>
     );
   }
 
+  /// Reserved height for the bottom banner slot (dp).
+  ///
+  /// A standard AdMob banner is 50dp, but on high-density emulators the test
+  /// creative can render slightly taller. Reserve a stable 96dp slot so the
+  /// menu content above always lays out clear of the ad. The menu buttons are
+  /// compacted (see [_buildMainContent]) so the Daily Reward button is fully
+  /// visible above this slot instead of sitting under the ad.
+  static const double _bannerSlotHeight = 96.0;
+
   Widget _buildBannerAd() {
-    if (_bannerAd == null) {
-      return const SizedBox.shrink();
-    }
+    // Reserve a stable slot height so layout never shifts and content above is
+    // never covered. Clamp the loaded ad's reported height into the slot.
+    final double slotHeight = _bannerSlotHeight;
 
     return Container(
+      width: double.infinity,
+      height: slotHeight,
       alignment: Alignment.center,
-      width: _bannerAd!.size.width.toDouble(),
-      height: _bannerAd!.size.height.toDouble(),
-      child: AdWidget(ad: _bannerAd!),
+      child: _bannerAd == null
+          ? const SizedBox.shrink()
+          : SizedBox(
+              width: _bannerAd!.size.width.toDouble(),
+              height: _bannerAd!.size.height.toDouble(),
+              child: AdWidget(ad: _bannerAd!),
+            ),
     );
   }
 

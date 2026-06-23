@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:games_services/games_services.dart';
 import '../utils/constants.dart';
 
@@ -17,28 +18,28 @@ class PlayGamesService {
     if (_isInitialized) return;
 
     try {
-      print('[PlayGames] Initializing Play Games Services...');
+      debugPrint('[PlayGames] Initializing Play Games Services...');
       
       // Listen to player state changes
       _playerSubscription = GameAuth.player.listen(
         (PlayerData? player) {
           _player = player;
-          print('[PlayGames] Player state changed: ${player?.displayName ?? 'NOT SIGNED IN'}');
+          debugPrint('[PlayGames] Player state changed: ${player?.displayName ?? 'NOT SIGNED IN'}');
         },
         onError: (error) {
-          print('[PlayGames] Player stream error: $error');
+          debugPrint('[PlayGames] Player stream error: $error');
         },
       );
 
       // Attempt silent sign-in
-      print('[PlayGames] Attempting sign-in...');
+      debugPrint('[PlayGames] Attempting sign-in...');
       final result = await GameAuth.signIn();
-      print('[PlayGames] Sign-in result: $result');
+      debugPrint('[PlayGames] Sign-in result: $result');
       _isInitialized = true;
-      print('[PlayGames] Initialized successfully. isSignedIn=$isSignedIn, player=${_player?.displayName}');
+      debugPrint('[PlayGames] Initialized successfully. isSignedIn=$isSignedIn, player=${_player?.displayName}');
     } catch (e, stack) {
-      print('[PlayGames] Initialization FAILED: $e');
-      print('[PlayGames] Stack: $stack');
+      debugPrint('[PlayGames] Initialization FAILED: $e');
+      debugPrint('[PlayGames] Stack: $stack');
       // Don't throw - game should work without Play Games
       _isInitialized = true; // Mark as initialized even if sign-in failed
     }
@@ -48,12 +49,12 @@ class PlayGamesService {
   Future<void> submitScore(int score) async {
     try {
       if (!_isInitialized) {
-        print('[PlayGames] Not initialized, skipping score submission');
+        debugPrint('[PlayGames] Not initialized, skipping score submission');
         return;
       }
 
       if (!isSignedIn) {
-        print('[PlayGames] Not signed in, skipping score submission');
+        debugPrint('[PlayGames] Not signed in, skipping score submission');
         return;
       }
 
@@ -63,9 +64,9 @@ class PlayGamesService {
           value: score,
         ),
       );
-      print('[PlayGames] Score submitted: $score');
+      debugPrint('[PlayGames] Score submitted: $score');
     } catch (e) {
-      print('[PlayGames] Failed to submit score: $e');
+      debugPrint('[PlayGames] Failed to submit score: $e');
     }
   }
 
@@ -73,41 +74,41 @@ class PlayGamesService {
   /// Returns a status string for UI feedback
   Future<String?> showLeaderboard() async {
     try {
-      print('[PlayGames] showLeaderboard() called. isInitialized=$_isInitialized, isSignedIn=$isSignedIn');
+      debugPrint('[PlayGames] showLeaderboard() called. isInitialized=$_isInitialized, isSignedIn=$isSignedIn');
       
       if (!_isInitialized) {
-        print('[PlayGames] Not initialized, calling init...');
+        debugPrint('[PlayGames] Not initialized, calling init...');
         await init();
       }
 
       // If not signed in, try signing in first
       if (!isSignedIn) {
-        print('[PlayGames] Not signed in, attempting sign-in...');
+        debugPrint('[PlayGames] Not signed in, attempting sign-in...');
         try {
           final result = await GameAuth.signIn();
-          print('[PlayGames] Sign-in result: $result');
+          debugPrint('[PlayGames] Sign-in result: $result');
           // Wait briefly for the stream to update
           await Future.delayed(const Duration(milliseconds: 500));
-          print('[PlayGames] After sign-in wait, isSignedIn=$isSignedIn, player=${_player?.displayName}');
+          debugPrint('[PlayGames] After sign-in wait, isSignedIn=$isSignedIn, player=${_player?.displayName}');
         } catch (e) {
-          print('[PlayGames] Sign-in attempt FAILED: $e');
+          debugPrint('[PlayGames] Sign-in attempt FAILED: $e');
           return 'Sign in to Google Play Games to view leaderboards';
         }
       }
 
       if (!isSignedIn) {
-        print('[PlayGames] Still not signed in after attempt');
+        debugPrint('[PlayGames] Still not signed in after attempt');
         return 'Could not sign in to Google Play Games';
       }
 
-      print('[PlayGames] Opening leaderboard with ID: ${GameConstants.androidLeaderboardId}');
+      debugPrint('[PlayGames] Opening leaderboard with ID: ${GameConstants.androidLeaderboardId}');
       await Leaderboards.showLeaderboards(
         androidLeaderboardID: GameConstants.androidLeaderboardId,
       );
-      print('[PlayGames] Leaderboard opened successfully');
+      debugPrint('[PlayGames] Leaderboard opened successfully');
       return null; // success
     } catch (e) {
-      print('[PlayGames] Failed to show leaderboard: $e');
+      debugPrint('[PlayGames] Failed to show leaderboard: $e');
       return 'Could not open leaderboard: $e';
     }
   }

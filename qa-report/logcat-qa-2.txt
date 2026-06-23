@@ -1,0 +1,776 @@
+06-23 02:53:00.454  1536  1989 W AiAiBesties: providePipelineSetup: Error fetching APK Info for [com.google.android.apps.pixel.relationships].
+06-23 02:53:00.454  1536  1989 W AiAiBesties: android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.pixel.relationships
+06-23 02:53:00.454  1536  1989 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+06-23 02:53:00.454  1536  1989 W AiAiBesties: 	at adys.a(PG:3)
+06-23 02:53:00.454  1536  1989 W AiAiBesties: 	at adxv.run(PG:19)
+06-23 02:53:00.454  1536  1989 W AiAiBesties: 	at adyt.run(PG:5)
+06-23 02:53:00.454  1536  1989 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+06-23 02:53:00.454  1536  1989 W AiAiBesties: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+06-23 02:53:00.454  1536  1989 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-23 02:53:00.454  1536  1989 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-23 02:53:00.454  1536  1989 W AiAiBesties: 	at java.lang.Thread.run(Thread.java:1572)
+06-23 02:53:00.458  1622 10603 I AppLinksHostsVerifierV2: (REDACTED) Adding relation extensions for host: %s
+06-23 02:53:00.498   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:00.498   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:00.499  1622 10603 I AppLinksHostsVerifierV2: (REDACTED) Adding relation extensions for host: %s
+06-23 02:53:00.499  1622 10603 I AppLinksHostsVerifierV2: (REDACTED) Verification %s complete. Successful hosts: %s. Failed hosts: %s. Error hosts: %s.
+06-23 02:53:05.452  1243  9641 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.modulemetadata
+06-23 02:53:05.487  1243  9641 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.gsf
+06-23 02:53:05.488  1243  9641 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.tag
+06-23 02:53:05.494  1243  9641 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.nexuslauncher
+06-23 02:53:05.498  1243  9641 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.feedback
+06-23 02:53:05.528  1243  9641 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.settings
+06-23 02:53:05.545  1243  9641 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.wallpaper
+06-23 02:53:05.550  1243  9641 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.systemui
+06-23 02:53:06.382   525   571 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:08.146  1243  9641 I HeterodyneSyncer: (REDACTED) Sync completed. fetchReason: %s, fetchPackageName: %s, syncErrorType: %s, individual sync errors: %s.
+06-23 02:53:08.152  9819  9819 I PhenotypeModule: PhenotypeModule.receiveBroadcast():572 onReceive() urgent = false
+06-23 02:53:08.158  1243  9641 E libbinder.IPCThreadState: Binder transaction failure. id: 1013041, cmd: BR_DEAD_REPLY (29189), error: -22 (Invalid argument)
+06-23 02:53:08.159   650  1513 W ActivityManager: pid 1243 com.google.android.gms.persistent sent binder code 2 with flags 1 and got error -32
+06-23 02:53:08.163  1243  9641 W FlagUpdateListenerRegis: Unable to invoke IFlagUpdateListener.onFlagUpdate. App: com.google.android.inputmethod.latin. Process: com.google.android.inputmethod.latin|264232851. Error: android.os.DeadObjectException. [CONTEXT service_id=51 ]
+06-23 02:53:08.168  9819  9819 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():283 clearAdditionalImeDefsForCondition() clear tasks: []
+06-23 02:53:08.168  9819  9819 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():303 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+06-23 02:53:08.168  9819  9819 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():819 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+06-23 02:53:08.170  9819  9819 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():949 update loading task with resetImplicitlyEnabledEntries is false
+06-23 02:53:08.170  9819  9819 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():971 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+06-23 02:53:08.170  9819  9819 I InputMethodEntryManager: InputMethodEntryManager.updateEnabledInputMethodEntries():1156 Enabled entries are not changed: current=npg{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1774926960529_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}, pending=null, enabled=[npg{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1774926960529_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}]
+06-23 02:53:08.171  9819  9819 I PersonalizeTopBarHandler: PersonalizeTopBarHandler.loadPersonalizedAccessPoints():140 Load remained access points null
+06-23 02:53:08.171  9819  9819 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():283 clearAdditionalImeDefsForCondition() clear tasks: []
+06-23 02:53:08.171  9819  9819 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():303 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+06-23 02:53:08.171  9819  9819 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():819 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+06-23 02:53:08.171  9819  9819 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():949 update loading task with resetImplicitlyEnabledEntries is false
+06-23 02:53:08.171  9819  9819 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():971 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+06-23 02:53:08.171  9819  9819 I InputMethodEntryManager: InputMethodEntryManager.updateEnabledInputMethodEntries():1156 Enabled entries are not changed: current=npg{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1774926960529_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}, pending=null, enabled=[npg{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1774926960529_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}]
+06-23 02:53:08.172  9819  9858 I DelightKLPDownloader: DelightKLPDownloader.downloadKLPInternal():203 downloading KLP for en_840
+06-23 02:53:08.172  9819  9844 I DelightKLPDownloader: DelightKLPDownloader.getBundledLmVersion():312 bundled KLP for en_840 version = 0
+06-23 02:53:08.173  9819  9858 I ManifestedDataDownloader: ManifestedDataDownloader.download():67 downloading manifest https://www.gstatic.com/android/keyboard/dictionarypack/2026032418/metadata.json-perlang/en-840.json?v=2026052101
+06-23 02:53:08.178  1243  9641 I HeterodyneSyncScheduler: (REDACTED) Scheduling adaptive one off task with window [%d, %d] in seconds
+06-23 02:53:08.186  9819  9838 I PhenotypeModule: PhenotypeModule.handleResult():362 fetchAndUpdate() : Success, hasFlags=true, fetchStatus=pab[reason=BROADCAST, timestamp=1782197588152, isFullFetch=false, success=true, fetchedFlagsCount=180, deletedFlagsCount=23, isEmpty=false, isDelta=true, totalTime=32, failureMessage=null, registeredFormFactor=phone, fetchedFormFactor=phone, serverToken=CAMSaw1u15vyAAPvD8cZz37JEwP_BQfYEg-9BgCwDw8zDZ8EDXgP8gYOHgDbBpAEBpvk3QMEtAwEAQS7FwQpBAEE3woEogYEsQ72A5gGBZcFBAEElAoEogYDnQMDUAMABgZQDawFBHUOEA4JDSAO]
+06-23 02:53:08.199  9819  9891 I DownloadManager: DownloadManager.completeDownload():434 Download for __KLP_manifest_delight__en-840 scheduled with params oim[allowMetered=true, requireCharging=false, foreground=false, immediately=true, priority=0]
+06-23 02:53:08.199  9819  9891 I DownloadManager: DownloadManager.startDownload():518 start download of __KLP_manifest_delight__en-840
+06-23 02:53:08.235  4322  4322 I Finsky  : [2] Connecting InstallListener to SplitInstallService broadcaster...
+06-23 02:53:08.237  1622 10652 I PlayGamesServices[GamesSyncAdapter]: Starting sync for 4c619ef1
+06-23 02:53:08.238  1622 10652 I PlayGamesServices[GamesSyncAdapter]: Sync duration for 4c619ef1: 0
+06-23 02:53:08.239  1622  9002 E native_loader: Java_hotLoad not found!
+06-23 02:53:08.240  1622  9002 E NativeHotLoader: Failed to hotload library '/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/base.apk!/lib/arm64-v8a/libgmscore.so'. [CONTEXT service_id=447 ]
+06-23 02:53:08.240  1622  9002 W GmsCorePageSize: Unable to load and call the method from the native lib gmscore
+06-23 02:53:08.240  1622  9002 W GmsCorePageSize: java.lang.UnsatisfiedLinkError: Failed to load native library: gmscore
+06-23 02:53:08.240  1622  9002 W GmsCorePageSize: 	at com.google.android.gms.common.nativeloader.NativeHotLoader.loadLibraryOrThrow(:com.google.android.gms@261133035@26.11.33 (260400-887465546):20)
+06-23 02:53:08.240  1622  9002 W GmsCorePageSize: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-23 02:53:08.240  1622  9002 W GmsCorePageSize: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-23 02:53:08.240  1622  9002 W GmsCorePageSize: 	at java.lang.Thread.run(Thread.java:1572)
+06-23 02:53:08.253  1622  3434 W PlayGamesServices[UiUtils]: AppVersion: Cannot find the installed destination app.
+06-23 02:53:08.255  1622  9002 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:260480602100000], [Appsearch.optional:261133100400], [Appsearch.optional:262334100400], [Games.optional:261133100000], [Games.optional:262334100000], [IdentityCredentialsPlatform.optional:261133100400], [IdentityCredentialsPlatform.optional:262334100400], [MapsCoreDynamite.integ:254515602100400], [MapsCoreDynamite.integ:260830202100400], [MlkitBarcodeUi.optional:261133100400], [MlkitBarcodeUi.optional:262334100400], [MlkitOcrCommon.optional:261133100400], [MlkitOcrCommon.optional:262334100400], [PlayCloudSearch.optional:261133100000], [PlayCloudSearch.optional:262334100000], [TfliteDynamiteDynamite.integ:260580502100400], [VisionBarcode.optional:261133100400], [VisionBarcode.optional:262334100400], [VisionOcr.optional:261133100000], [VisionOcr.optional:262334100000], [AdsFdrDynamite.integ:253405700100000], [Cronetdynamite:261133260400], [Dynamiteloader:261133260000], [Dynamitemodulesa:261133260000], [Dynamitemodulesc:261133260000], [Googlecertificates:261133260000], [Mapsdynamite:261133260000], [Measurementdynamite:261133260000]]
+06-23 02:53:08.256  1622  9002 I ModuleSetResolution: Pending non-container module APKs: [[TfliteDynamiteDynamite.integ:260580502100400], [AdsFdrDynamite.integ:260480602100000]]
+06-23 02:53:08.264  1622  3434 W PlayGamesServices[UiUtils]: AppVersion: Cannot find the installed destination app.
+06-23 02:53:08.264  1622  3434 W PlayGamesServices[UiUtils]: AppVersionName: Cannot find the installed destination app.
+06-23 02:53:08.370  9819  9891 I DownloadManager: DownloadManager$3.onProgress():537 Downloading __KLP_manifest_delight__en-840 with size 479
+06-23 02:53:08.376  9819  9891 I DownloadManager: DownloadManager$4.onSuccess():587 download for __KLP_manifest_delight__en-840 is finished with files # rtx@2d6dc7f1
+06-23 02:53:08.381  9819  9891 I DownloadManager: DownloadManager.completeDownload():434 Download for __KLP_delight__en-840 scheduled with params oim[allowMetered=false, requireCharging=false, foreground=false, immediately=false, priority=500]
+06-23 02:53:08.381  9819  9891 E MDDTaskScheduler: MDDTaskScheduler.scheduleDownload():191 work Data {charging : false, mdd_task_tag : download, network : false} scheduled
+06-23 02:53:08.385  9819  9819 I MDDTaskScheduler: MDDTaskScheduler$Worker.startWorkInner():53 work mdd_download_work started
+06-23 02:53:08.386  9819  9819 I DownloadManager: DownloadManager.startDownload():518 start download of __KLP_delight__en-840
+06-23 02:53:09.386  9819  9891 I DownloadManager: DownloadManager$3.onProgress():537 Downloading __KLP_delight__en-840 with size 8367263
+06-23 02:53:09.713  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:09.716  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:09.730  3407  6721 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-23 02:53:09.735  3407  6721 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-23 02:53:10.387  9819  9891 I DownloadManager: DownloadManager$3.onProgress():537 Downloading __KLP_delight__en-840 with size 20034437
+06-23 02:53:11.388  9819  9891 I DownloadManager: DownloadManager$3.onProgress():537 Downloading __KLP_delight__en-840 with size 31742571
+06-23 02:53:11.586   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:11.586   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:11.729  9819  9891 I XZDecompressTransform: XZDecompressTransform.wrapForRead():38 decompressing xz file android://com.google.android.inputmethod.latin/files/datadownload/shared/public/datadownloadfile_1774926962508_1435176af7c51362610b8a55a04113f80536bf26#transform=xz
+06-23 02:53:11.876   650   840 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-23 02:53:11.876   650   840 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-23 02:53:11.879   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:11.879   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:11.879   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:11.879   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:11.885  1243  3432 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-23 02:53:13.392  9819  9891 I DownloadManager: DownloadManager$4.onSuccess():587 download for __KLP_delight__en-840 is finished with files # rtx@f61d2519
+06-23 02:53:13.392  9819  9891 I DownloadManager: DownloadManager$3.onProgress():537 Downloading __KLP_delight__en-840 with size 35517944
+06-23 02:53:13.392  9819  9838 I DataFileManager: DataFileManager.addDataWithoutNotify():188 adding data en-840 mdd
+06-23 02:53:13.392  9819  9858 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=aac6e53e-5aef-49a4-aad5-aaab2912083d, tags={ com.google.android.libraries.inputmethod.mdd.MDDTaskScheduler$Worker,mdd_download_task_unmetered_battery } ]
+06-23 02:53:13.392  9819  9838 I DelightKLPDownloader: DelightKLPDownloader$2.onSuccess():233 klp en_840 downloaded with version 2026050703
+06-23 02:53:13.394   650  1675 W JobScheduler: Job didn't exist in JobStore: 9a48c5d {androidx.work.systemjobscheduler} #u0a168/69 #mdd_download_task_unmetered_battery#@androidx.work.systemjobscheduler@com.google.android.inputmethod.latin/androidx.work.impl.background.systemjob.SystemJobService
+06-23 02:53:14.881   650   840 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-23 02:53:14.881   650   840 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-23 02:53:14.889   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:14.889   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:14.889   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:14.889   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:14.891  1243  1653 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-23 02:53:19.713  3407  6721 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:19.715  3407  6721 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:19.722  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-23 02:53:19.725  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-23 02:53:27.176   650   984 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@df0a409c does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+06-23 02:53:27.183   650   984 V ActivityTaskManager: TaskLaunchParamsModifier: phase=3 task=Task{495b824 #16 type=standard I=com.taphn.jungle_runner/.MainActivity} activity=ActivityRecord{93739191 u0 com.taphn.jungle_runner/.MainActivity t-1} display-from-task=0 display-id=0 task-display-area-windowing-mode=1 suggested-display-area=DefaultTaskDisplayArea@172216423 inherit-from-task=fullscreen non-freeform-task-display-area display-area=DefaultTaskDisplayArea@172216423 skip-bounds-fullscreen
+06-23 02:53:27.183   650   984 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=com.taphn.jungle_runner/.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (com.android.shell) (BAL_ALLOW_PERMISSION) result code=0
+06-23 02:53:27.183   914   976 V WindowManagerShell: Transition requested (#82): android.os.BinderProxy@8cacf47 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=16 effectiveUid=10230 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.taphn.jungle_runner/.MainActivity } baseActivity=ComponentInfo{com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity} topActivity=ComponentInfo{com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity} origActivity=null realActivity=ComponentInfo{com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=790193 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.os.BinderProxy@16c1374} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 156 - 0, 0) topActivityInfo=ActivityInfo{8a9d09d com.taphn.jungle_runner.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isInteractive=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1280, 2856) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0} topActivityMainWindowFrame=null isAppBubble=false}, pipChange = null, remoteTransitionInfo = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, fullscreenRequestChange = null, flags = 0, debugId = 82 }
+06-23 02:53:27.184  1065  1065 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+06-23 02:53:27.189   650  1003 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:27.202   650  1003 V WindowManager: Defer transition id=82 for TaskFragmentTransaction=android.os.Binder@1adc953
+06-23 02:53:27.206   650  1709 W InputChannel-JNI: Channel already disposed.
+06-23 02:53:27.210   650   984 D ActivityManager: sync unfroze 4609 com.taphn.jungle_runner for 9
+06-23 02:53:27.214   650   984 D ActivityManager: sync unfroze 3853 com.google.android.adservices.api for 9
+06-23 02:53:27.227   650  1003 V WindowManager: Continue transition id=82 for TaskFragmentTransaction=android.os.Binder@1adc953
+06-23 02:53:27.236   525  7016 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:27.238   525  7016 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:27.239   525  7016 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:27.240  4715  4715 D ActivityThread: Package [com.google.android.gm] reported as REPLACED, but missing application info. Assuming REMOVED.
+06-23 02:53:27.244  4715  4715 D ActivityThread: Package [com.google.android.gm] reported as REPLACED, but missing application info. Assuming REMOVED.
+06-23 02:53:27.262  3853  3853 D ActivityThread: Package [com.google.android.gm] reported as REPLACED, but missing application info. Assuming REMOVED.
+06-23 02:53:27.263  3853  3853 D ActivityThread: Package [com.google.android.gm] reported as REPLACED, but missing application info. Assuming REMOVED.
+06-23 02:53:27.274   914  1032 E ConsumerBase: [ImageReader-480x480f1u2816m2-914-2] abandonLocked: ConsumerBase is abandoned!
+06-23 02:53:27.299  4609  4609 D ActivityThread: Package [com.google.android.gm] reported as REPLACED, but missing application info. Assuming REMOVED.
+06-23 02:53:27.301  4609  4609 D ActivityThread: Package [com.google.android.gm] reported as REPLACED, but missing application info. Assuming REMOVED.
+06-23 02:53:27.302   650  1003 D WindowManager: setClientSurface Surface(name=VRI-Splash Screen com.taphn.jungle_runner#497)/@0x2e5e7bc for bc59789 Splash Screen com.taphn.jungle_runner
+06-23 02:53:27.312  1065  1065 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+06-23 02:53:27.321   914   976 V RecentTasksController: Added fullscreen task: 16
+06-23 02:53:27.321   914   976 V RecentTasksController: Added fullscreen task: 15
+06-23 02:53:27.321   914   976 V RecentTasksController: Added fullscreen task: 14
+06-23 02:53:27.325  4609  4661 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+06-23 02:53:27.344   650   670 V WindowManager: Sent Transition (#82) createdAt=06-23 02:53:27.176 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=16 effectiveUid=10230 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.taphn.jungle_runner/.MainActivity } baseActivity=ComponentInfo{com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity} topActivity=ComponentInfo{com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity} origActivity=null realActivity=ComponentInfo{com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity} realActivityIsAppLockEnabled=false numActivities=1 lastActiveTime=790193 supportsMultiWindow=true supportsMultiWindowWithoutConstraints=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{8b0fcb Task{495b824 #16 type=standard I=com.taphn.jungle_runner/.MainActivity}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 156 - 0, 0) topActivityInfo=ActivityInfo{c07c3a8 com.taphn.jungle_runner.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isInteractive=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=null leafTaskBoundsFromOptions= false capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=503 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false isLeafTask= true eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 1280, 2856) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null topNonResizableActivityAspectRatio=-1.0} topActivityMainWindowFrame=null isAppBubble=false}, pipChange = null, remoteTransitionInfo = null, displayChange = null, requestedLocation = null, userChange = null, windowingLayerChange = null, fullscreenRequestChange = null, flags = 0, debugId = 82 }
+06-23 02:53:27.344   650   670 V WindowManager:     startWCT=WindowContainerTransaction { changes= {} hops= [] flags= 0 errorCallbackToken=null taskFragmentOrganizer=null }
+06-23 02:53:27.344   650   670 V WindowManager:         {WCT{RemoteToken{8b0fcb Task{495b824 #16 type=standard I=com.taphn.jungle_runner/.MainActivity}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=16#494)/@0xfe72345 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1 winMode=1 userId=0},
+06-23 02:53:27.344   650   670 V WindowManager:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{63adef5}#53)/@0x214b923 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}
+06-23 02:53:27.351   914  7531 V WindowManagerShell: onTransitionReady(transaction=2791728747399)
+06-23 02:53:27.351   914   976 V WindowManagerShell: onTransitionReady (#82) android.os.BinderProxy@8cacf47: {id=82 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+06-23 02:53:27.351   914   976 V WindowManagerShell:         {m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{63adef5}#53)/@0xb6e1879 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}
+06-23 02:53:27.362   914   976 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=82 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=16#494)/@0xfcec4c3 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1 winMode=1 userId=0},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1#34)/@0xccf6140 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1 winMode=1 userId=0},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{63adef5}#53)/@0xb6e1879 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}]}
+06-23 02:53:27.362   914   976 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@849f911 windowingMode=undefined isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5886a76, appThread = android.app.IApplicationThread$Stub$Proxy@8c97877, debugName = overlayBackTransition, filter = {types=[] flags=0x0 notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@849f911 windowingMode=undefined isCrossDisplayMove=false}]} }}
+06-23 02:53:27.363   914   976 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@386bce4, appThread = android.app.IApplicationThread$Stub$Proxy@a44154d, debugName = LauncherToDream, filter = {types=[] flags=0x0 notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false}]} }}
+06-23 02:53:27.363   914   976 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x0 checks=[{atype=standard independent=false modes=[CHANGE] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=true}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@408b802, appThread = android.app.IApplicationThread$Stub$Proxy@3532513, debugName = QuickstepDisplayMove, filter = {types=[] flags=0x0 notFlags=0x0 checks=[{atype=standard independent=false modes=[CHANGE] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=true}]} }}
+06-23 02:53:27.363   914   976 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0 notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f64c350, appThread = android.app.IApplicationThread$Stub$Proxy@149b949, debugName = QuickstepLaunchHome, filter = {types=[] flags=0x0 notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined isCrossDisplayMove=false},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined isCrossDisplayMove=false}]} }}
+06-23 02:53:27.365   914   976 V WindowManagerShell:  Checking filter Pair{{types=[OPEN,TO_FRONT] flags=0x0 notFlags=0x0 checks=[{atype=standard independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null windowingMode=freeform isCrossDisplayMove=false}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@ce5e61, appThread = null, debugName = DesktopWindowLimitUnminimize, filter = {types=[OPEN,TO_FRONT] flags=0x0 notFlags=0x0 checks=[{atype=standard independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null windowingMode=freeform isCrossDisplayMove=false}]} }}
+06-23 02:53:27.365   914   976 V WindowManagerShell: start default transition animation, info = {id=82 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=16#494)/@0xfcec4c3 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1 winMode=1 userId=0},{m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1#34)/@0xccf6140 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0 taskParent=-1 winMode=1 userId=0},{m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{63adef5}#53)/@0xb6e1879 sb=Rect(0, 0 - 1280, 2856) eb=Rect(0, 0 - 1280, 2856) epz=Point(1280, 2856) d=0}]}
+06-23 02:53:27.368   914   976 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@8e9516c animAttr=0x13 type=OPEN isEntrance=false
+06-23 02:53:27.372   914   976 V WindowManagerShell: loadAnimation: anim=android.view.animation.AnimationSet@dd01858 animAttr=0x12 type=OPEN isEntrance=true
+06-23 02:53:27.386  1065  1065 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+06-23 02:53:27.394   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:27.395   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:27.427  4609 10714 I flutter : [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+06-23 02:53:27.493   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:27.493   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:27.598   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:27.598   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:27.598   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:27.698   650   670 V WindowManager: Finish Transition (#82): created at 06-23 02:53:27.176 collect-started=0.043ms request-sent=6.71ms started=7.653ms ready=50.616ms sent=167.329ms commit=37.074ms finished=521.958ms
+06-23 02:53:27.699   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:27.699   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:27.748  4609  4609 D FlutterRenderer: Width is zero. 0,0
+06-23 02:53:27.800   650   984 W InputChannel-JNI: Channel already disposed.
+06-23 02:53:27.802   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:27.845   650   984 D CoreBackPreview: Window{48766d8 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1be7e97, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+06-23 02:53:27.850  4609  4609 D FlutterRenderer: Width is zero. 0,0
+06-23 02:53:27.853   650   984 D WindowManager: setClientSurface Surface(name=VRI-com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity#503)/@0x8781884 for 48766d8 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity
+06-23 02:53:27.860  4609  4609 D FlutterJNI: Sending viewport metrics to the engine.
+06-23 02:53:27.864  4609  4609 I Surface : Creating surface for consumer 6b8266b SurfaceView[com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity]#7(BLAST Consumer)7 with slotExpansion=1 for 64 slots
+06-23 02:53:27.902   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:28.214   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:28.219  4609  4609 D WindowLayoutComponentImpl: Register WindowLayoutInfoListener on Context=com.taphn.jungle_runner.MainActivity@3d50e62, of which baseContext=android.app.ContextImpl@430be47
+06-23 02:53:28.231  4609  4609 D FlutterJNI: Sending viewport metrics to the engine.
+06-23 02:53:28.316   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:29.270 10719 10719 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 02:53:29.270 10719 10719 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 02:53:29.271 10719 10719 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 02:53:29.272   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:29.272   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:29.272   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:29.485 10721 10721 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 02:53:29.487 10721 10721 I AndroidRuntime: Using default boot image
+06-23 02:53:29.487 10721 10721 I AndroidRuntime: Leaving lock profiling enabled
+06-23 02:53:29.528 10721 10721 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 02:53:29.534 10721 10721 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:29.536 10721 10721 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:29.537 10721 10721 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:29.539 10721 10721 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 02:53:29.539 10721 10721 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 02:53:29.552 10721 10721 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 02:53:29.552 10721 10721 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 02:53:29.556 10721 10721 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 02:53:29.556 10721 10721 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 02:53:29.557 10721 10721 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 02:53:29.557 10721 10721 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 02:53:29.557 10721 10721 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:29.557 10721 10721 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:29.557 10721 10721 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 02:53:29.557 10721 10721 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 02:53:29.557 10721 10721 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 02:53:29.557 10721 10721 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 02:53:29.559 10721 10721 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 02:53:29.562   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.562   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.562   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.563   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.563   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.563   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.563   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.564   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.564   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.564   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.564   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.564   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.565   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:29.567   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:29.668   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:29.695  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:29.697  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:29.704  3407  6721 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-23 02:53:29.706  3407  6721 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-23 02:53:30.188   650  1578 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+06-23 02:53:30.403   650   758 E system_server: Failed to read dmabuf fd references
+06-23 02:53:30.597   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.597 10721 10721 D AndroidRuntime: Shutting down VM
+06-23 02:53:30.597 10721 10730 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:30.598 10721 10731 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:30.598   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.598   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.598   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.598   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.598   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.599   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:30.616   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:30.716   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:31.572   650   767 W InputDispatcher: Not sending touch gesture to 277a3b6 ActivityRecordInputSink com.taphn.jungle_runner/.MainActivity because it has config NO_INPUT_CHANNEL
+06-23 02:53:32.949 10758 10758 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 02:53:32.950 10758 10758 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 02:53:32.950 10758 10758 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 02:53:32.952   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:32.952   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:32.952   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:33.150 10760 10760 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 02:53:33.152 10760 10760 I AndroidRuntime: Using default boot image
+06-23 02:53:33.152 10760 10760 I AndroidRuntime: Leaving lock profiling enabled
+06-23 02:53:33.179 10760 10760 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 02:53:33.183 10760 10760 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:33.184 10760 10760 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:33.184 10760 10760 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:33.185 10760 10760 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 02:53:33.186 10760 10760 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 02:53:33.194 10760 10760 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 02:53:33.195 10760 10760 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 02:53:33.199 10760 10760 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 02:53:33.199 10760 10760 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 02:53:33.199 10760 10760 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 02:53:33.199 10760 10760 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 02:53:33.199 10760 10760 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:33.199 10760 10760 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:33.200 10760 10760 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 02:53:33.200 10760 10760 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 02:53:33.200 10760 10760 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 02:53:33.200 10760 10760 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 02:53:33.202 10760 10760 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 02:53:33.204   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.204   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.204   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.204   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.204   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.204   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.205   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.205   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.205   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.205   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.205   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.205   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.206   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.206   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.206   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.206   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.206   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.206   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.208   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:33.216   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:33.317   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:34.089   650   758 E system_server: Failed to read dmabuf fd references
+06-23 02:53:34.089   650   758 E system_server: Failed to read dmabuf fd references
+06-23 02:53:34.089   650   758 E system_server: Failed to read dmabuf fd references
+06-23 02:53:34.236   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.236   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.236 10760 10760 D AndroidRuntime: Shutting down VM
+06-23 02:53:34.236   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.236   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.236   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.236   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.236 10760 10770 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:34.238 10760 10769 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:34.239   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.239   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.239   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.239   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.239   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.239   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.240   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.240   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.240   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.240   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.240   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.241   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:34.250   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:34.350   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:35.141   650   767 W InputDispatcher: Not sending touch gesture to 277a3b6 ActivityRecordInputSink com.taphn.jungle_runner/.MainActivity because it has config NO_INPUT_CHANNEL
+06-23 02:53:35.937   650   840 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-23 02:53:35.937   650   840 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-23 02:53:35.941   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:35.944   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:35.948   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:35.951   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:35.951   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:35.951   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:35.951   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:35.953  1243  3432 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-23 02:53:37.199   650   673 W ProcessStats: Tracking association SourceState{dfcac4 com.taphn.jungle_runner/10230 BTop #9800} whose proc state 2 is better than process ProcessState{33ab95f com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/10230 pkg=com.taphn.jungle_runner} proc state 14 (48 skipped)
+06-23 02:53:37.203  1065  1065 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:26)
+06-23 02:53:37.203  1065  1065 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:35)
+06-23 02:53:37.203  1065  1065 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:31)
+06-23 02:53:37.224 10787 10787 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 02:53:37.224 10787 10787 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 02:53:37.224 10787 10787 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 02:53:37.227   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:37.227   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:37.227   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:37.236   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:37.336   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:37.458 10789 10789 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 02:53:37.461 10789 10789 I AndroidRuntime: Using default boot image
+06-23 02:53:37.461 10789 10789 I AndroidRuntime: Leaving lock profiling enabled
+06-23 02:53:37.500 10789 10789 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 02:53:37.505 10789 10789 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:37.505 10789 10789 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:37.506 10789 10789 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:37.507 10789 10789 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 02:53:37.508 10789 10789 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 02:53:37.520 10789 10789 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 02:53:37.520 10789 10789 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 02:53:37.523 10789 10789 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 02:53:37.523 10789 10789 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 02:53:37.524 10789 10789 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 02:53:37.524 10789 10789 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 02:53:37.524 10789 10789 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:37.524 10789 10789 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:37.524 10789 10789 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 02:53:37.524 10789 10789 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 02:53:37.524 10789 10789 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 02:53:37.524 10789 10789 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 02:53:37.525 10789 10789 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 02:53:37.528   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.529   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.530   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.530   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.530   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.530   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.530   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.530   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.530   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.532   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.532   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.532   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.532   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.532   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.533   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.534   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.534   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.534   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.534   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.534   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.534   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.534   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:37.633   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554 10789 10789 D AndroidRuntime: Shutting down VM
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.554   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:38.555 10789 10799 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:38.555 10789 10798 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:38.565   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:38.667   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:39.481   650   767 W InputDispatcher: Not sending touch gesture to 277a3b6 ActivityRecordInputSink com.taphn.jungle_runner/.MainActivity because it has config NO_INPUT_CHANNEL
+06-23 02:53:39.719  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:39.725  3407  6721 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:39.732  3407  6721 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-23 02:53:39.733  3407  6721 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-23 02:53:39.765   650   767 W InputDispatcher: Not sending touch gesture to 277a3b6 ActivityRecordInputSink com.taphn.jungle_runner/.MainActivity because it has config NO_INPUT_CHANNEL
+06-23 02:53:40.054   650   767 W InputDispatcher: Not sending touch gesture to 277a3b6 ActivityRecordInputSink com.taphn.jungle_runner/.MainActivity because it has config NO_INPUT_CHANNEL
+06-23 02:53:40.351   650   767 W InputDispatcher: Not sending touch gesture to 277a3b6 ActivityRecordInputSink com.taphn.jungle_runner/.MainActivity because it has config NO_INPUT_CHANNEL
+06-23 02:53:41.108 10837 10837 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 02:53:41.108 10837 10837 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 02:53:41.108 10837 10837 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 02:53:41.111   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:41.111   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:41.111   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:41.307 10839 10839 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 02:53:41.309 10839 10839 I AndroidRuntime: Using default boot image
+06-23 02:53:41.309 10839 10839 I AndroidRuntime: Leaving lock profiling enabled
+06-23 02:53:41.341 10839 10839 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 02:53:41.346 10839 10839 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:41.347 10839 10839 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:41.347 10839 10839 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:41.349 10839 10839 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 02:53:41.349 10839 10839 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 02:53:41.361 10839 10839 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 02:53:41.361 10839 10839 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 02:53:41.366 10839 10839 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 02:53:41.366 10839 10839 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 02:53:41.366 10839 10839 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 02:53:41.366 10839 10839 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 02:53:41.366 10839 10839 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:41.366 10839 10839 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:41.366 10839 10839 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 02:53:41.367 10839 10839 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 02:53:41.367 10839 10839 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 02:53:41.367 10839 10839 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 02:53:41.368 10839 10839 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 02:53:41.371   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.371   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.371   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.371   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.371   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.371   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.371   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.372   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.372   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.372   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.372   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.372   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.372   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.372   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.372   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.373   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.383   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:41.486   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:41.955   650   840 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-23 02:53:41.955   650   840 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-23 02:53:41.959   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.961   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.962   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.962   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.962   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.962   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.962   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:41.962  1243  1653 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-23 02:53:42.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.392   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.392 10839 10848 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:42.392 10839 10849 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:42.392 10839 10839 D AndroidRuntime: Shutting down VM
+06-23 02:53:42.393   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.393   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.393   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.395   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.403   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.403   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.403   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.403   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.403   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.403   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.403   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.403   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.403   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.403   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:42.404   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:42.502   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:43.306   650   767 W InputDispatcher: Not sending touch gesture to 277a3b6 ActivityRecordInputSink com.taphn.jungle_runner/.MainActivity because it has config NO_INPUT_CHANNEL
+06-23 02:53:44.382 10866 10866 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 02:53:44.382 10866 10866 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 02:53:44.382 10866 10866 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 02:53:44.385   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:44.385   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:44.385   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:44.594 10868 10868 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 02:53:44.597 10868 10868 I AndroidRuntime: Using default boot image
+06-23 02:53:44.597 10868 10868 I AndroidRuntime: Leaving lock profiling enabled
+06-23 02:53:44.625 10868 10868 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 02:53:44.630 10868 10868 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:44.631 10868 10868 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:44.631 10868 10868 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:44.633 10868 10868 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 02:53:44.633 10868 10868 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 02:53:44.645 10868 10868 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 02:53:44.646 10868 10868 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 02:53:44.649 10868 10868 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 02:53:44.649 10868 10868 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 02:53:44.650 10868 10868 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 02:53:44.650 10868 10868 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 02:53:44.650 10868 10868 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:44.650 10868 10868 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:44.650 10868 10868 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 02:53:44.650 10868 10868 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 02:53:44.650 10868 10868 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 02:53:44.650 10868 10868 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 02:53:44.652 10868 10868 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.656   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.662   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.662   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.662   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.662   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.662   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.662   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.662   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.665   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.665   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.666   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.666   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.666   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.666   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.666   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:44.668   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:44.768   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:45.283   650   813 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{56}, nlmsg_type{29()}, nlmsg_flags{5(NLM_F_REQUEST|NLM_F_ACK)}, nlmsg_seq{36}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{33}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{-32723}, nla_value{04000000}, }, StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }, StructNlAttr{ nla_len{12}, nla_type{-32724}, nla_value{080000008F090000}, }, StructNlAttr{ nla_len{8}, nla_type{158}, nla_value{00000000}, }]} }
+06-23 02:53:45.285   650   813 I Nl80211Proxy: Received NLMSG_ERROR with error 0 for message GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{56}, nlmsg_type{29()}, nlmsg_flags{5(NLM_F_REQUEST|NLM_F_ACK)}, nlmsg_seq{36}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{33}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{-32723}, nla_value{04000000}, }, StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }, StructNlAttr{ nla_len{12}, nla_type{-32724}, nla_value{080000008F090000}, }, StructNlAttr{ nla_len{8}, nla_type{158}, nla_value{00000000}, }]} }
+06-23 02:53:45.335   650   809 D WifiNative: Scan result ready event
+06-23 02:53:45.335   650   813 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{20}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{37}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{5}, version{1}, reserved{0} }}, attributes{[]} }
+06-23 02:53:45.335   650   813 I Nl80211Proxy: Received NLMSG_DONE for message GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{20}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{37}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{5}, version{1}, reserved{0} }}, attributes{[]} }
+06-23 02:53:45.337   650   813 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{28}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{38}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{32}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }]} }
+06-23 02:53:45.337   650   813 I Nl80211Proxy: Received NLMSG_DONE for message GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{28}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{38}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{32}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }]} }
+06-23 02:53:45.694   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.694   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.694   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.694   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.694   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.694   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.695   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.696   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.696   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.696   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.696   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.697   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.698 10868 10878 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:45.698 10868 10868 D AndroidRuntime: Shutting down VM
+06-23 02:53:45.699   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.699   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.700 10868 10877 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:45.703   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:45.706   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.706   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.706   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.706   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.706   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.706   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.706   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:45.803   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:47.971   650   840 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-23 02:53:47.972   650   840 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-23 02:53:47.973   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:47.975   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:47.975   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:47.976   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:47.976   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:47.976   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:47.976   650   815 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:47.982  1243  4116 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-23 02:53:49.708  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:49.710  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:49.718  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-23 02:53:49.720  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-23 02:53:51.584   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:58.683 10895 10895 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 02:53:58.683 10895 10895 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 02:53:58.684 10895 10895 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 02:53:58.687   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:58.687   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:58.687   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:58.878 10897 10897 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 02:53:58.881 10897 10897 I AndroidRuntime: Using default boot image
+06-23 02:53:58.881 10897 10897 I AndroidRuntime: Leaving lock profiling enabled
+06-23 02:53:58.907 10897 10897 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 02:53:58.912 10897 10897 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:58.912 10897 10897 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:58.914 10897 10897 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 02:53:58.915 10897 10897 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 02:53:58.915 10897 10897 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 02:53:58.925 10897 10897 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 02:53:58.925 10897 10897 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 02:53:58.930 10897 10897 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 02:53:58.930 10897 10897 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 02:53:58.932 10897 10897 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 02:53:58.932 10897 10897 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 02:53:58.932 10897 10897 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:58.932 10897 10897 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 02:53:58.933 10897 10897 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 02:53:58.933 10897 10897 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 02:53:58.933 10897 10897 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 02:53:58.933 10897 10897 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 02:53:58.935 10897 10897 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 02:53:58.939   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.939   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.939   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.939   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.939   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.939   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.939   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.940   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.944   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.944   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.945   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.945   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.945   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.945   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.946   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.946   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.946   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.947   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.947   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.947   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.947   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.947   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:58.949   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:59.050   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:53:59.711  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:59.714  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 02:53:59.723  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-23 02:53:59.726  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-23 02:53:59.952   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.953 10897 10897 D AndroidRuntime: Shutting down VM
+06-23 02:53:59.953   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.953   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.953   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.953   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.953   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.953   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.953 10897 10906 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:59.953 10897 10907 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.954   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 02:53:59.966   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 02:54:00.067   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159

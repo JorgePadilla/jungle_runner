@@ -1,4 +1,5 @@
 import 'package:flame_audio/flame_audio.dart';
+import 'package:flutter/foundation.dart' show debugPrint;
 
 /// Singleton audio manager for handling all game sounds and music
 class AudioManager {
@@ -37,9 +38,9 @@ class AudioManager {
       await _preloadSound(_buttonSound);
       
       _isInitialized = true;
-      print('AudioManager: Successfully initialized');
+      debugPrint('AudioManager: Successfully initialized');
     } catch (e) {
-      print('AudioManager: Failed to initialize some sounds: $e');
+      debugPrint('AudioManager: Failed to initialize some sounds: $e');
       _isInitialized = true; // Still mark as initialized to prevent infinite retries
     }
   }
@@ -49,9 +50,9 @@ class AudioManager {
     try {
       await FlameAudio.audioCache.load(path);
       _preloadedSounds.add(path);
-      print('AudioManager: Preloaded $path');
+      debugPrint('AudioManager: Preloaded $path');
     } catch (e) {
-      print('AudioManager: Warning - Failed to preload $path: $e');
+      debugPrint('AudioManager: Warning - Failed to preload $path: $e');
     }
   }
   
@@ -62,7 +63,7 @@ class AudioManager {
     try {
       FlameAudio.play(path, volume: 0.7);
     } catch (e) {
-      print('AudioManager: Warning - Failed to play $path: $e');
+      debugPrint('AudioManager: Warning - Failed to play $path: $e');
     }
   }
 
@@ -109,9 +110,9 @@ class AudioManager {
       await FlameAudio.bgm.play(track, volume: volume);
       _isMusicPlaying = true;
       _currentTrack = track;
-      print('AudioManager: Playing $track');
+      debugPrint('AudioManager: Playing $track');
     } catch (e) {
-      print('AudioManager: Warning - Failed to play $track: $e');
+      debugPrint('AudioManager: Warning - Failed to play $track: $e');
     }
   }
 
@@ -131,9 +132,9 @@ class AudioManager {
       FlameAudio.bgm.stop();
       _isMusicPlaying = false;
       _currentTrack = null;
-      print('AudioManager: Stopped background music');
+      debugPrint('AudioManager: Stopped background music');
     } catch (e) {
-      print('AudioManager: Warning - Failed to stop background music: $e');
+      debugPrint('AudioManager: Warning - Failed to stop background music: $e');
     }
   }
 
@@ -141,9 +142,9 @@ class AudioManager {
   void pauseBackgroundMusic() {
     try {
       FlameAudio.bgm.pause();
-      print('AudioManager: Paused background music');
+      debugPrint('AudioManager: Paused background music');
     } catch (e) {
-      print('AudioManager: Warning - Failed to pause background music: $e');
+      debugPrint('AudioManager: Warning - Failed to pause background music: $e');
     }
   }
 
@@ -152,9 +153,9 @@ class AudioManager {
     if (_musicEnabled && _isMusicPlaying) {
       try {
         FlameAudio.bgm.resume();
-        print('AudioManager: Resumed background music');
+        debugPrint('AudioManager: Resumed background music');
       } catch (e) {
-        print('AudioManager: Warning - Failed to resume background music: $e');
+        debugPrint('AudioManager: Warning - Failed to resume background music: $e');
       }
     }
   }
@@ -162,7 +163,7 @@ class AudioManager {
   /// Toggle sound effects on/off
   void toggleSound(bool enabled) {
     _soundEnabled = enabled;
-    print('AudioManager: Sound effects ${enabled ? 'enabled' : 'disabled'}');
+    debugPrint('AudioManager: Sound effects ${enabled ? 'enabled' : 'disabled'}');
   }
 
   /// Toggle music on/off
@@ -175,14 +176,14 @@ class AudioManager {
       stopBackgroundMusic();
     }
     
-    print('AudioManager: Music ${enabled ? 'enabled' : 'disabled'}');
+    debugPrint('AudioManager: Music ${enabled ? 'enabled' : 'disabled'}');
   }
   
   /// Set sound effects volume
   void setSoundVolume(double volume) {
     // Note: FlameAudio doesn't have a global volume control for SFX
     // Individual play calls can have volume set
-    print('AudioManager: Sound volume set to ${(volume * 100).round()}%');
+    debugPrint('AudioManager: Sound volume set to ${(volume * 100).round()}%');
   }
   
   /// Set music volume
@@ -193,9 +194,9 @@ class AudioManager {
         FlameAudio.bgm.stop();
         FlameAudio.bgm.play(_currentTrack!, volume: volume);
       }
-      print('AudioManager: Music volume set to ${(volume * 100).round()}%');
+      debugPrint('AudioManager: Music volume set to ${(volume * 100).round()}%');
     } catch (e) {
-      print('AudioManager: Warning - Failed to set music volume: $e');
+      debugPrint('AudioManager: Warning - Failed to set music volume: $e');
     }
   }
 
@@ -207,9 +208,9 @@ class AudioManager {
       _preloadedSounds.clear();
       _isInitialized = false;
       _isMusicPlaying = false;
-      print('AudioManager: Disposed all resources');
+      debugPrint('AudioManager: Disposed all resources');
     } catch (e) {
-      print('AudioManager: Warning - Error during dispose: $e');
+      debugPrint('AudioManager: Warning - Error during dispose: $e');
     }
   }
   

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="flutter.total_distance" value="57" />
+    <long name="flutter.total_slides" value="0" />
+    <string name="flutter.active_missions">[{&quot;id&quot;:&quot;2_1782197051594_8536&quot;,&quot;type&quot;:2,&quot;title&quot;:&quot;Shield Master&quot;,&quot;description&quot;:&quot;Use 3 shields&quot;,&quot;target&quot;:3,&quot;progress&quot;:0,&quot;coinReward&quot;:50,&quot;completed&quot;:false,&quot;claimed&quot;:false},{&quot;id&quot;:&quot;3_1782197051594_1487&quot;,&quot;type&quot;:3,&quot;title&quot;:&quot;Magnetic&quot;,&quot;description&quot;:&quot;Use 1 magnet&quot;,&quot;target&quot;:1,&quot;progress&quot;:0,&quot;coinReward&quot;:25,&quot;completed&quot;:false,&quot;claimed&quot;:false},{&quot;id&quot;:&quot;1_1782197051594_9856&quot;,&quot;type&quot;:1,&quot;title&quot;:&quot;Coin Collector&quot;,&quot;description&quot;:&quot;Collect 20 coins in one run&quot;,&quot;target&quot;:20,&quot;progress&quot;:10,&quot;coinReward&quot;:30,&quot;completed&quot;:false,&quot;claimed&quot;:false}]</string>
+    <long name="flutter.total_jumps" value="6" />
+    <long name="flutter.high_score" value="29" />
+    <long name="flutter.total_runs" value="2" />
+    <long name="flutter.daily_streak" value="1" />
+    <long name="flutter.last_daily_reward" value="1782197054039" />
+    <string name="flutter.run_history">VGhpcyBpcyB0aGUgcHJlZml4IGZvciBhIGxpc3Qu![&quot;1782198508356|29|0|0|0|0|4&quot;,&quot;1782198183211|28|10|0|0|0|2&quot;]</string>
+    <long name="flutter.total_coins_earned" value="10" />
+    <long name="flutter.total_coins" value="60" />
+    <long name="flutter.death_count" value="2" />
+    <boolean name="flutter.has_seen_tutorial" value="true" />
+</map>

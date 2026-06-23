@@ -1,0 +1,1523 @@
+06-23 03:08:10.932 12959 12959 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 03:08:10.933 12959 12959 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.935   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.937   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.938   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.938   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.938   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.938   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.938   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.938   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.938   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.938   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.938   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:10.941  1622  1622 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.signin.service.INTERNAL_START id=identifierhack:463dd653-c7bd-483f-a0bc-16ec084ce45b xflg=0x4 pkg=com.google.android.gms (has extras) }
+06-23 03:08:10.943 12908 12961 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-23 03:08:10.943 12908 12961 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-23 03:08:10.943 12908 12961 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+06-23 03:08:10.977   650  1013 W InputChannel-JNI: Channel already disposed.
+06-23 03:08:10.988  1243  1964 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-23 03:08:11.016   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:11.033 12908 12961 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+06-23 03:08:11.033 12908 12961 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/com.android.location.provider.jar
+06-23 03:08:11.033 12908 12961 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/com.android.media.remotedisplay.jar
+06-23 03:08:11.034 12908 12961 D nativeloader: Configuring clns-11 for other apk /system_ext/framework/com.android.extensions.appfunctions.jar. target_sdk_version=37, uses_libraries=ALL, library_path=/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/lib/arm64:/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+06-23 03:08:11.035 12908 12961 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+06-23 03:08:11.035 12908 12961 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+06-23 03:08:11.039 12908 12961 W n.jungle_runner: Loading /data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/base.odex non-executable as it requires an image which we failed to load
+06-23 03:08:11.040 12908 12961 D nativeloader: Configuring clns-12 for other apk /data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/lib/arm64:/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+06-23 03:08:11.051   650  1013 D ConnectivityService: requestNetwork for uid/pid:10230/12908 activeRequest: null callbackRequest: 615 [NetworkRequest [ REQUEST id=616, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST
+06-23 03:08:11.052   650   809 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=616, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.052   650   809 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=616, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.052   650   809 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=616, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.052   650   809 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=616, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.055  1622  1622 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.signin.service.INTERNAL_START id=identifierhack:9e59790d-72d9-4a65-8094-d88a1e667c9e xflg=0x4 pkg=com.google.android.gms (has extras) }
+06-23 03:08:11.083   650  1013 W InputChannel-JNI: Channel already disposed.
+06-23 03:08:11.083  2242  2252 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+06-23 03:08:11.084  2242  2252 W libc    : Access denied finding property "service.adb.tls.port"
+06-23 03:08:11.081  2242  2242 W binder:2242_1: type=1400 audit(0.0:179): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=52 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+06-23 03:08:11.088 12908 12961 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-23 03:08:11.088 12908 12961 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-23 03:08:11.088 12908 12961 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+06-23 03:08:11.105  1243  1964 W GmsUrlRequestImpl: [https://android.googleapis.com/auth/devicekey] Content-Type header is overwritten.
+06-23 03:08:11.106  1243  1964 W GLSUser : [AppCertManager] Exception while requesting key: 
+06-23 03:08:11.106  1243  1964 W GLSUser : java.util.concurrent.ExecutionException: cwpp: Failed to process request
+06-23 03:08:11.106  1243  1964 W GLSUser : Caused by: cwsv: Connectivity error
+06-23 03:08:11.106  1243  1964 W GLSUser : Caused by: java.io.IOException
+06-23 03:08:11.106  1243  1964 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-23 03:08:11.106  1243  4116 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-23 03:08:11.106  1243  4116 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-23 03:08:11.111  1622  6337 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+06-23 03:08:11.116   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:11.129 12908 12908 I WebViewFactory: Loading com.google.android.webview version 147.0.7727.24 (code 772702403)
+06-23 03:08:11.133 12908 12908 V ResourcesManager: The following library key has been added: ResourcesKey{ mHash=d748c6dd mResDir=null mSplitDirs=[] mOverlayDirs=[/product/overlay/EmulationPixel9Pro/EmulationPixel9ProOverlay.apk,/product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk] mLibDirs=[/data/app/~~rwVekDIT55_8t6S_JJqcJw==/com.google.android.webview-05fo4-HqGESvKqfO0xkGGw==/base.apk,/system/framework/android.test.base.jar,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v37 mCompatInfo={480dpi always-compat} mLoaders=[]}
+06-23 03:08:11.134 12908 12908 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+06-23 03:08:11.134 12908 12908 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+06-23 03:08:11.136 12908 12908 W n.jungle_runner: Loading /data/app/~~rwVekDIT55_8t6S_JJqcJw==/com.google.android.webview-05fo4-HqGESvKqfO0xkGGw==/oat/arm64/base.odex non-executable as it requires an image which we failed to load
+06-23 03:08:11.138 12908 12908 D nativeloader: Configuring clns-13 for other apk /data/app/~~rwVekDIT55_8t6S_JJqcJw==/com.google.android.webview-05fo4-HqGESvKqfO0xkGGw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~rwVekDIT55_8t6S_JJqcJw==/com.google.android.webview-05fo4-HqGESvKqfO0xkGGw==/lib/arm64:/data/app/~~rwVekDIT55_8t6S_JJqcJw==/com.google.android.webview-05fo4-HqGESvKqfO0xkGGw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+06-23 03:08:11.155  1622 12978 W PlayGamesServices[GameAgent]: GameNetworkException error when reporting played
+06-23 03:08:11.159  1622 12991 W GameAgent: aeal{code=UNAVAILABLE, description=aeal{code=UNAVAILABLE, description=Unable to resolve host gameswhitelisted.googleapis.com, cause=java.net.UnknownHostException: Unable to resolve host "gameswhitelisted.googleapis.com": No address associated with hostname
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at java.net.Inet6AddressImpl.lookupHostByName(Inet6AddressImpl.java:156)
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:103)
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at java.net.InetAddress.getAllByName(InetAddress.java:1152)
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at java.lang.Thread.run(Thread.java:1572)
+06-23 03:08:11.159  1622 12991 W GameAgent: Caused by: android.system.GaiException: android_getaddrinfo failed: EAI_NODATA (No address associated with hostname)
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at libcore.io.Linux.android_getaddrinfo(Native Method)
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at libcore.io.ForwardingOs.android_getaddrinfo(ForwardingOs.java:134)
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at libcore.io.BlockGuardOs.android_getaddrinfo(BlockGuardOs.java:222)
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at libcore.io.ForwardingOs.android_getaddrinfo(ForwardingOs.java:134)
+06-23 03:08:11.159  1622 12991 W GameAgent: 	at java.net.Inet6AddressImpl.lookupHostByName(Inet6AddressImpl.java:135)
+06-23 03:08:11.169 12908 12908 D nativeloader: Load /data/app/~~rwVekDIT55_8t6S_JJqcJw==/com.google.android.webview-05fo4-HqGESvKqfO0xkGGw==/base.apk!/lib/arm64-v8a/libwebviewchromium.so using class loader ns clns-13 (caller=/data/app/~~rwVekDIT55_8t6S_JJqcJw==/com.google.android.webview-05fo4-HqGESvKqfO0xkGGw==/base.apk): ok
+06-23 03:08:11.172 12908 12908 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-13 (caller=/data/app/~~rwVekDIT55_8t6S_JJqcJw==/com.google.android.webview-05fo4-HqGESvKqfO0xkGGw==/base.apk): ok
+06-23 03:08:11.177 12908 13014 E chromium: [0623/030811.175851:ERROR:android_webview/browser/variations/variations_seed_loader.cc:39] Seed missing signature.
+06-23 03:08:11.178 12908 13014 I chromium: [0623/030811.178043:INFO:android_webview/browser/variations/variations_seed_loader.cc:67] Failed to open file for reading.: No such file or directory (2)
+06-23 03:08:11.186 12908 12908 I cr_LibraryLoader: Successfully loaded native library
+06-23 03:08:11.203   650   728 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@a7edc550 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+06-23 03:08:11.217   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:11.222 12908 13023 W chromium: [WARNING:net/dns/dns_config_service_android.cc:69] Failed to read DnsConfig.
+06-23 03:08:11.224 13018 13018 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 03:08:11.226   650   666 I ActivityManager: Start proc 13018:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i10 for bound-service {com.taphn.jungle_runner/org.chromium.content.app.SandboxedProcessService0:0}
+06-23 03:08:11.239 13018 13018 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+06-23 03:08:11.240 13018 13018 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+06-23 03:08:11.258  3853 12856 W adservices: Skip logging because Cobalt logger is null
+06-23 03:08:11.261   650   666 D ConnectivityService: requestNetwork for uid/pid:10230/12908 activeRequest: null callbackRequest: 617 [NetworkRequest [ REQUEST id=618, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP
+06-23 03:08:11.262   650   809 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=618, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.262   650   809 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=618, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.262   650   809 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=618, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.262   650   809 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=618, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.319   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:11.327 12908 13052 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-23 03:08:11.327 12908 13052 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-23 03:08:11.327 12908 13052 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+06-23 03:08:11.339 12908 13052 I Ads     : This request is sent from a test device.
+06-23 03:08:11.361 12908 13029 W cr_media: getBluetoothAdapter() requires BLUETOOTH permission
+06-23 03:08:11.377   650   666 D ConnectivityService: requestNetwork for uid/pid:10230/12908 activeRequest: null callbackRequest: 620 [NetworkRequest [ REQUEST id=621, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+06-23 03:08:11.377 13018 13048 I cr_LibraryLoader: Successfully loaded native library
+06-23 03:08:11.378 13018 13048 W chromium: [WARNING:content/app/android/content_main_android.cc:82] android_setCpu already initialized
+06-23 03:08:11.378   650   809 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=621, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.378   650   809 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=621, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.378   650   809 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=621, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.378   650   809 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=621, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.381 12908 13057 D vulkan  : searching for layers in '/data/app/~~jPWlwT337Pj2CKeQz6WgPA==/com.taphn.jungle_runner-DUcbswWKkQxbBN_CYunDzQ==/lib/arm64'
+06-23 03:08:11.381 12908 13057 D vulkan  : searching for layers in '/data/app/~~jPWlwT337Pj2CKeQz6WgPA==/com.taphn.jungle_runner-DUcbswWKkQxbBN_CYunDzQ==/base.apk!/lib/arm64-v8a'
+06-23 03:08:11.387 13018 13048 W chromium: [WARNING:content/child/runtime_features.cc:537] Fenced frames cannot be enabled in this configuration. Use --enable-features=FencedFrames instead.
+06-23 03:08:11.387 13018 13048 W chromium: [WARNING:content/child/runtime_features.cc:562] Topics cannot be enabled in this configuration. Use --enable-features=BrowsingTopics in addition.
+06-23 03:08:11.387 13018 13048 W chromium: [WARNING:content/child/runtime_features.cc:583] SharedStorage cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI in addition.
+06-23 03:08:11.402   650   666 D ConnectivityService: requestNetwork for uid/pid:10230/12908 activeRequest: null callbackRequest: 622 [NetworkRequest [ REQUEST id=623, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+06-23 03:08:11.403   650   809 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=623, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.403   650   809 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=623, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.403   650   809 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=623, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.403   650   809 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=623, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: com.taphn.jungle_runner UnderlyingNetworks: Null] ]
+06-23 03:08:11.419   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:11.473 12908 13057 D vulkan  : added global layer 'VK_LAYER_KHRONOS_validation' from library '/data/app/~~jPWlwT337Pj2CKeQz6WgPA==/com.taphn.jungle_runner-DUcbswWKkQxbBN_CYunDzQ==/base.apk!/lib/arm64-v8a/libVkLayer_khronos_validation.so'
+06-23 03:08:11.494 12908 13057 W libc    : Access denied finding property "vendor.mesa.vk.wsi.headless.swa"
+06-23 03:08:11.521   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:11.543   650   666 I AppsFilter: interaction: PackageSetting{35438f4 com.taphn.jungle_runner/10230} -> PackageSetting{28c15f1 com.google.android.apps.maps/10169} BLOCKED
+06-23 03:08:11.559 12908 12908 I flutter : AudioManager: Preloaded sfx/jump.wav
+06-23 03:08:11.579 12908 12908 I flutter : AudioManager: Preloaded sfx/coin.wav
+06-23 03:08:11.585 13018 13048 E ashmem  : readlink(/proc/self/fd/114) failed: Operation not permitted
+06-23 03:08:11.586 13018 13048 E ashmem  : readlink(/proc/self/fd/115) failed: Operation not permitted
+06-23 03:08:11.586 13018 13048 E ashmem  : readlink(/proc/self/fd/116) failed: Operation not permitted
+06-23 03:08:11.588 13018 13103 E ashmem  : readlink(/proc/self/fd/117) failed: Operation not permitted
+06-23 03:08:11.590 13018 13103 E ashmem  : readlink(/proc/self/fd/118) failed: Operation not permitted
+06-23 03:08:11.590 13018 13103 E ashmem  : readlink(/proc/self/fd/120) failed: Operation not permitted
+06-23 03:08:11.592 13018 13048 E ashmem  : readlink(/proc/self/fd/119) failed: Operation not permitted
+06-23 03:08:11.592 13018 13048 E ashmem  : readlink(/proc/self/fd/119) failed: Operation not permitted
+06-23 03:08:11.598 12908 12908 I flutter : AudioManager: Preloaded sfx/death.wav
+06-23 03:08:11.612 12908 13106 W Ads     : Invoke Firebase method getInstance error.
+06-23 03:08:11.613 12908 12908 I flutter : AudioManager: Preloaded sfx/powerup.wav
+06-23 03:08:11.614 12908 13106 W Ads     : The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+06-23 03:08:11.614 12908 13052 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.CACHE
+06-23 03:08:11.621 12908 12908 I flutter : AudioManager: Preloaded sfx/button.wav
+06-23 03:08:11.625 12908 12908 I flutter : AudioManager: Successfully initialized
+06-23 03:08:11.627 12908 12908 I flutter : [PlayGames] Initializing Play Games Services...
+06-23 03:08:11.636 12908 12908 I flutter : [PlayGames] Attempting sign-in...
+06-23 03:08:11.637   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:11.652  1622  1622 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ads.service.CACHE xflg=0x4 pkg=com.google.android.gms }
+06-23 03:08:11.652  1622  1622 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ads.service.CACHE xflg=0x4 pkg=com.google.android.gms }
+06-23 03:08:11.656 12908 12995 W Ads     : Not retrying to fetch app settings
+06-23 03:08:11.659 12908 13118 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+06-23 03:08:11.660 12908 13052 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-23 03:08:11.660 12908 13052 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-23 03:08:11.660 12908 13052 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+06-23 03:08:11.662 12908 13052 I Ads     : This request is sent from a test device.
+06-23 03:08:11.666  1622  1622 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ads.service.START xflg=0x4 pkg=com.google.android.gms }
+06-23 03:08:11.666  1622  1622 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ads.service.START xflg=0x4 pkg=com.google.android.gms }
+06-23 03:08:11.690   650  1578 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+06-23 03:08:11.765  1622  1622 I Ads     : Received log message: <Google:HTML> You are currently using version 260480999.254715000.1 of the SDK, which is out of date. Please consider updating your SDK to the most recent SDK version to get the latest features and bug fixes. The latest SDK can be installed from https://goo.gle/android-install-instructions. More information about the SDK deprecation schedule is available at https://developers.google.com/admob/android/deprecation.
+06-23 03:08:11.782  1622 11515 I Ads     : SDK version: afma-sdk-a-v260480999.254715000.1
+06-23 03:08:11.782  1622 11515 I Ads     : HTTP timeout: 60000 milliseconds.
+06-23 03:08:11.784 12908 12994 W Ads     : Not retrying to fetch app settings
+06-23 03:08:11.786  1622 11515 W Ads     : Error while connecting to ad server: Unable to resolve host "googleads.g.doubleclick.net": No address associated with hostname
+06-23 03:08:11.796 12908 12908 I flutter : [PlayGames] Player state changed: JorgePadillaHN
+06-23 03:08:11.800 12908 12908 I flutter : [PlayGames] Player state changed: JorgePadillaHN
+06-23 03:08:11.801 12908 12908 I flutter : [PlayGames] Sign-in result: Success
+06-23 03:08:11.801 12908 12908 I flutter : [PlayGames] Initialized successfully. isSignedIn=true, player=JorgePadillaHN
+06-23 03:08:11.801 12908 12908 I flutter : Services initialized successfully
+06-23 03:08:11.804 12908 12908 I Ads     : Ad failed to load : 0
+06-23 03:08:11.832  1622 13121 I Ads     : SDK version: afma-sdk-a-v260480999.254715000.1
+06-23 03:08:11.832  1622 13121 I Ads     : HTTP timeout: 60000 milliseconds.
+06-23 03:08:11.832  1622 13121 W Ads     : Error while connecting to ad server: Unable to resolve host "googleads.g.doubleclick.net": No address associated with hostname
+06-23 03:08:12.180 12908 12908 I Ads     : JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1054)
+06-23 03:08:12.180 12908 12908 I chromium: [INFO:CONSOLE:1054] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1054)
+06-23 03:08:12.184 12908 12908 I flutter : Interstitial ad failed to load: LoadAdError(code: 0, domain: com.google.android.gms.ads, message: Error while connecting to ad server: Unable to resolve host "googleads.g.doubleclick.net": No address associated with hostname, responseInfo: ResponseInfo(responseId: null, mediationAdapterClassName: , adapterResponses: [], loadedAdapterResponseInfo: null), responseExtras: {})
+06-23 03:08:12.199 12908 12908 I Ads     : Ad failed to load : 0
+06-23 03:08:12.242   650   670 I ActivityTaskManager: Displayed com.taphn.jungle_runner/.MainActivity for user 0: +2s710ms
+06-23 03:08:12.242   650   670 I ActivityTaskManager: Fully drawn com.taphn.jungle_runner/.MainActivity: +2s710ms
+06-23 03:08:12.244  1065  1065 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:26)
+06-23 03:08:12.244  1065  1065 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:35)
+06-23 03:08:12.244  1065  1065 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 7226a759aa2bb3787a79806f85d80eaad84f1f1e15acd6db988f2df789d1680d:31)
+06-23 03:08:12.286 12908 12908 I flutter : Rewarded ad failed to load: LoadAdError(code: 0, domain: com.google.android.gms.ads, message: Error while connecting to ad server: Unable to resolve host "googleads.g.doubleclick.net": No address associated with hostname, responseInfo: ResponseInfo(responseId: null, mediationAdapterClassName: , adapterResponses: [], loadedAdapterResponseInfo: null), responseExtras: {})
+06-23 03:08:12.296   650   777 I ImeTracker: com.taphn.jungle_runner:6533420a: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false userId 0 displayId 0
+06-23 03:08:12.298   650  1711 W InputChannel-JNI: Channel already disposed.
+06-23 03:08:12.301  9819  9819 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1454 onStartInput(EditorInfo{EditorInfo{packageName=com.taphn.jungle_runner, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+06-23 03:08:12.301  9819  9819 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():326 Null input view, cannot update padding!
+06-23 03:08:12.302   650   666 W PackageConfigPersister: App-specific configuration not found for packageName: com.taphn.jungle_runner and userId: 0
+06-23 03:08:12.314 12908 12908 I ImeTracker: com.taphn.jungle_runner:6533420a: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+06-23 03:08:12.328   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.328   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.328   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.328   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.328   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.329   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.329   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.329   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.330   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.330   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.330   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.330   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:12.335   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.335   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.344 12959 12975 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:12.344 12959 13129 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:12.344 12959 13135 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:12.344 12959 12973 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:12.344 12959 12959 D AndroidRuntime: Shutting down VM
+06-23 03:08:12.435   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.435   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.536   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.536   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.637   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.637   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.737   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.737   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.839   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.839   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.939   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:12.939   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.040   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.040   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.142   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.142   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.243   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.243   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.349   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.349   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.450   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.450   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.551   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.551   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.652   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.652   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.753   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.753   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.854   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.854   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.956   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:13.956   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.058   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.058   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.170   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.170   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.266   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.266   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.366   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.367   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.424 13146 13146 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 03:08:14.424 13146 13146 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 03:08:14.424 13146 13146 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 03:08:14.425   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.426   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.426   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.426   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.426   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.426   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.467   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.467   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.568   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.568   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.670   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.670   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.709 13148 13148 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 03:08:14.724 13148 13148 I AndroidRuntime: Using default boot image
+06-23 03:08:14.724 13148 13148 I AndroidRuntime: Leaving lock profiling enabled
+06-23 03:08:14.775   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.775   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.805 13148 13148 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 03:08:14.818 13148 13148 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:14.824 13148 13148 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:14.826 13148 13148 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:14.828 13148 13148 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 03:08:14.829 13148 13148 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 03:08:14.845 13148 13148 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 03:08:14.845 13148 13148 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 03:08:14.850 13148 13148 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 03:08:14.850 13148 13148 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 03:08:14.851 13148 13148 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 03:08:14.851 13148 13148 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 03:08:14.851 13148 13148 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:14.851 13148 13148 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:14.851 13148 13148 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 03:08:14.851 13148 13148 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 03:08:14.851 13148 13148 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 03:08:14.851 13148 13148 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 03:08:14.853 13148 13148 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 03:08:14.856   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.857   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.857   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.858   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.858   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.859   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.859   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.859   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.859   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.859   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.859   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.859   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.861   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.861   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.861   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.861   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.861   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.861   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.861   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.861   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:14.874   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.875   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.986   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:14.986   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.086   650   728 W NotificationService: Toast already killed. pkg=com.google.android.gms token=android.os.BinderProxy@8b835f9
+06-23 03:08:15.087   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.087   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.188   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.188   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.289   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.290   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.389   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.390   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.492   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.492   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.598   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.598   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.704   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.704   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.726 12908 12908 I flutter : AudioManager: Stopped background music
+06-23 03:08:15.883 12908 12908 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@31d89f0
+06-23 03:08:15.884   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.884   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:15.886   650  1013 D CoreBackPreview: Window{de6e882 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5567b4a, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+06-23 03:08:15.894 12908 13052 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-23 03:08:15.894 12908 13052 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-23 03:08:15.894 12908 13052 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+06-23 03:08:15.894 12908 12908 I Surface : Creating surface for consumer ImageReader-1x1f22m7-12908-0 with slotExpansion=1 for 64 slots
+06-23 03:08:15.910 12908 13052 I Ads     : This request is sent from a test device.
+06-23 03:08:15.930 12908 13106 W Ads     : Not retrying to fetch app settings
+06-23 03:08:15.947  1622  1622 I Ads     : Received log message: <Google:HTML> You are currently using version 260480999.254715000.1 of the SDK, which is out of date. Please consider updating your SDK to the most recent SDK version to get the latest features and bug fixes. The latest SDK can be installed from https://goo.gle/android-install-instructions. More information about the SDK deprecation schedule is available at https://developers.google.com/admob/android/deprecation.
+06-23 03:08:15.954  1622 13121 I Ads     : SDK version: afma-sdk-a-v260480999.254715000.1
+06-23 03:08:15.954  1622 13121 I Ads     : HTTP timeout: 60000 milliseconds.
+06-23 03:08:15.955  1622 13121 W Ads     : Error while connecting to ad server: Unable to resolve host "googleads.g.doubleclick.net": No address associated with hostname
+06-23 03:08:16.070 12908 12908 I Surface : Creating surface for consumer ImageReader-960x150f22m7-12908-1 with slotExpansion=1 for 64 slots
+06-23 03:08:16.099   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.099   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.119 12908 12908 I Ads     : Ad failed to load : 0
+06-23 03:08:16.124   650  1013 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fa747da callingPack=com.taphn.jungle_runner
+06-23 03:08:16.128   650  2483 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fa747da callingPack=com.taphn.jungle_runner
+06-23 03:08:16.131   650  2483 D CoreBackPreview: Window{de6e882 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@49f3abb, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+06-23 03:08:16.154 12908 12908 I flutter : Banner ad failed to load: LoadAdError(code: 0, domain: com.google.android.gms.ads, message: Error while connecting to ad server: Unable to resolve host "googleads.g.doubleclick.net": No address associated with hostname, responseInfo: ResponseInfo(responseId: null, mediationAdapterClassName: , adapterResponses: [], loadedAdapterResponseInfo: null), responseExtras: {})
+06-23 03:08:16.156   650  2483 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fa747da callingPack=com.taphn.jungle_runner
+06-23 03:08:16.193 12908 12941 E ConsumerBase: [ImageReader-1x1f22m7-12908-0] abandonLocked: ConsumerBase is abandoned!
+06-23 03:08:16.199   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.199   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.213 12908 12908 D AudioSystem: onNewServiceWithAdapter: media.audio_flinger service obtained 0xb4007b0348129de0
+06-23 03:08:16.253 12908 12908 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+06-23 03:08:16.285   650  1513 I MediaFocusControl: requestAudioFocus() from uid/pid 10230/12908 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fa747da callingPack=com.taphn.jungle_runner req=1 flags=0x0 sdk=36
+06-23 03:08:16.285   650  1513 I AS.FadeOutManager: unfadeOutUid() uid:10230
+06-23 03:08:16.296 12908 12908 I flutter : AudioManager: Playing music/jungle_groove.mp3
+06-23 03:08:16.300   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.300   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.303   540 13172 D CCodecConfig: read media type: audio/mpeg
+06-23 03:08:16.305   540 13172 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-23 03:08:16.307   540 13172 D CCodecConfig: no c2 equivalents for encoder-padding
+06-23 03:08:16.307   540 13172 D CCodec  :   int32_t encoder-padding = 1152
+06-23 03:08:16.307   540 13172 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-23 03:08:16.325   650  1013 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:16.326   650  1709 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:16.400   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.400   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.409 12908 13174 D ProfileInstaller: Installing profile for com.taphn.jungle_runner
+06-23 03:08:16.419   476   566 D AudioFlinger: mixer(0xb4007d28ad3a3790) throttle end: throttle time(33)
+06-23 03:08:16.570   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.571   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.640   476   566 D AudioFlinger: mixer(0xb4007d28ad3a3790) throttle end: throttle time(26)
+06-23 03:08:16.651   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.651   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.754   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.754   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.837  1622  1622 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ads.service.START xflg=0x4 pkg=com.google.android.gms }
+06-23 03:08:16.855   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.855   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.956   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:16.956   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.056   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.056   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.158   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.158   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.258   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.258   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.311 13148 13148 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@9041; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(640, 2709 - 640, 2709); boundsInWindow: Rect(640, 2709 - 640, 2709); packageName: com.taphn.jungle_runner; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+06-23 03:08:17.316   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.316   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.316   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.316   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.316   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.316   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.317   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.317   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.317   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.317   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.318 13148 13148 D AndroidRuntime: Shutting down VM
+06-23 03:08:17.318   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.320   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:17.340 13148 13158 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:17.346 13148 13157 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:17.347 13148 13175 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:17.411   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.411   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.500   476   566 D AudioFlinger: mixer(0xb4007d28ad3a3790) throttle end: throttle time(7)
+06-23 03:08:17.512   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.512   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.616   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.616   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.717   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.717   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.818   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.818   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.919   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:17.919   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.020   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.021   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.049 10156 10200 E eyao    : 	at tk_trace.handleBroadcast(Started After:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 	at tk_trace.Broadcast to com.google.android.libraries.assistant.contexttrigger.impl.ContextTriggerBroadcastReceiver_Receiver TIME TRIGGER ALLOW IDLE ACTION(Started After:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.handleBroadcast 44 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.Broadcast to com.google.android.libraries.assistant.contexttrigger.impl.ContextTriggerBroadcastReceiver_Receiver TIME TRIGGER ALLOW IDLE ACTION 0 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.handleBroadcast 44 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.Broadcast to com.google.android.libraries.assistant.contexttrigger.impl.ContextTriggerBroadcastReceiver_Receiver TIME TRIGGER ALLOW IDLE ACTION 0 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.ADD_FILE_GROUP_FINISHED(unfinished)(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.handleBroadcast 44 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.Broadcast to com.google.android.libraries.assistant.contexttrigger.impl.ContextTriggerBroadcastReceiver_Receiver TIME TRIGGER ALLOW IDLE ACTION 0 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.ADD_FILE_GROUP_START(unfinished)(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.handleBroadcast 44 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.Broadcast to com.google.android.libraries.assistant.contexttrigger.impl.ContextTriggerBroadcastReceiver_Receiver TIME TRIGGER ALLOW IDLE ACTION 0 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.handleBroadcast 44 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.Broadcast to com.google.android.libraries.assistant.contexttrigger.impl.ContextTriggerBroadcastReceiver_Receiver TIME TRIGGER ALLOW IDLE ACTION 0 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.handleBroadcast 44 ms(Unknown Source:0)
+06-23 03:08:18.049 10156 10200 E eyao    : 		at tk_trace.Broadcast to com.google.android.libraries.assistant.contexttrigger.impl.ContextTriggerBroadcastReceiver_Receiver TIME TRIGGER ALLOW IDLE ACTION 0 ms(Unknown Source:0)
+06-23 03:08:18.121   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.121   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.213   650  1513 W ProcessStats: Tracking association SourceState{2f424d9 system/1000 ImpBg #10526} whose proc state 6 is better than process ProcessState{c2c9e51 com.google.android.apps.photos/10172 pkg=com.google.android.apps.photos (sub)} proc state 14 (105 skipped)
+06-23 03:08:18.221   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.221   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.259   650  1513 W JobInfo : Job 'com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskJobService#1043' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+06-23 03:08:18.321   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.321   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.422   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.422   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.438 12908 12908 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@31d89f0
+06-23 03:08:18.438   650  2107 D CoreBackPreview: Window{de6e882 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@db31267, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+06-23 03:08:18.439   650  2107 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fa747da callingPack=com.taphn.jungle_runner
+06-23 03:08:18.440   650  1711 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:18.440   650  1709 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:18.443   650  1709 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fa747da callingPack=com.taphn.jungle_runner
+06-23 03:08:18.463   650  1709 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fa747da callingPack=com.taphn.jungle_runner
+06-23 03:08:18.465   540 13172 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-23 03:08:18.469 12908 12908 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+06-23 03:08:18.469 12908 12908 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+06-23 03:08:18.525   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.525   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.536 12908 12908 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+06-23 03:08:18.567   650  2107 I MediaFocusControl: requestAudioFocus() from uid/pid 10230/12908 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fa747da callingPack=com.taphn.jungle_runner req=1 flags=0x0 sdk=36
+06-23 03:08:18.573   650  2107 I AS.FadeOutManager: unfadeOutUid() uid:10230
+06-23 03:08:18.590   540 13198 D CCodecConfig: read media type: audio/mpeg
+06-23 03:08:18.591   540 13198 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-23 03:08:18.591   540 13198 D CCodecConfig: no c2 equivalents for encoder-padding
+06-23 03:08:18.592   540 13198 D CCodec  :   int32_t encoder-padding = 2352
+06-23 03:08:18.592   540 13198 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-23 03:08:18.599 12908 12908 I flutter : AudioManager: Playing music/jungle_theme.mp3
+06-23 03:08:18.608   650  1513 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:18.608   650  1709 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:18.626   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.626   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.726   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.726   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.832   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.832   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.933   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:18.933   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.034   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.034   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.134   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.134   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.234   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.234   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.335   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.335   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.437   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.437   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.538   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.538   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.639   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.640   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.701  3407  3409 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 03:08:19.704  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 03:08:19.712  3407  6721 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-23 03:08:19.714  3407  3409 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-23 03:08:19.740   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.740   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.840   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.840   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.941   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:19.941   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.041   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.041   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.142   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.142   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.289   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.289   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.341   476   566 D AudioFlinger: mixer(0xb4007d28ad3a3790) throttle end: throttle time(14)
+06-23 03:08:20.403   476   566 D AudioFlinger: mixer(0xb4007d28ad3a3790) throttle end: throttle time(9)
+06-23 03:08:20.411   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.411   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.449   476   566 D AudioFlinger: mixer(0xb4007d28ad3a3790) throttle end: throttle time(4)
+06-23 03:08:20.517   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.517   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.618   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.618   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.718   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.718   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.819   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.819   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.906 13208 13208 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 03:08:20.907 13208 13208 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 03:08:20.907 13208 13208 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 03:08:20.909   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.909   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.909   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.910   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.920   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:20.920   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.021   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.021   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.122   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.122   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.136 13210 13210 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 03:08:21.139 13210 13210 I AndroidRuntime: Using default boot image
+06-23 03:08:21.139 13210 13210 I AndroidRuntime: Leaving lock profiling enabled
+06-23 03:08:21.168 13210 13210 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 03:08:21.173 13210 13210 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:21.174 13210 13210 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:21.174 13210 13210 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:21.176 13210 13210 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 03:08:21.176 13210 13210 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 03:08:21.188 13210 13210 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 03:08:21.189 13210 13210 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 03:08:21.191 13210 13210 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 03:08:21.191 13210 13210 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 03:08:21.192 13210 13210 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 03:08:21.192 13210 13210 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 03:08:21.192 13210 13210 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:21.192 13210 13210 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:21.192 13210 13210 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 03:08:21.192 13210 13210 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 03:08:21.192 13210 13210 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 03:08:21.192 13210 13210 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 03:08:21.193 13210 13210 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 03:08:21.196   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.196   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.196   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.196   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.196   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.196   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.197   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.197   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.197   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.197   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.197   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.197   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.200   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.202   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.202   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.202   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.203   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.203   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:21.222   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.222   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.323   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.323   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.424   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.424   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.525   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.525   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.627   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.627   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.727   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.727   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.835   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.835   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.935   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:21.936   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.036   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.036   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.136   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.137   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.234   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.234   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.234 13210 13220 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:22.234 13210 13219 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:22.234   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.234   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.234 13210 13210 D AndroidRuntime: Shutting down VM
+06-23 03:08:22.235   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.235   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.235   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.235   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.237   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.237   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.237   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.237   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.237   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:22.237   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.337   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.337   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.439   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.439   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.540   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.540   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.641   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.641   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.742   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.742   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.843   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.843   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.949   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:22.949   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.050   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.050   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.151   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.151   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.244   650   728 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@c5b29cf callingPack=com.taphn.jungle_runner
+06-23 03:08:23.252   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.252   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.310 12908 13241 I ApexCodecsLazy: ApexCodecs loaded
+06-23 03:08:23.321 12908 13242 D CCodecConfig: read media type: audio/raw
+06-23 03:08:23.327 12908 13242 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+06-23 03:08:23.330 12908 13242 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+06-23 03:08:23.352   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.352   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.362   650  1711 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:23.362   650  1711 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:23.453   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.453   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.553   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.553   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.622   650  1013 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:23.622   650   728 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:23.627   650  1711 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@f0a93eb callingPack=com.taphn.jungle_runner
+06-23 03:08:23.631   650  1711 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:23.632   650   728 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:23.654   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.654   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.754   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.754   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.855   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.855   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.901   650  1013 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:23.901   650  1013 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:23.957   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:23.957   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.025   650  1013 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@ce41fe1 callingPack=com.taphn.jungle_runner
+06-23 03:08:24.028   650  1711 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:24.029   650  1711 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:24.058   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.058   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.158   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.158   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.259   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.259   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.287   650   728 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:24.287   650   728 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:24.365   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.366   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.439 13264 13264 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 03:08:24.439 13264 13264 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 03:08:24.440 13264 13264 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 03:08:24.443   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.443   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.443   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.443   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.466   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.466   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.566   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.566   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.666   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.666   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.667 13266 13266 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 03:08:24.670 13266 13266 I AndroidRuntime: Using default boot image
+06-23 03:08:24.670 13266 13266 I AndroidRuntime: Leaving lock profiling enabled
+06-23 03:08:24.699 13266 13266 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 03:08:24.706 13266 13266 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:24.706 13266 13266 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:24.707 13266 13266 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:24.708 13266 13266 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 03:08:24.709 13266 13266 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 03:08:24.722 13266 13266 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 03:08:24.722 13266 13266 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 03:08:24.726 13266 13266 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 03:08:24.726 13266 13266 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 03:08:24.726 13266 13266 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 03:08:24.726 13266 13266 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 03:08:24.726 13266 13266 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:24.726 13266 13266 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:24.727 13266 13266 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 03:08:24.727 13266 13266 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 03:08:24.727 13266 13266 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 03:08:24.727 13266 13266 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 03:08:24.728 13266 13266 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 03:08:24.732   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.732   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.733   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.733   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.733   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.733   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.734   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.734   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.735   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.736   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.736   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.736   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.736   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.736   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.737   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.737   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.737   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.737   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.737   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.737   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:24.766   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.766   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.869   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.869   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.970   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:24.970   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.074   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.074   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.172   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.172   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.276   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.276   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.377   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.377   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.481   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.481   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.582   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.582   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.683   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.683   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.767   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.767   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.767 13266 13276 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:25.767   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.767 13266 13266 D AndroidRuntime: Shutting down VM
+06-23 03:08:25.767 13266 13275 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:25.767   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.767 13266 13279 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:25.768   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.768   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.768   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.768   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.769   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.769   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.769   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.769   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:25.784   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.784   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.883   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.884   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.984   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:25.984   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.085   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.085   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.186   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.186   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.286   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.286   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.386   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.386   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.488   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.488   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.590   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.590   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.690   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.690   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.694   650  1711 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@f3c078c callingPack=com.taphn.jungle_runner
+06-23 03:08:26.699   650  1013 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:26.699   650  1711 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:26.791   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.791   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.892   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.892   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.960   650  1513 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:26.960   650  1513 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:26.998   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:26.998   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.099   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.099   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.202   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.202   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.302   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.303   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.404   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.404   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.505   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.505   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.607   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.607   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.708   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.708   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.768 13300 13300 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 03:08:27.768 13300 13300 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 03:08:27.768 13300 13300 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 03:08:27.771   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.771   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.771   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.771   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.807   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.807   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.908   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.908   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:27.981 13302 13302 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 03:08:27.983 13302 13302 I AndroidRuntime: Using default boot image
+06-23 03:08:27.983 13302 13302 I AndroidRuntime: Leaving lock profiling enabled
+06-23 03:08:28.009   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.009   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.011 13302 13302 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 03:08:28.016 13302 13302 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:28.017 13302 13302 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:28.017 13302 13302 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:28.019 13302 13302 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 03:08:28.019 13302 13302 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 03:08:28.029 13302 13302 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 03:08:28.029 13302 13302 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 03:08:28.032 13302 13302 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 03:08:28.032 13302 13302 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 03:08:28.032 13302 13302 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 03:08:28.033 13302 13302 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 03:08:28.033 13302 13302 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:28.033 13302 13302 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:28.033 13302 13302 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 03:08:28.033 13302 13302 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 03:08:28.033 13302 13302 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 03:08:28.033 13302 13302 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 03:08:28.035 13302 13302 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 03:08:28.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.039   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.039   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.039   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.039   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.040   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.040   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.040   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.042   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.042   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.043   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.043   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.044   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.044   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.044   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.044   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:28.114   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.114   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.183 12908 12908 I flutter : AudioManager: Stopped background music
+06-23 03:08:28.200   650  1013 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fa747da callingPack=com.taphn.jungle_runner
+06-23 03:08:28.201   650  1711 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:28.201   650  1711 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:28.215   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.215   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.219   650  1013 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@591bbaf callingPack=com.taphn.jungle_runner
+06-23 03:08:28.226   540 13198 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-23 03:08:28.232   650  1013 W ProcessStats: Tracking association SourceState{37be8ee com.google.android.gms/10227 BTop #10561} whose proc state 2 is better than process ProcessState{e20301a com.google.android.gms.unstable/10227 pkg=com.google.android.gms} proc state 14 (4 skipped)
+06-23 03:08:28.261 12908 13321 D CCodecConfig: read media type: audio/raw
+06-23 03:08:28.269 12908 13321 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+06-23 03:08:28.271 12908 13321 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+06-23 03:08:28.274   650  1711 W JobInfo : Job 'com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskJobService#1043' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+06-23 03:08:28.284  2242 11779 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+06-23 03:08:28.284  2242 11779 W libc    : Access denied finding property "service.adb.tls.port"
+06-23 03:08:28.281  2242  2242 W binder:2242_10: type=1400 audit(0.0:180): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=52 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+06-23 03:08:28.291 12908 12908 I flutter : AudioManager: Stopped background music
+06-23 03:08:28.293   650  1013 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12908 clientId=android.media.AudioManager@f61d85xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fa747da callingPack=com.taphn.jungle_runner
+06-23 03:08:28.302   540 13198 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-23 03:08:28.303  1243  1964 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-23 03:08:28.303  1243  1964 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-23 03:08:28.315   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.315   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.320   650  1711 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:28.321   650  1013 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: aeal{code=UNAVAILABLE, description=aeal{code=UNAVAILABLE, description=Unable to resolve host games.googleapis.com, cause=java.net.UnknownHostException: Unable to resolve host "games.googleapis.com": No address associated with hostname
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at java.net.Inet6AddressImpl.lookupHostByName(Inet6AddressImpl.java:156)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:103)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at java.net.InetAddress.getAllByName(InetAddress.java:1152)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at m26.aeig.run(:com.google.android.gms.optional_games@261133017@26.11.33 (100000-0):118)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at java.lang.Thread.run(Thread.java:1572)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: Caused by: android.system.GaiException: android_getaddrinfo failed: EAI_NODATA (No address associated with hostname)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at libcore.io.Linux.android_getaddrinfo(Native Method)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at libcore.io.ForwardingOs.android_getaddrinfo(ForwardingOs.java:134)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at libcore.io.BlockGuardOs.android_getaddrinfo(BlockGuardOs.java:222)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at libcore.io.ForwardingOs.android_getaddrinfo(ForwardingOs.java:134)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	at java.net.Inet6AddressImpl.lookupHostByName(Inet6AddressImpl.java:135)
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: 	... 6 more
+06-23 03:08:28.325  1622 13319 W LeaderboardAgent: }}
+06-23 03:08:28.325  1622 13319 I PlayGamesServices[LeaderboardAgent]: Could not submit score right now. Try again later.
+06-23 03:08:28.328 12908 12908 I flutter : [PlayGames] Failed to submit score: PlatformException(failed_to_send_score, 26506: NETWORK_ERROR_OPERATION_FAILED, null, null)
+06-23 03:08:28.341  2242  2242 W binder:2242_F: type=1400 audit(0.0:181): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=52 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+06-23 03:08:28.344  2242 11355 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+06-23 03:08:28.344  2242 11355 W libc    : Access denied finding property "service.adb.tls.port"
+06-23 03:08:28.352  1243  1964 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-23 03:08:28.352  1243  1964 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-23 03:08:28.355  1622 13319 W LeaderboardAgent: aeal{code=UNAVAILABLE, description=aeal{code=UNAVAILABLE, description=Unable to resolve host games.googleapis.com, cause=java.net.UnknownHostException: Unable to resolve host "games.googleapis.com": No address associated with hostname
+06-23 03:08:28.355  1622 13319 W LeaderboardAgent: 	at java.net.Inet6AddressImpl.lookupHostByName(Inet6AddressImpl.java:124)
+06-23 03:08:28.355  1622 13319 W LeaderboardAgent: 	at java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:103)
+06-23 03:08:28.355  1622 13319 W LeaderboardAgent: 	at java.net.InetAddress.getAllByName(InetAddress.java:1152)
+06-23 03:08:28.355  1622 13319 W LeaderboardAgent: 	at m26.aeig.run(:com.google.android.gms.optional_games@261133017@26.11.33 (100000-0):118)
+06-23 03:08:28.355  1622 13319 W LeaderboardAgent: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-23 03:08:28.355  1622 13319 W LeaderboardAgent: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-23 03:08:28.355  1622 13319 W LeaderboardAgent: 	at java.lang.Thread.run(Thread.java:1572)
+06-23 03:08:28.355  1622 13319 W LeaderboardAgent: }}
+06-23 03:08:28.355  1622 13319 I PlayGamesServices[LeaderboardAgent]: Could not submit score right now. Try again later.
+06-23 03:08:28.356 12908 12908 I flutter : [PlayGames] Failed to submit score: PlatformException(failed_to_send_score, 26506: NETWORK_ERROR_OPERATION_FAILED, null, null)
+06-23 03:08:28.415   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.415   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.516   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.516   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.617   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.617   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.717   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.717   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.818   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.818   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.820   650  1013 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:28.820   650  1013 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-23 03:08:28.918   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:28.918   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.018   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.018   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.119   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.119   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.220   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.220   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.320   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.320   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.420   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.420   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.521   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.521   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.622   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.622   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.703  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 03:08:29.706  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 03:08:29.713  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-23 03:08:29.716  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-23 03:08:29.723   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.723   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.823   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.823   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.924   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:29.924   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.025   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.025   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.125   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.125   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.232   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.232   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.332   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.332   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.433   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.433   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.534   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.534   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.635   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.635   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.735   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.735   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.836   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.836   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.936   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:30.936   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.038   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.038   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.139   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.139   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.240   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.240   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.341   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.341   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.379   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.379   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.379   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.380   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.380   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.380   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.380   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.380   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.384 13302 13302 D AndroidRuntime: Shutting down VM
+06-23 03:08:31.384 13302 13312 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:31.385 13302 13311 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:31.388   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.388   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.388   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.389   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:31.441   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.441   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.542   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.542   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.642   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.642   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.743   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.743   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.815   435  4228 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 26707136
+06-23 03:08:31.815   435  4228 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+06-23 03:08:31.816   435 13165 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+06-23 03:08:31.865   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.865   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.966   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:31.966   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.066   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.066   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.167   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.167   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.268   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.269   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.370   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.370   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.471   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.471   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.572   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.572   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.674   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.674   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.775   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.775   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.882   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.882   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.982   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:32.982   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.083   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.084   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.185   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.185   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.286   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.286   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.387   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.387   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.413 13354 13354 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 03:08:33.413 13354 13354 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 03:08:33.414 13354 13354 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 03:08:33.419   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.419   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.419   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.419   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.488   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.488   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.590   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.590   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.635 13356 13356 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 03:08:33.637 13356 13356 I AndroidRuntime: Using default boot image
+06-23 03:08:33.637 13356 13356 I AndroidRuntime: Leaving lock profiling enabled
+06-23 03:08:33.669 13356 13356 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 03:08:33.674 13356 13356 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:33.675 13356 13356 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:33.675 13356 13356 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:33.676 13356 13356 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 03:08:33.676 13356 13356 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 03:08:33.690   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.690   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.691 13356 13356 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 03:08:33.692 13356 13356 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 03:08:33.694 13356 13356 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 03:08:33.694 13356 13356 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 03:08:33.695 13356 13356 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 03:08:33.695 13356 13356 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 03:08:33.695 13356 13356 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:33.695 13356 13356 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:33.695 13356 13356 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 03:08:33.695 13356 13356 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 03:08:33.695 13356 13356 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 03:08:33.695 13356 13356 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 03:08:33.698 13356 13356 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 03:08:33.701   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.701   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.701   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.702   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.702   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.702   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.702   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.702   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.703   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.704   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.704   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.704   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.707   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.707   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.707   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.707   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.707   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.707   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.707   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.707   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:33.791   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.791   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.898   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.898   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.999   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:33.999   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.100   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.100   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.200   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.200   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.301   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.301   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.401   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.401   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.502   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.502   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.602   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.602   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.704   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.704   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.728   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.728   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.728   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.728   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.728   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.728   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.728 13356 13356 D AndroidRuntime: Shutting down VM
+06-23 03:08:34.728   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.728 13356 13366 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:34.728   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.728 13356 13369 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:34.729 13356 13365 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:34.732   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.733   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.733   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.733   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:34.806   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.806   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.906   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:34.906   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.008   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.008   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.109   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.109   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.214   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.214   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.316   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.316   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.409   435  4228 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 26856192
+06-23 03:08:35.409   435  4228 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+06-23 03:08:35.409   435 13351 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+06-23 03:08:35.418   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.418   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.519   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.519   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.620   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.621   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.721   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.721   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.823   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.823   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.923   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:35.923   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.026   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.026   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.131   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.131   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.232   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.232   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.333   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.333   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.434   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.434   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.535   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.535   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.636   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.636   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.736   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.736   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.839   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.839   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.939   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:36.939   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.040   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.040   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.143   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.143   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.249   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.249   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.350   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.350   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.452   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.452   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.552   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.552   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.653   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.653   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.755   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.755   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.858   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.858   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.959   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:37.959   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.065   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.065   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.168   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.168   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.268   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.268   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.370   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.370   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.471   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.472   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.572   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.572   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.674   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.674   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.783   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.783   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.883   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.883   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.983   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:38.983   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.084   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.084   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.185   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.185   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.288   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.288   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.389   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.389   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.490   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.490   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.590   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.590   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.691   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.691   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.709  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 03:08:39.711  3407  3454 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-23 03:08:39.716  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-23 03:08:39.718  3407  3454 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-23 03:08:39.799   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.799   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.901   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:39.901   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.001   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.001   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.102   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.102   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.202   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.202   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.302   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.303   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.403   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.403   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.503   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.503   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.603   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.603   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.704   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.704   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.805   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.805   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.905   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:40.905   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.005   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.005   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.108   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.108   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.209   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.209   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.314   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.314   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.415   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.415   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.518   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.518   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.619   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.619   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.719   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.719   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.821   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.821   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.922   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:41.922   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.022   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.022   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.124   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.124   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.193 12908 13052 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-23 03:08:42.193 12908 13052 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-23 03:08:42.193 12908 13052 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+06-23 03:08:42.197 12908 13052 I Ads     : This request is sent from a test device.
+06-23 03:08:42.209 12908 13403 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+06-23 03:08:42.211  1622  1622 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ads.service.START xflg=0x4 pkg=com.google.android.gms }
+06-23 03:08:42.211  1622  1622 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ads.service.START xflg=0x4 pkg=com.google.android.gms }
+06-23 03:08:42.225   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.225   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.241  1622 13121 I Ads     : SDK version: afma-sdk-a-v260480999.254715000.1
+06-23 03:08:42.241  1622 13121 I Ads     : HTTP timeout: 60000 milliseconds.
+06-23 03:08:42.242  1622 13121 W Ads     : Error while connecting to ad server: Unable to resolve host "googleads.g.doubleclick.net": No address associated with hostname
+06-23 03:08:42.243 12908 12908 I Ads     : Ad failed to load : 0
+06-23 03:08:42.244 12908 12908 I flutter : Interstitial ad failed to load: LoadAdError(code: 0, domain: com.google.android.gms.ads, message: Error while connecting to ad server: Unable to resolve host "googleads.g.doubleclick.net": No address associated with hostname, responseInfo: ResponseInfo(responseId: null, mediationAdapterClassName: , adapterResponses: [], loadedAdapterResponseInfo: null), responseExtras: {})
+06-23 03:08:42.291 12908 13052 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-23 03:08:42.291 12908 13052 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-23 03:08:42.291 12908 13052 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+06-23 03:08:42.292 12908 13052 I Ads     : This request is sent from a test device.
+06-23 03:08:42.299 12908 13398 W Ads     : Not retrying to fetch app settings
+06-23 03:08:42.309  1622  1622 I Ads     : Received log message: <Google:HTML> You are currently using version 260480999.254715000.1 of the SDK, which is out of date. Please consider updating your SDK to the most recent SDK version to get the latest features and bug fixes. The latest SDK can be installed from https://goo.gle/android-install-instructions. More information about the SDK deprecation schedule is available at https://developers.google.com/admob/android/deprecation.
+06-23 03:08:42.313  1622  9283 I Ads     : SDK version: afma-sdk-a-v260480999.254715000.1
+06-23 03:08:42.313  1622  9283 I Ads     : HTTP timeout: 60000 milliseconds.
+06-23 03:08:42.313  1622  9283 W Ads     : Error while connecting to ad server: Unable to resolve host "googleads.g.doubleclick.net": No address associated with hostname
+06-23 03:08:42.318 12908 12908 I Ads     : Ad failed to load : 0
+06-23 03:08:42.318 12908 12908 I flutter : Rewarded ad failed to load: LoadAdError(code: 0, domain: com.google.android.gms.ads, message: Error while connecting to ad server: Unable to resolve host "googleads.g.doubleclick.net": No address associated with hostname, responseInfo: ResponseInfo(responseId: null, mediationAdapterClassName: , adapterResponses: [], loadedAdapterResponseInfo: null), responseExtras: {})
+06-23 03:08:42.326   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.326   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.432   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.432   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.532   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.532   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.634   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.634   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.734   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.734   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.834   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.834   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.935   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:42.935   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.036   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.036   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.137   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.137   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.238   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.238   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.338   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.338   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.438   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.438   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.539   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.539   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.639   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.639   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.740   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.740   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.841   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.841   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.941   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:43.941   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.042   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.042   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.142   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.143   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.252   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.252   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.353   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.353   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.454   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.454   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.553   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.554   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.654   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.654   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.754   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.754   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.856   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.856   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.956   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:44.956   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.057   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.057   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.158   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.158   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.260   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.260   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.366   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.366   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.466   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.466   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.567   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.567   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.668   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.668   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.726 13411 13411 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-23 03:08:45.727 13411 13411 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-23 03:08:45.727 13411 13411 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-23 03:08:45.729   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.729   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.729   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.729   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.768   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.768   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.869   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.869   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.964 13413 13413 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+06-23 03:08:45.967 13413 13413 I AndroidRuntime: Using default boot image
+06-23 03:08:45.967 13413 13413 I AndroidRuntime: Leaving lock profiling enabled
+06-23 03:08:45.970   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:45.970   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.006 13413 13413 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+06-23 03:08:46.011 13413 13413 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:46.011 13413 13413 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:46.012 13413 13413 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+06-23 03:08:46.013 13413 13413 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]} | PCL[])
+06-23 03:08:46.014 13413 13413 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*1683112473]{PCL[/system/framework/android.test.base.jar*3864517067]#PCL[/system/framework/android.test.mock.jar*3292796450]}#PCL[/system/framework/android.test.base.jar*3864517067]} | PCL[/system/framework/android.test.runner.jar*1683112473])
+06-23 03:08:46.026 13413 13413 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+06-23 03:08:46.026 13413 13413 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+06-23 03:08:46.030 13413 13413 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+06-23 03:08:46.030 13413 13413 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+06-23 03:08:46.031 13413 13413 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+06-23 03:08:46.031 13413 13413 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+06-23 03:08:46.031 13413 13413 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:46.031 13413 13413 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+06-23 03:08:46.031 13413 13413 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+06-23 03:08:46.031 13413 13413 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+06-23 03:08:46.031 13413 13413 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+06-23 03:08:46.031 13413 13413 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-23 03:08:46.034 13413 13413 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+06-23 03:08:46.037   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.037   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.037   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.037   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.037   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.037   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.038   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.039   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.039   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.039   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.040   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.040   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.040   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.040   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.040   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.040   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.041   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:46.072   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.072   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.173   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.173   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.276   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.276   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.381   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.381   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.482   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.482   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.586   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.586   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.687   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.687   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.789   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.789   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.890   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.890   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.990   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:46.991   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.060   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.060 13413 13422 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:47.060 13413 13423 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:47.060 13413 13426 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+06-23 03:08:47.060   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.061   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.061 13413 13413 D AndroidRuntime: Shutting down VM
+06-23 03:08:47.061   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.061   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.061   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.061   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.061   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.061   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.061   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.061   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.061   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.062   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.062   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.062   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.062   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.062   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.062   650   650 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-23 03:08:47.093   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.093   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.198   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.198   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.266  1622  1622 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ads.service.START xflg=0x4 pkg=com.google.android.gms }
+06-23 03:08:47.299   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.299   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.399   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.399   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.500   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.500   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.601   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.601   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.702   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.702   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.803   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.803   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.904   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:47.904   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:48.005   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-23 03:08:48.005   480   577 W skia    : AGTM parsing failed flags.readFromStream(s) at 159

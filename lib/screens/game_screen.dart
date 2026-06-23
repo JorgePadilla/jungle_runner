@@ -104,6 +104,11 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
       setState(() {
         _showTutorial = true;
       });
+      // Freeze the Flame game loop while the tutorial is on screen so no
+      // obstacles spawn and the player cannot die mid-instructions. This
+      // also preserves the obstacle grace period (the 2.5s timer counts
+      // down inside the engine's update(), which is now paused).
+      _game.pauseEngine();
     }
   }
 
@@ -257,8 +262,14 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
               backgroundBuilder: (context) => Container(color: Colors.black),
             ),
 
-            // HUD overlay
+            // HUD overlay (display-only: score, coins, power-ups)
             if (!_isGameOver && !_showTutorial) _buildHUD(),
+
+            // Pause button — kept OUTSIDE the IgnorePointer HUD so it is
+            // actually hit-testable. A nested IgnorePointer(ignoring:false)
+            // can NOT re-enable touch once an ancestor IgnorePointer disabled
+            // it, which is why the old pause button never responded.
+            if (!_isGameOver && !_showTutorial && !_isPaused) _buildPauseButton(),
 
             // High Score Broken Toast
             if (_showHighScoreBroken && !_isGameOver) _buildHighScoreToast(),
@@ -290,6 +301,11 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
                   setState(() {
                     _showTutorial = false;
                   });
+                  // Resume the Flame game loop now that the tutorial has been
+                  // completed or skipped. The run starts cleanly with a fresh
+                  // 2.5s grace period since the engine was paused (not ticking)
+                  // the entire time the tutorial was visible.
+                  _game.resumeEngine();
                 },
               ),
           ],
@@ -331,6 +347,40 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
                 ),
               ),
             ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  /// Standalone pause button overlay.
+  ///
+  /// Rendered as a sibling of the HUD (NOT inside the IgnorePointer subtree)
+  /// so it actually receives taps. Uses a generous 56dp tap target placed in
+  /// the top-right, clear of the score card, so it is easy to hit on a tall
+  /// screen and is not swallowed by the gameplay Listener underneath.
+  Widget _buildPauseButton() {
+    return SafeArea(
+      child: Align(
+        alignment: Alignment.topRight,
+        child: Padding(
+          padding: const EdgeInsets.all(GameConstants.spacingMd),
+          child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: _pauseGame,
+            child: GlassCard(
+              padding: const EdgeInsets.all(GameConstants.spacingMd),
+              borderRadius: GameConstants.radiusFull,
+              child: const SizedBox(
+                width: 32,
+                height: 32,
+                child: Icon(
+                  Icons.pause,
+                  color: GameConstants.onSurface,
+                  size: 30,
+                ),
+              ),
+            ),
           ),
         ),
       ),
@@ -390,22 +440,10 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
                   ),
                 ),
 
-                // Pause Button -- re-enable touch on this widget only
-                IgnorePointer(
-                  ignoring: false,
-                  child: GlassCard(
-                    padding: const EdgeInsets.all(GameConstants.spacingSm),
-                    borderRadius: GameConstants.radiusFull,
-                    child: GestureDetector(
-                      onTap: _pauseGame,
-                      child: const Icon(
-                        Icons.pause,
-                        color: GameConstants.onSurface,
-                        size: 28,
-                      ),
-                    ),
-                  ),
-                ),
+                // Pause button moved to its own hit-testable overlay
+                // (_buildPauseButton). A placeholder keeps the score aligned
+                // to the left without claiming touch here.
+                const SizedBox(width: 48, height: 48),
               ],
             ),
 
@@ -864,8 +902,15 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
   }
 
   void _pauseGame() {
+    if (_isPaused || _isGameOver || _showTutorial) return;
+
     _game.pauseGame();
-    _pauseController.forward();
+    if (mounted) {
+      setState(() {
+        _isPaused = true;
+      });
+      _pauseController.forward();
+    }
   }
 
   void _resumeGame() {

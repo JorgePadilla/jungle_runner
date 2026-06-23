@@ -121,12 +121,7 @@ class ObstacleManager extends Component {
         startPosition = Vector2(baseX - 40, baseY + 20);
         direction = Vector2(GameConfig.coinSpacing, 0);
         break;
-        
-      case ObstacleType.gap:
-        // Coins over the gap
-        startPosition = Vector2(baseX + 20, baseY - 30);
-        direction = Vector2(GameConfig.coinSpacing, 0);
-        break;
+
     }
     
     // Create coins

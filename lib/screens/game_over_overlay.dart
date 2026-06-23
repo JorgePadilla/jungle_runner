@@ -8,7 +8,6 @@ import '../services/ad_service.dart';
 import '../services/play_games_service.dart';
 import '../widgets/glass_card.dart';
 import '../widgets/animated_button.dart';
-import '../game/config/game_config.dart';
 
 /// Game over overlay with restart options and ad integration
 class GameOverOverlay extends StatefulWidget {
@@ -51,7 +50,10 @@ class _GameOverOverlayState extends State<GameOverOverlay>
   int _totalCoins = 0;
   int _displayScore = 0;
   bool _isNewRecord = false;
-  bool _shouldShowInterstitial = false;
+  // Do not auto-show interstitials on Game Over. Surprise full-screen ads right
+  // when the player reaches the restart loop are easy to mis-tap and can open
+  // Chrome/Play Store, making the app feel like it lost navigation state.
+  // Keep ads user-initiated through rewarded CONTINUE / 2X COINS buttons.
   final bool _canContinue = true;
   bool _isLoading = true;
   int _starRating = 0;
@@ -157,10 +159,6 @@ class _GameOverOverlayState extends State<GameOverOverlay>
     // Calculate star rating based on distance
     _starRating = _calculateStarRating(widget.score);
     
-    // Check if we should show interstitial ad
-    final deathCount = await _storageService.getDeathCount();
-    _shouldShowInterstitial = deathCount % GameConfig.interstitialAdInterval == 0;
-    
     if (mounted) {
       setState(() {
         _isLoading = false;
@@ -180,14 +178,6 @@ class _GameOverOverlayState extends State<GameOverOverlay>
       }
     });
     
-    // Show interstitial ad if needed
-    if (_shouldShowInterstitial && AdService.instance.isInterstitialReady) {
-      _showInterstitialAd();
-    }
-  }
-  
-  void _showInterstitialAd() {
-    AdService.instance.showInterstitialAd();
   }
   
   @override

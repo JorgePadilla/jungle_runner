@@ -34,6 +34,16 @@ class Player extends PositionComponent {
   // Current visible sprite
   Component? _currentSprite;
 
+  // Default and ninja PNG assets are currently identical. Apply a distinct
+  // shadow-purple tint to the unlockable ninja skin in-game so it does not
+  // look like the free Jungle Frog starter skin.
+  static const ColorFilter _ninjaColorFilter = ColorFilter.matrix([
+    0.45, 0.00, 0.10, 0, 20,
+    0.00, 0.35, 0.20, 0, 8,
+    0.15, 0.10, 0.65, 0, 45,
+    0.00, 0.00, 0.00, 1, 0,
+  ]);
+
   // Hitbox shrink factor -- makes collisions more forgiving
   static const double _hitboxShrink = 0.25; // 25% smaller on each side
 
@@ -277,7 +287,16 @@ class Player extends PositionComponent {
 
   @override
   void render(Canvas canvas) {
-    super.render(canvas);
+    if (_skinId == 'ninja') {
+      canvas.saveLayer(
+        Rect.fromLTWH(0, 0, size.x, size.y),
+        Paint()..colorFilter = _ninjaColorFilter,
+      );
+      super.render(canvas);
+      canvas.restore();
+    } else {
+      super.render(canvas);
+    }
 
     // Draw shield effect if active
     if (_isShieldActive) {
