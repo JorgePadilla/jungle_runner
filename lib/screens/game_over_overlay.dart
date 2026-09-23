@@ -3,9 +3,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../utils/constants.dart';
+import '../models/game_run_mode.dart';
 import '../services/storage_service.dart';
 import '../services/ad_service.dart';
-import '../services/play_games_service.dart';
 import '../widgets/glass_card.dart';
 import '../widgets/animated_button.dart';
 
@@ -13,19 +13,32 @@ import '../widgets/animated_button.dart';
 class GameOverOverlay extends StatefulWidget {
   final int score;
   final int coinsEarned;
+  final GameRunMode runMode;
   final VoidCallback onRestart;
   final VoidCallback onMainMenu;
   final VoidCallback onContinue;
   final VoidCallback onDoubleCoins;
-  
+
+  /// How many times the player has continued this session.
+  /// 0 → next continue is free; 1 → continue costs a rewarded ad;
+  /// 2+ → continuing is disabled to keep runs meaningful.
+  final int revivesUsed;
+
+  /// Whether this run beat the previous best. Computed by the game, because
+  /// the high score is already persisted by the time this overlay loads it.
+  final bool isNewRecord;
+
   const GameOverOverlay({
     super.key,
     required this.score,
     required this.coinsEarned,
+    this.runMode = const GameRunMode.normal(),
     required this.onRestart,
     required this.onMainMenu,
     required this.onContinue,
     required this.onDoubleCoins,
+    this.revivesUsed = 0,
+    this.isNewRecord = false,
   });
 
   @override
@@ -39,13 +52,13 @@ class _GameOverOverlayState extends State<GameOverOverlay>
   late AnimationController _scoreCountController;
   late AnimationController _confettiController;
   late AnimationController _starController;
-  
+
   late Animation<double> _slideAnimation;
   late Animation<double> _fadeAnimation;
   late Animation<int> _scoreCountAnimation;
   late Animation<double> _confettiAnimation;
   late Animation<double> _starScaleAnimation;
-  
+
   int _highScore = 0;
   int _totalCoins = 0;
   int _displayScore = 0;
@@ -58,85 +71,68 @@ class _GameOverOverlayState extends State<GameOverOverlay>
   bool _isLoading = true;
   int _starRating = 0;
   List<ConfettiParticle> _confettiParticles = [];
-  
+
   @override
   void initState() {
     super.initState();
     _initializeData();
     _setupAnimations();
   }
-  
+
   void _setupAnimations() {
     _slideController = AnimationController(
       duration: const Duration(milliseconds: 800),
       vsync: this,
     );
-    
+
     _scoreCountController = AnimationController(
       duration: const Duration(milliseconds: 1500),
       vsync: this,
     );
-    
+
     _confettiController = AnimationController(
       duration: const Duration(milliseconds: 3000),
       vsync: this,
     );
-    
+
     _starController = AnimationController(
       duration: const Duration(milliseconds: 600),
       vsync: this,
     );
-    
-    _slideAnimation = Tween<double>(
-      begin: 1.0,
-      end: 0.0,
-    ).animate(CurvedAnimation(
-      parent: _slideController,
-      curve: Curves.easeOutCubic,
-    ));
-    
-    _fadeAnimation = Tween<double>(
-      begin: 0.0,
-      end: 1.0,
-    ).animate(CurvedAnimation(
-      parent: _slideController,
-      curve: const Interval(0.3, 1.0),
-    ));
-    
-    _scoreCountAnimation = IntTween(
-      begin: 0,
-      end: widget.score,
-    ).animate(CurvedAnimation(
-      parent: _scoreCountController,
-      curve: Curves.easeOut,
-    ));
-    
-    _confettiAnimation = Tween<double>(
-      begin: 0.0,
-      end: 1.0,
-    ).animate(CurvedAnimation(
-      parent: _confettiController,
-      curve: Curves.easeOut,
-    ));
-    
-    _starScaleAnimation = Tween<double>(
-      begin: 0.0,
-      end: 1.0,
-    ).animate(CurvedAnimation(
-      parent: _starController,
-      curve: Curves.elasticOut,
-    ));
-    
+
+    _slideAnimation = Tween<double>(begin: 1.0, end: 0.0).animate(
+      CurvedAnimation(parent: _slideController, curve: Curves.easeOutCubic),
+    );
+
+    _fadeAnimation = Tween<double>(begin: 0.0, end: 1.0).animate(
+      CurvedAnimation(
+        parent: _slideController,
+        curve: const Interval(0.3, 1.0),
+      ),
+    );
+
+    _scoreCountAnimation = IntTween(begin: 0, end: widget.score).animate(
+      CurvedAnimation(parent: _scoreCountController, curve: Curves.easeOut),
+    );
+
+    _confettiAnimation = Tween<double>(begin: 0.0, end: 1.0).animate(
+      CurvedAnimation(parent: _confettiController, curve: Curves.easeOut),
+    );
+
+    _starScaleAnimation = Tween<double>(begin: 0.0, end: 1.0).animate(
+      CurvedAnimation(parent: _starController, curve: Curves.elasticOut),
+    );
+
     // Start entrance animation
     _slideController.forward();
-    
+
     // Animate score count after slide completes
     _slideController.addStatusListener((status) {
       if (status == AnimationStatus.completed) {
         _scoreCountController.forward();
       }
     });
-    
+
     // Listen to score animation for display updates
     _scoreCountAnimation.addListener(() {
       setState(() {
@@ -144,42 +140,41 @@ class _GameOverOverlayState extends State<GameOverOverlay>
       });
     });
   }
-  
+
   Future<void> _initializeData() async {
     _storageService = await StorageService.getInstance();
-    
+
     _highScore = await _storageService.getHighScore();
     _totalCoins = await _storageService.getTotalCoins();
-    
-    _isNewRecord = widget.score > _highScore;
-    
-    // Submit to Play Games leaderboard
-    await PlayGamesService.instance.submitScore(widget.score);
-    
+
+    _isNewRecord = widget.isNewRecord;
+
+    // Leaderboard submission is handled once by JungleRunnerGame after local
+    // stats/history are persisted. The overlay should only display results.
+
     // Calculate star rating based on distance
     _starRating = _calculateStarRating(widget.score);
-    
+
     if (mounted) {
       setState(() {
         _isLoading = false;
       });
     }
-    
+
     // Trigger confetti if new record
     if (_isNewRecord) {
       _generateConfettiParticles();
       _confettiController.forward();
     }
-    
+
     // Animate stars after score animation
     _scoreCountController.addStatusListener((status) {
       if (status == AnimationStatus.completed) {
         _starController.forward();
       }
     });
-    
   }
-  
+
   @override
   void dispose() {
     _slideController.dispose();
@@ -188,7 +183,7 @@ class _GameOverOverlayState extends State<GameOverOverlay>
     _starController.dispose();
     super.dispose();
   }
-  
+
   @override
   Widget build(BuildContext context) {
     if (_isLoading) {
@@ -199,7 +194,7 @@ class _GameOverOverlayState extends State<GameOverOverlay>
         ),
       );
     }
-    
+
     return Stack(
       children: [
         // Main overlay
@@ -211,7 +206,10 @@ class _GameOverOverlayState extends State<GameOverOverlay>
                 gradient: GameConstants.backgroundGradient,
               ),
               child: Transform.translate(
-                offset: Offset(0, MediaQuery.of(context).size.height * _slideAnimation.value),
+                offset: Offset(
+                  0,
+                  MediaQuery.of(context).size.height * _slideAnimation.value,
+                ),
                 child: Center(
                   child: Opacity(
                     opacity: _fadeAnimation.value,
@@ -223,16 +221,42 @@ class _GameOverOverlayState extends State<GameOverOverlay>
                           children: [
                             // Game Over title
                             Text(
-                              'GAME OVER',
+                              widget.runMode.isDailyChallenge
+                                  ? 'DAILY COMPLETE'
+                                  : 'GAME OVER',
                               style: GameConstants.displayLarge.copyWith(
-                                fontSize: 42,
-                                color: _isNewRecord ? GameConstants.coinGold : GameConstants.onSurface,
+                                fontSize: widget.runMode.isDailyChallenge
+                                    ? 34
+                                    : 42,
+                                color: widget.runMode.isDailyChallenge
+                                    ? GameConstants.warning
+                                    : (_isNewRecord
+                                          ? GameConstants.coinGold
+                                          : GameConstants.onSurface),
                               ),
                             ),
-                            
+
+                            if (widget.runMode.isDailyChallenge &&
+                                widget.runMode.title != null)
+                              Padding(
+                                padding: const EdgeInsets.only(
+                                  top: GameConstants.spacingSm,
+                                ),
+                                child: Text(
+                                  widget.runMode.title!,
+                                  style: GameConstants.headlineMedium.copyWith(
+                                    color: GameConstants.onSurface,
+                                    fontWeight: FontWeight.w800,
+                                  ),
+                                  textAlign: TextAlign.center,
+                                ),
+                              ),
+
                             if (_isNewRecord)
                               Padding(
-                                padding: const EdgeInsets.only(top: GameConstants.spacingSm),
+                                padding: const EdgeInsets.only(
+                                  top: GameConstants.spacingSm,
+                                ),
                                 child: Text(
                                   '🎉 NEW RECORD! 🎉',
                                   style: GameConstants.headlineMedium.copyWith(
@@ -240,19 +264,19 @@ class _GameOverOverlayState extends State<GameOverOverlay>
                                   ),
                                 ),
                               ),
-                            
+
                             const SizedBox(height: GameConstants.spacingXl),
-                            
+
                             // Score card
                             _buildScoreCard(),
-                            
+
                             const SizedBox(height: GameConstants.spacingXl),
-                            
+
                             // Star rating
                             _buildStarRating(),
-                            
+
                             const SizedBox(height: GameConstants.spacingXl),
-                            
+
                             // Action buttons
                             _buildActionButtons(),
                           ],
@@ -265,13 +289,13 @@ class _GameOverOverlayState extends State<GameOverOverlay>
             );
           },
         ),
-        
+
         // Confetti overlay
         if (_isNewRecord) _buildConfettiOverlay(),
       ],
     );
   }
-  
+
   Widget _buildScoreCard() {
     return GlassCard(
       padding: const EdgeInsets.all(GameConstants.spacingXl),
@@ -304,9 +328,9 @@ class _GameOverOverlayState extends State<GameOverOverlay>
               ),
             ],
           ),
-          
+
           const SizedBox(height: GameConstants.spacingMd),
-          
+
           // Best score
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -320,18 +344,20 @@ class _GameOverOverlayState extends State<GameOverOverlay>
               Text(
                 '${_isNewRecord ? widget.score : _highScore}m',
                 style: GameConstants.headlineMedium.copyWith(
-                  color: _isNewRecord ? GameConstants.coinGold : GameConstants.onSurface,
+                  color: _isNewRecord
+                      ? GameConstants.coinGold
+                      : GameConstants.onSurface,
                   fontWeight: FontWeight.bold,
                 ),
               ),
             ],
           ),
-          
+
           const Divider(
             color: GameConstants.shimmer,
             height: GameConstants.spacingXl,
           ),
-          
+
           // Coins earned
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -339,8 +365,8 @@ class _GameOverOverlayState extends State<GameOverOverlay>
               Row(
                 children: [
                   const Icon(
-                    Icons.circle, 
-                    color: GameConstants.coinGold, 
+                    Icons.circle,
+                    color: GameConstants.coinGold,
                     size: 20,
                   ),
                   const SizedBox(width: GameConstants.spacingSm),
@@ -363,16 +389,14 @@ class _GameOverOverlayState extends State<GameOverOverlay>
                 ),
                 child: Text(
                   '+${widget.coinsEarned}',
-                  style: GameConstants.labelLarge.copyWith(
-                    color: Colors.white,
-                  ),
+                  style: GameConstants.labelLarge.copyWith(color: Colors.white),
                 ),
               ),
             ],
           ),
-          
+
           const SizedBox(height: GameConstants.spacingMd),
-          
+
           // Total coins
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -380,8 +404,8 @@ class _GameOverOverlayState extends State<GameOverOverlay>
               Row(
                 children: [
                   const Icon(
-                    Icons.circle, 
-                    color: GameConstants.coinGold, 
+                    Icons.circle,
+                    color: GameConstants.coinGold,
                     size: 20,
                   ),
                   const SizedBox(width: GameConstants.spacingSm),
@@ -394,7 +418,7 @@ class _GameOverOverlayState extends State<GameOverOverlay>
                 ],
               ),
               Text(
-                '${_totalCoins + widget.coinsEarned}',
+                '$_totalCoins',
                 style: GameConstants.headlineMedium.copyWith(
                   color: GameConstants.coinGold,
                   fontWeight: FontWeight.bold,
@@ -402,9 +426,9 @@ class _GameOverOverlayState extends State<GameOverOverlay>
               ),
             ],
           ),
-          
+
           const SizedBox(height: GameConstants.spacingLg),
-          
+
           // Share button
           AnimatedButton(
             label: 'SHARE SCORE',
@@ -419,12 +443,31 @@ class _GameOverOverlayState extends State<GameOverOverlay>
       ),
     );
   }
-  
+
   Widget _buildActionButtons() {
+    // Progressive revives: 1st free, 2nd via rewarded ad, then disabled.
+    final bool canFreeRevive = widget.revivesUsed == 0;
+    final bool canAdRevive =
+        widget.revivesUsed == 1 && AdService.instance.isRewardedReady;
     return Column(
       children: [
-        // Continue with ad (if available and rewarded ad ready)
-        if (_canContinue && AdService.instance.isRewardedReady)
+        // Free first revive — strongest retention hook, no ad friction
+        if (canFreeRevive)
+          Padding(
+            padding: const EdgeInsets.only(bottom: GameConstants.spacingMd),
+            child: AnimatedButton(
+              label: 'FREE REVIVE',
+              subtitle: 'Continue from 50% — on the house',
+              icon: Icons.favorite,
+              gradient: GameConstants.accentGradient,
+              onTap: _freeRevive,
+              width: 280,
+              pulse: true,
+            ),
+          ),
+
+        // Second continue costs a rewarded ad
+        if (canAdRevive && _canContinue)
           Padding(
             padding: const EdgeInsets.only(bottom: GameConstants.spacingMd),
             child: AnimatedButton(
@@ -434,10 +477,9 @@ class _GameOverOverlayState extends State<GameOverOverlay>
               gradient: GameConstants.accentGradient,
               onTap: _continueWithAd,
               width: 280,
-              pulse: true,
             ),
           ),
-        
+
         // Double coins with ad (if rewarded ad ready)
         if (widget.coinsEarned > 0 && AdService.instance.isRewardedReady)
           Padding(
@@ -449,7 +491,7 @@ class _GameOverOverlayState extends State<GameOverOverlay>
               _doubleCoinsWithAd,
             ),
           ),
-        
+
         // Play again
         Padding(
           padding: const EdgeInsets.only(bottom: GameConstants.spacingMd),
@@ -461,7 +503,7 @@ class _GameOverOverlayState extends State<GameOverOverlay>
             width: 280,
           ),
         ),
-        
+
         // Main menu
         AnimatedButton(
           label: 'MAIN MENU',
@@ -473,17 +515,19 @@ class _GameOverOverlayState extends State<GameOverOverlay>
       ],
     );
   }
-  
-  Widget _buildAdButton(String label, String subtitle, IconData icon, VoidCallback onTap) {
+
+  Widget _buildAdButton(
+    String label,
+    String subtitle,
+    IconData icon,
+    VoidCallback onTap,
+  ) {
     return Container(
       width: 280,
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(GameConstants.radiusMd),
         gradient: LinearGradient(
-          colors: [
-            GameConstants.warning,
-            GameConstants.warningDark,
-          ],
+          colors: [GameConstants.warning, GameConstants.warningDark],
         ),
         boxShadow: [
           BoxShadow(
@@ -498,17 +542,14 @@ class _GameOverOverlayState extends State<GameOverOverlay>
         subtitle: subtitle,
         icon: icon,
         gradient: LinearGradient(
-          colors: [
-            GameConstants.warning,
-            GameConstants.warningDark,
-          ],
+          colors: [GameConstants.warning, GameConstants.warningDark],
         ),
         onTap: onTap,
         width: 280,
       ),
     );
   }
-  
+
   // Helper methods for new features
   int _calculateStarRating(int score) {
     if (score >= 1000) return 3;
@@ -516,7 +557,7 @@ class _GameOverOverlayState extends State<GameOverOverlay>
     if (score >= 100) return 1;
     return 0;
   }
-  
+
   void _generateConfettiParticles() {
     final random = Random();
     _confettiParticles = List.generate(50, (index) {
@@ -537,7 +578,7 @@ class _GameOverOverlayState extends State<GameOverOverlay>
       );
     });
   }
-  
+
   Widget _buildStarRating() {
     return AnimatedBuilder(
       animation: _starScaleAnimation,
@@ -553,7 +594,9 @@ class _GameOverOverlayState extends State<GameOverOverlay>
                 child: Icon(
                   isFilled ? Icons.star : Icons.star_border,
                   size: 40,
-                  color: isFilled ? GameConstants.coinGold : GameConstants.onSurfaceDim,
+                  color: isFilled
+                      ? GameConstants.coinGold
+                      : GameConstants.onSurfaceDim,
                 ),
               );
             }),
@@ -562,7 +605,7 @@ class _GameOverOverlayState extends State<GameOverOverlay>
       },
     );
   }
-  
+
   Widget _buildConfettiOverlay() {
     return AnimatedBuilder(
       animation: _confettiAnimation,
@@ -577,14 +620,15 @@ class _GameOverOverlayState extends State<GameOverOverlay>
       },
     );
   }
-  
+
   void _shareScore() async {
-    final shareText = 'Just ran ${widget.score}m in Jungle Runner! '
+    final shareText =
+        'Just ran ${widget.score}m in Jungle Runner! '
         '${_starRating > 0 ? '⭐' * _starRating + ' ' : ''}'
         'Can you beat my score? 🏃‍♂️🌿';
-    
+
     await Clipboard.setData(ClipboardData(text: shareText));
-    
+
     if (mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
@@ -603,28 +647,49 @@ class _GameOverOverlayState extends State<GameOverOverlay>
         ),
       );
     }
-    
+
     HapticFeedback.lightImpact();
   }
 
+  bool _reviveInFlight = false;
+
+  /// First revive is free — never route it through the ad SDK, otherwise it
+  /// silently does nothing whenever no rewarded ad happens to be loaded.
+  void _freeRevive() {
+    if (_reviveInFlight) return;
+    _reviveInFlight = true;
+    widget.onContinue();
+  }
+
   void _continueWithAd() {
+    if (_reviveInFlight) return;
+    if (!AdService.instance.isRewardedReady) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('No ad available right now — try again shortly'),
+        ),
+      );
+      return;
+    }
+    _reviveInFlight = true;
     AdService.instance.showRewardedAd(
       onRewarded: (reward) {
         // User watched the ad, allow continue
         widget.onContinue();
       },
       onAdClosed: () {
-        // Ad was closed, do nothing special
+        // Ad closed without a reward (or failed) — allow another attempt.
+        _reviveInFlight = false;
       },
     );
   }
-  
+
   void _doubleCoinsWithAd() {
     AdService.instance.showRewardedAd(
       onRewarded: (reward) async {
         // Double the coins
         await _storageService.addCoins(widget.coinsEarned);
-        
+
         if (mounted) {
           ScaffoldMessenger.of(context).showSnackBar(
             SnackBar(
@@ -633,7 +698,7 @@ class _GameOverOverlayState extends State<GameOverOverlay>
             ),
           );
         }
-        
+
         widget.onDoubleCoins();
       },
       onAdClosed: () {
@@ -652,7 +717,7 @@ class ConfettiParticle {
   final double velocity;
   double rotation;
   final double rotationSpeed;
-  
+
   ConfettiParticle({
     required this.x,
     required this.y,
@@ -668,34 +733,34 @@ class ConfettiParticle {
 class ConfettiPainter extends CustomPainter {
   final List<ConfettiParticle> particles;
   final double animationValue;
-  
-  ConfettiPainter({
-    required this.particles,
-    required this.animationValue,
-  });
-  
+
+  ConfettiPainter({required this.particles, required this.animationValue});
+
   @override
   void paint(Canvas canvas, Size size) {
     final paint = Paint();
-    
+
     for (final particle in particles) {
       // Update particle position based on animation
       final currentY = particle.y + (animationValue * size.height * 1.5);
-      final currentRotation = particle.rotation + (animationValue * particle.rotationSpeed * 10);
-      
+      final currentRotation =
+          particle.rotation + (animationValue * particle.rotationSpeed * 10);
+
       // Skip particles that are off screen
       if (currentY > size.height + 50) continue;
-      
+
       // Set paint properties
-      paint.color = particle.color.withValues(alpha: 1.0 - (animationValue * 0.3));
-      
+      paint.color = particle.color.withValues(
+        alpha: 1.0 - (animationValue * 0.3),
+      );
+
       // Save canvas state
       canvas.save();
-      
+
       // Translate and rotate
       canvas.translate(particle.x, currentY);
       canvas.rotate(currentRotation);
-      
+
       // Draw particle as a small rectangle
       canvas.drawRRect(
         RRect.fromRectAndRadius(
@@ -708,12 +773,12 @@ class ConfettiPainter extends CustomPainter {
         ),
         paint,
       );
-      
+
       // Restore canvas state
       canvas.restore();
     }
   }
-  
+
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => true;
 }

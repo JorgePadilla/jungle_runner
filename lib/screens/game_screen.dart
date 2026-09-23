@@ -1,8 +1,11 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flame/game.dart';
 
 import '../game/jungle_runner_game.dart';
+import '../models/game_run_mode.dart';
 import '../utils/constants.dart';
 import '../models/mission.dart';
 import '../services/storage_service.dart';
@@ -15,7 +18,12 @@ import 'game_over_overlay.dart';
 
 /// Game screen that wraps the GameWidget and handles UI overlays
 class GameScreen extends StatefulWidget {
-  const GameScreen({super.key});
+  final GameRunMode runMode;
+
+  const GameScreen({
+    super.key,
+    this.runMode = const GameRunMode.normal(),
+  });
 
   @override
   State<GameScreen> createState() => _GameScreenState();
@@ -51,8 +59,11 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
 
   // Raw pointer tracking for tap vs swipe
   Offset? _pointerDown;
-  DateTime? _pointerDownTime;
   bool _gestureHandled = false;
+  bool _missionBannerShown = false;
+  int _revivesUsedThisSession = 0;
+  int _shieldsReported = 0;
+  int _magnetsReported = 0;
 
   @override
   void initState() {
@@ -126,7 +137,7 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
   }
 
   void _initializeGame() {
-    _game = JungleRunnerGame();
+    _game = JungleRunnerGame(runMode: widget.runMode);
 
     // Set up game callbacks -- use addPostFrameCallback to avoid
     // calling setState during the build/layout phase
@@ -209,15 +220,57 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
   Future<void> _updateMissionProgress(
     int distance, int coins, int shields, int magnets, int slides, int jumps,
   ) async {
+    // Cumulative missions get deltas: after a revive, this death belongs to
+    // the same run, so it must not count another game or re-add shields and
+    // magnets already reported at the previous death.
+    final isContinuation = _revivesUsedThisSession > 0;
+    final shieldsDelta = shields - _shieldsReported;
+    final magnetsDelta = magnets - _magnetsReported;
+    _shieldsReported = shields;
+    _magnetsReported = magnets;
+
     final ms = await MissionService.getInstance();
     await ms.updateProgress(MissionType.runDistance, distance);
     await ms.updateProgress(MissionType.collectCoins, coins);
     await ms.updateProgress(MissionType.reachScore, distance);
-    await ms.updateProgress(MissionType.useShield, shields);
-    await ms.updateProgress(MissionType.useMagnet, magnets);
+    await ms.updateProgress(MissionType.useShield, shieldsDelta);
+    await ms.updateProgress(MissionType.useMagnet, magnetsDelta);
     await ms.updateProgress(MissionType.slideTimes, slides);
     await ms.updateProgress(MissionType.jumpTimes, jumps);
-    await ms.updateProgress(MissionType.playGames, 1); // +1 game played
+    if (!isContinuation) {
+      await ms.updateProgress(MissionType.playGames, 1); // +1 game played
+    }
+    await _checkMissionCompletions();
+  }
+
+  /// Show the "Mission complete!" banner when missions become claimable.
+  Future<void> _checkMissionCompletions() async {
+    if (!mounted) return;
+    final ms = await MissionService.getInstance();
+    final claimable = await ms.claimableMissionsWithRewards();
+    if (claimable.isNotEmpty && !_missionBannerShown) {
+      _missionBannerShown = true;
+      final totalReward = claimable.values.reduce((a, b) => a + b);
+      AudioManager.instance.playMissionComplete();
+      _showMissionBanner(totalReward);
+    }
+  }
+
+  void _showMissionBanner(int rewardCoins) {
+    setState(() {
+      _currentMilestone = 'MISSION COMPLETE! +$rewardCoins🪙';
+    });
+
+    _milestoneController.reset();
+    _milestoneController.forward();
+
+    Future.delayed(const Duration(milliseconds: 2500), () {
+      if (mounted) {
+        setState(() {
+          _currentMilestone = null;
+        });
+      }
+    });
   }
 
   @override
@@ -228,8 +281,15 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
         behavior: HitTestBehavior.translucent,
         onPointerDown: (event) {
           _pointerDown = event.position;
-          _pointerDownTime = DateTime.now();
           _gestureHandled = false;
+          // Jump on PRESS (not release) for instant response. A 60ms window
+          // lets a swipe-down cancel it so slides still work instantly.
+          Timer(const Duration(milliseconds: 60), () {
+            if (!_gestureHandled && _pointerDown != null && mounted) {
+              _game.handleTap();
+              _gestureHandled = true;
+            }
+          });
         },
         onPointerMove: (event) {
           // Detect swipe MID-GESTURE for instant slide response
@@ -242,16 +302,19 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
           }
         },
         onPointerUp: (event) {
+          // Finger lift ends the "hold" — enables jump-cut (variable height).
+          _game.handleTapRelease();
           if (_gestureHandled || _pointerDown == null) {
             _pointerDown = null;
-            _pointerDownTime = null;
             _gestureHandled = false;
             return;
           }
-          // Not a swipe -> it's a tap -> jump
-          _game.handleTap();
+          // Press was shorter than the 60ms window -> it's a quick tap -> jump
+          if (!_gestureHandled) {
+            _game.handleTap();
+            _gestureHandled = true;
+          }
           _pointerDown = null;
-          _pointerDownTime = null;
           _gestureHandled = false;
         },
         child: Stack(
@@ -288,6 +351,9 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
               GameOverOverlay(
                 score: _currentScore,
                 coinsEarned: _game.currentRunCoins,
+                runMode: widget.runMode,
+                revivesUsed: _revivesUsedThisSession,
+                isNewRecord: _game.highScoreBroken,
                 onRestart: _restartGame,
                 onMainMenu: _backToMainMenu,
                 onContinue: _continueWithAd,
@@ -323,11 +389,11 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
         child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
           decoration: BoxDecoration(
-            color: GameConstants.gold.withOpacity(0.9),
+            color: GameConstants.gold.withValues(alpha: 0.9),
             borderRadius: BorderRadius.circular(20),
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withOpacity(0.3),
+                color: Colors.black.withValues(alpha: 0.3),
                 blurRadius: 10,
                 offset: const Offset(0, 5),
               ),
@@ -439,6 +505,37 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
                     ],
                   ),
                 ),
+
+                // Daily Challenge badge (only on daily runs)
+                if (widget.runMode.isDailyChallenge)
+                  GlassCard(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: GameConstants.spacingMd,
+                      vertical: GameConstants.spacingSm,
+                    ),
+                    borderRadius: GameConstants.radiusFull,
+                    glowBorder: true,
+                    glowColor: GameConstants.warning,
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        const Icon(
+                          Icons.calendar_today,
+                          color: GameConstants.warning,
+                          size: 16,
+                        ),
+                        const SizedBox(width: GameConstants.spacingSm),
+                        Text(
+                          'DAILY',
+                          style: GameConstants.labelSmall.copyWith(
+                            color: GameConstants.warning,
+                            fontWeight: FontWeight.w900,
+                            letterSpacing: 0.8,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
 
                 // Pause button moved to its own hit-testable overlay
                 // (_buildPauseButton). A placeholder keeps the score aligned
@@ -589,8 +686,8 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
                           _buildStatRow('Coins', _game.currentRunCoins.toString()),
                           const SizedBox(height: GameConstants.spacingMd),
 
-                          // Time (approximate)
-                          _buildStatRow('Time', _formatTime(_game.distanceTraveled)),
+                          // Time actually spent running
+                          _buildStatRow('Time', _formatTime(_game.runTime)),
                         ],
                       ),
                     ),
@@ -754,6 +851,7 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
   }
 
   void _showMilestone(String milestone) {
+    AudioManager.instance.playMilestone();
     setState(() {
       _currentMilestone = milestone;
     });
@@ -852,9 +950,8 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
     );
   }
 
-  String _formatTime(double distance) {
-    // Rough time estimation based on distance (assuming ~50m/s average speed)
-    final seconds = (distance / 50).round();
+  String _formatTime(double runSeconds) {
+    final seconds = runSeconds.floor();
     final minutes = seconds ~/ 60;
     final remainingSeconds = seconds % 60;
     return '$minutes:${remainingSeconds.toString().padLeft(2, '0')}';
@@ -928,6 +1025,10 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
       _isPaused = false;
       _currentScore = 0;
       _currentCoins = 0;
+      _missionBannerShown = false;
+      _revivesUsedThisSession = 0;
+      _shieldsReported = 0;
+      _magnetsReported = 0;
     });
     _game.resetGame();
   }
@@ -939,10 +1040,13 @@ class _GameScreenState extends State<GameScreen> with TickerProviderStateMixin {
   void _continueWithAd() {
     // Continue from 50% of current distance
     final continueDistance = _game.distanceTraveled * 0.5;
+    _revivesUsedThisSession++;
+    AudioManager.instance.playRevive();
 
     setState(() {
       _isGameOver = false;
       _isPaused = false;
+      _missionBannerShown = false;
     });
 
     _game.continueGame(continueDistance);

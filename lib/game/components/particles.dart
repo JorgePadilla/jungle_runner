@@ -334,3 +334,36 @@ class ParticleSpawner {
     return particles;
   }
 }
+
+/// Golden streak particle for near-miss rewards
+class NearMissParticle extends BaseParticle {
+  static const Color baseColor = Color(0xFFFFD700); // gold
+  final double particleSize;
+
+  NearMissParticle({required Vector2 position})
+      : particleSize = 2 + math.Random().nextDouble() * 2,
+        super(
+          maxLifetime: 0.4 + math.Random().nextDouble() * 0.2,
+          velocity: Vector2(
+            -60 - math.Random().nextDouble() * 40, // fly backwards
+            -40 - math.Random().nextDouble() * 60, // upward burst
+          ),
+          startPosition: position,
+        );
+
+  @override
+  void updateParticle(double dt) {
+    final pos = startPosition + velocity * lifetime;
+    pos.y += 120 * lifetime * lifetime; // gravity
+    position.setFrom(pos);
+  }
+
+  @override
+  void renderParticle(Canvas canvas) {
+    final alpha = (1.0 - normalizedLife).clamp(0.0, 1.0);
+    final paint = Paint()
+      ..color = baseColor.withValues(alpha: alpha)
+      ..style = PaintingStyle.fill;
+    canvas.drawCircle(Offset.zero, particleSize, paint);
+  }
+}

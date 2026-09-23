@@ -13,9 +13,21 @@ class GameConfig {
   static const double playerHeight = 60;
   static const double playerSpeed = 150; // Initial scroll speed in px/s
   static const double baseScrollSpeed = 1.0; // Multiplier (speed comes from difficulty manager)
-  static const double jumpVelocity = 350;
-  static const double doubleJumpVelocity = 300;
-  static const double gravity = 1000;
+  static const double jumpVelocity = 460;
+  // Double jump is STRONGER than the base jump — it's the recovery tool.
+  // Apex ≈ 78px vs log height 50px, so a late double jump still clears.
+  static const double doubleJumpVelocity = 500;
+  // Asymmetric gravity for crisp game-feel: heavier pull while falling.
+  static const double gravityUp = 1600;   // rising: lighter, controllable
+  static const double gravityDown = 2600; // falling: snappy descent
+  // Apex hang: near the top of the arc gravity eases off, giving a brief
+  // floaty window that makes clearing obstacles feel fair and readable.
+  static const double apexHangThreshold = 90;      // |vy| below this while rising
+  static const double apexHangGravityScale = 0.55; // gravity multiplier in hang zone
+  // Jump-cut: gentle. Quick taps (< min hold) get the FULL jump — a runner
+  // lives on taps, so accidental micro-hops must not exist.
+  static const double jumpCutMultiplier = 0.7;
+  static const double jumpCutMinHoldTime = 0.12; // seconds of hold before a cut may apply
   static const double slideHeight = 30;
   static const double slideDuration = 0.8; // seconds
   
@@ -30,6 +42,8 @@ class GameConfig {
   
   // Obstacle settings
   static const double obstacleSpawnInterval = 2.0; // seconds
+  static const double openingGracePeriod = 4.0; // seconds before the first obstacle timer starts
+  static const int openingJumpOnlyObstacles = 3; // teach jump before introducing slide hazards
   static const double minObstacleSpacing = 150;
   static const double maxObstacleSpacing = 300;
   static const double obstacleWidth = 50;
@@ -39,6 +53,7 @@ class GameConfig {
   // Collectibles
   static const double coinSize = 20;
   static const double coinSpawnChance = 0.7; // 70% chance per obstacle
+  static const int openingCoinLineCount = 4; // first-run reward feedback before hazards arrive
   static const int coinValue = 10;
   static const double coinSpacing = 30;
   
@@ -57,6 +72,10 @@ class GameConfig {
   
   // Scoring
   static const double scoreMultiplier = 1.0; // score = distance_in_meters * multiplier
+
+  // Near-miss rewards
+  static const double nearMissGap = 18; // max px clearance to count as near-miss
+  static const int nearMissBonus = 25; // bonus points per near-miss
   
   // Game mechanics
   static const double despawnDistance = 200; // Distance behind player to remove objects
@@ -81,7 +100,27 @@ class GameConfig {
     'dark': 300,
     'rainbow': 1000,
     'ninja': 750,
+    'jade': 15000,
+    'lava': 25000,
+    'cyber': 40000,
+    'king': 75000,
   };
+
+  // Premium skins are aspirational coin sinks. They intentionally reuse base
+  // sprite sheets with premium recolors so the economy tier can ship without
+  // waiting on a new character art pipeline.
+  static const List<String> premiumSkinIds = ['jade', 'lava', 'cyber', 'king'];
+
+  static const Map<String, String> skinBaseAssets = {
+    'jade': 'default',
+    'lava': 'golden',
+    'cyber': 'rainbow',
+    'king': 'ninja',
+  };
+
+  static String baseSkinFor(String skinId) => skinBaseAssets[skinId] ?? skinId;
+
+  static bool isPremiumSkin(String skinId) => premiumSkinIds.contains(skinId);
 
   // Upgrades
   static const int maxUpgradeLevel = 5;
@@ -125,6 +164,10 @@ class GameConfig {
     'dark': 'Mask Dude',
     'rainbow': 'Pink Man',
     'ninja': 'Ninja Frog',
+    'jade': 'Jade Frog',
+    'lava': 'Lava Runner',
+    'cyber': 'Cyber Frog',
+    'king': 'Jungle King',
   };
   
   // Daily rewards

@@ -22,9 +22,9 @@
 | 6 | 🟠 P1 | Pause is effectively **unreachable** in a normal run | ✅ Fixed + verified on emulator |
 | 7 | 🟡 P2 | `Gap` obstacle is **cosmetic-only** ("no falling mechanic yet") | ✅ Fixed: removed from obstacle enum/factory/coin placement |
 | 8 | 🟡 P2 | Two different skins are both named **"Ninja Frog"** | ✅ Fixed + verified: default → "Jungle Frog" (green), ninja → "Ninja Frog" (dark purple tint) |
-| 9 | 🟡 P2 | Dashboard showed **0 runs** while save data existed | Needs verify |
-| 10 | 🟡 P2 | Leaderboard score (181) ≠ local high score (28–30) | Needs verify |
-| 11 | ⚪ P3 | Startup jank (5/16 frames) + logcat `skia AGTM` warning spam | Low-confidence |
+| 9 | 🟡 P2 | Dashboard showed **0 runs** while save data existed | ✅ Fixed + verified: save completes before Game Over/menu navigation |
+| 10 | 🟡 P2 | Leaderboard score (181) ≠ local high score (28–30) | ✅ Fixed in code + verified local consistency: one score snapshot, one leaderboard submit |
+| 11 | ⚪ P3 | Startup jank (5/16 frames) + logcat `skia AGTM` warning spam | ✅ Mitigated: deferred non-critical Play Games/audio startup; Skia warning remains low-confidence/emulator noise |
 
 ---
 
@@ -129,19 +129,30 @@ This is a **feature-complete, well-architected game**. The problems are integrat
 - **Verification:** Debug build installed; Shop screenshots confirm Ninja Frog renders dark purple/black with a ninja color scheme, clearly different from the green Jungle Frog. Evidence: `qa-report/after-fixes/44-ninja-center.png`, `45-jungle-center.png`, `40-skin-fix-launch.png`.
 - **Future option:** Replace the tint with a dedicated hand-drawn ninja sprite sheet when art is available.
 
-### 9. Dashboard showed "0 runs / No runs yet" despite saved data
-**Needs verify.** `screenshots/08-dashboard.xml` shows all zeros, but `prefs` had `total_runs=1, high_score=28`. May be a capture-timing artifact OR the dashboard reads different keys than the stats writer.
-- **Fix:** Confirm dashboard reads the same keys `_saveGameData()` writes. **Effort:** 30 min to verify.
+### 9. Dashboard showed "0 runs / No runs yet" despite saved data — ✅ FIXED + VERIFIED
+**Root cause:** `JungleRunnerGame._gameOver()` called `_saveGameData()` without awaiting it, then immediately notified Flutter UI and allowed the player to leave Game Over. That created a race where the dashboard/menu could render before `run_history` / `total_runs` finished writing.
 
-### 10. Leaderboard score (181) ≠ local high score (28–30)
-**Needs verify.** Play Games leaderboard showed **Score: 181**, far above local best. Likely stale/test data, but verify `submitScore` sends the correct metric.
-- **Effort:** 30 min.
+- **Fix:** Snapshot final run stats once, `await` local persistence first, then show Game Over UI / allow navigation.
+- **Verified on emulator:** After a fresh debug install and one real run:
+  - Game Over showed **Distance: 30m / Best: 30m**.
+  - Main menu trophy/high-score counter showed **30**.
+  - Dashboard showed **Total runs: 1**, **Total distance: 30m**, **High score: 30m**, **Average distance: 30m**, with one recent run entry.
+- **Evidence:** `qa-report/after-fixes/62-after-death.png`, `63b-back-to-menu.png`, `67-dashboard.png`.
+
+### 10. Leaderboard score (181) ≠ local high score (28–30) — ✅ FIXED IN CODE + LOCAL CONSISTENCY VERIFIED
+**Root cause:** Score submission happened in two places: once in `JungleRunnerGame._saveGameData()` and again in `GameOverOverlay._loadData()`. The first submission also ran before local run-history persistence. That made score synchronization harder to reason about and allowed stale Play Games data to diverge from current local state.
+
+- **Fix:** Submit to Play Games from a single place only: `JungleRunnerGame._gameOver()`, after local stats are saved. `GameOverOverlay` now only displays results.
+- **Consistency fix:** The same final score snapshot is used for local high score, run history, Game Over display, and leaderboard submission.
+- **Robustness fix:** `PlayGamesService.submitScore()` lazily initializes Play Games if startup deferred sign-in has not completed yet.
+- **Verified locally:** Game Over, menu high score, and Dashboard all showed **30m** for the same completed run.
+- **Note:** Existing remote Play Games leaderboard entries can remain higher because Google leaderboards are monotonic/high-score based. The fix prevents the app from submitting a different metric going forward; it cannot delete old remote test scores.
 
 ---
 
 ## ⚪ P3 — Low / polish
 
-- **Startup jank:** `gfxinfo` = 5/16 janky frames (90th pct 81ms) — *but only 16 frames sampled on an emulator; low confidence.* Re-profile on a physical device.
+- **Startup jank — mitigated:** `gfxinfo` originally showed 5/16 janky frames (90th pct 81ms), but the sample was tiny and emulator-only. `main()` no longer blocks first render on audio preload or Play Games silent sign-in; those now run in the background after essential storage/AdMob init.
 - **Logcat noise:** hundreds of `skia: AGTM parsing failed` warnings (cosmetic, likely an ad/image asset) and `ERROR_PACKAGE_NOT_FOUND: android.xr` (emulator-only). Harmless but worth silencing.
 - **Game Over stat labels** are low-contrast gray; unexplained empty stars before reaching 100m.
 - **Coin icons** are plain yellow circles — read as dots, not currency.

@@ -1,5 +1,4 @@
 import 'package:flame/components.dart';
-import 'package:flame/sprite.dart';
 import 'package:flutter/material.dart';
 import 'dart:math' as math;
 import '../config/game_config.dart';
@@ -115,15 +114,13 @@ class MagnetPowerUp extends PowerUp {
 }
 
 class PowerUpFactory {
-  static final math.Random _random = math.Random();
-  
   static List<PowerUpType> get availableTypes => [
     PowerUpType.shield,
     PowerUpType.magnet,
   ];
   
-  static PowerUpType getRandomPowerUpType() {
-    return availableTypes[_random.nextInt(availableTypes.length)];
+  static PowerUpType getRandomPowerUpType(math.Random random) {
+    return availableTypes[random.nextInt(availableTypes.length)];
   }
   
   static PowerUp createPowerUp(PowerUpType type, Vector2 position) {

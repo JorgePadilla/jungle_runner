@@ -3,10 +3,11 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 import '../utils/constants.dart';
 import '../utils/page_transitions.dart';
+import '../models/daily_challenge.dart';
+import '../models/game_run_mode.dart';
 import '../services/storage_service.dart';
 import '../services/ad_service.dart';
 import '../services/mission_service.dart';
-import '../services/play_games_service.dart';
 import '../game/managers/audio_manager.dart';
 import '../game/config/game_config.dart';
 import '../widgets/glass_card.dart';
@@ -43,7 +44,14 @@ class _MainMenuScreenState extends State<MainMenuScreen>
   bool _hasMissionClaimable = false;
   bool _isLoading = true;
   bool _soundEnabled = true;
+  bool _isNavigating = false;
+  bool _isDialogOpen = false;
   String _selectedCharacter = 'default';
+  DailyChallenge? _todayChallenge;
+  int _dailyBest = 0;
+  int _dailyAttempts = 0;
+  int _dailyStreak = 0;
+  int _yesterdayBest = 0;
 
   @override
   void initState() {
@@ -62,21 +70,20 @@ class _MainMenuScreenState extends State<MainMenuScreen>
       vsync: this,
     );
 
-    _titleAnimation = Tween<double>(
-      begin: 0.0,
-      end: 1.0,
-    ).animate(CurvedAnimation(
-      parent: _animationController,
-      curve: const Interval(0.0, 0.6, curve: Curves.elasticOut),
-    ));
+    _titleAnimation = Tween<double>(begin: 0.0, end: 1.0).animate(
+      CurvedAnimation(
+        parent: _animationController,
+        curve: const Interval(0.0, 0.6, curve: Curves.elasticOut),
+      ),
+    );
 
-    _buttonAnimation = Tween<Offset>(
-      begin: const Offset(0.0, 1.0),
-      end: Offset.zero,
-    ).animate(CurvedAnimation(
-      parent: _animationController,
-      curve: const Interval(0.3, 1.0, curve: Curves.easeOutCubic),
-    ));
+    _buttonAnimation =
+        Tween<Offset>(begin: const Offset(0.0, 1.0), end: Offset.zero).animate(
+          CurvedAnimation(
+            parent: _animationController,
+            curve: const Interval(0.3, 1.0, curve: Curves.easeOutCubic),
+          ),
+        );
 
     // Character bouncing animation
     _characterController = AnimationController(
@@ -84,13 +91,9 @@ class _MainMenuScreenState extends State<MainMenuScreen>
       vsync: this,
     );
 
-    _characterBounceAnimation = Tween<double>(
-      begin: 0.0,
-      end: -15.0,
-    ).animate(CurvedAnimation(
-      parent: _characterController,
-      curve: Curves.elasticOut,
-    ));
+    _characterBounceAnimation = Tween<double>(begin: 0.0, end: -15.0).animate(
+      CurvedAnimation(parent: _characterController, curve: Curves.elasticOut),
+    );
 
     _animationController.forward();
     _characterController.repeat(reverse: true);
@@ -119,6 +122,19 @@ class _MainMenuScreenState extends State<MainMenuScreen>
     _canClaimDailyReward = await _storageService.canClaimDailyReward();
     _soundEnabled = await _storageService.getSoundEnabled();
     _selectedCharacter = await _storageService.getSelectedSkin();
+    _todayChallenge = DailyChallenge.forDate(DateTime.now());
+    _dailyBest = await _storageService.getDailyChallengeBest(
+      _todayChallenge!.id,
+    );
+    _dailyAttempts = await _storageService.getDailyChallengeAttempts(
+      _todayChallenge!.id,
+    );
+    _dailyStreak = await _storageService.getDailyChallengeStreak();
+    // Ghost rival: best score from yesterday's challenge to beat today.
+    final yesterday = DailyChallenge.forDate(
+      DateTime.now().subtract(const Duration(days: 1)),
+    );
+    _yesterdayBest = await _storageService.getDailyChallengeBest(yesterday.id);
     final missionService = await MissionService.getInstance();
     _hasMissionClaimable = await missionService.hasClaimableMission();
   }
@@ -155,7 +171,11 @@ class _MainMenuScreenState extends State<MainMenuScreen>
               // Main content
               Expanded(
                 child: _isLoading
-                    ? const Center(child: CircularProgressIndicator(color: GameConstants.accent))
+                    ? const Center(
+                        child: CircularProgressIndicator(
+                          color: GameConstants.accent,
+                        ),
+                      )
                     : _buildMainContent(),
               ),
 
@@ -168,9 +188,18 @@ class _MainMenuScreenState extends State<MainMenuScreen>
     );
   }
 
+  /// Single horizontal gutter shared by the header and every content block so
+  /// all left/right edges line up.
+  static const double _gutter = GameConstants.spacingLg;
+
   Widget _buildHeader() {
     return Padding(
-      padding: const EdgeInsets.all(GameConstants.spacingLg),
+      padding: const EdgeInsets.fromLTRB(
+        _gutter,
+        GameConstants.spacingMd,
+        _gutter,
+        GameConstants.spacingSm,
+      ),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
@@ -244,7 +273,9 @@ class _MainMenuScreenState extends State<MainMenuScreen>
                   borderRadius: GameConstants.radiusFull,
                   child: Icon(
                     _soundEnabled ? Icons.volume_up : Icons.volume_off,
-                    color: _soundEnabled ? GameConstants.accent : GameConstants.onSurfaceDim,
+                    color: _soundEnabled
+                        ? GameConstants.accent
+                        : GameConstants.onSurfaceDim,
                     size: 24,
                   ),
                 ),
@@ -274,10 +305,14 @@ class _MainMenuScreenState extends State<MainMenuScreen>
 
   Widget _buildMainContent() {
     return SingleChildScrollView(
+      padding: const EdgeInsets.fromLTRB(
+        _gutter,
+        GameConstants.spacingSm,
+        _gutter,
+        GameConstants.spacingLg,
+      ),
       child: Column(
         children: [
-          const SizedBox(height: GameConstants.spacingMd),
-
           // Game title
           AnimatedBuilder(
             animation: _titleAnimation,
@@ -286,16 +321,26 @@ class _MainMenuScreenState extends State<MainMenuScreen>
                 scale: _titleAnimation.value,
                 child: Column(
                   children: [
-                    Text(
-                      'JUNGLE RUNNER',
-                      style: GameConstants.displayLarge,
-                      textAlign: TextAlign.center,
+                    ShaderMask(
+                      shaderCallback: (bounds) => const LinearGradient(
+                        colors: [
+                          GameConstants.champagne,
+                          GameConstants.onSurface,
+                          GameConstants.champagneDeep,
+                        ],
+                      ).createShader(bounds),
+                      child: Text(
+                        'JUNGLE RUNNER',
+                        style: GameConstants.displayLarge,
+                        textAlign: TextAlign.center,
+                      ),
                     ),
-                    const SizedBox(height: GameConstants.spacingSm),
+                    const SizedBox(height: GameConstants.spacingXs),
                     Text(
                       'Run, Jump, Survive!',
                       style: GameConstants.bodyLarge.copyWith(
                         color: GameConstants.onSurfaceDim,
+                        letterSpacing: 1.2,
                       ),
                       textAlign: TextAlign.center,
                     ),
@@ -312,123 +357,243 @@ class _MainMenuScreenState extends State<MainMenuScreen>
 
           const SizedBox(height: GameConstants.spacingMd),
 
-          // Menu buttons
+          // Primary action + retention card + compact secondary actions
           SlideTransition(
             position: _buttonAnimation,
             child: Column(
               children: [
-                // Play button
                 AnimatedButton(
                   label: 'PLAY',
                   icon: Icons.play_arrow,
                   gradient: GameConstants.accentGradient,
-                  height: 56,
-                  width: 250,
-                  fontSize: 16,
+                  height: 58,
+                  width: double.infinity,
+                  fontSize: 17,
+                  borderRadius: GameConstants.radiusLg,
                   onTap: _navigateToGame,
                 ),
 
                 const SizedBox(height: GameConstants.spacingMd),
 
-                // Shop button
-                AnimatedButton(
-                  label: 'SHOP',
-                  icon: Icons.store,
-                  gradient: GameConstants.goldGradient,
-                  height: 48,
-                  width: 200,
-                  fontSize: 14,
-                  onTap: _navigateToShop,
-                ),
+                _buildDailyChallengeCard(),
 
                 const SizedBox(height: GameConstants.spacingMd),
 
-                // Missions button (with badge)
-                Stack(
-                  clipBehavior: Clip.none,
-                  children: [
-                    AnimatedButton(
-                      label: 'MISSIONS',
-                      icon: Icons.flag,
-                      color: GameConstants.surfaceLight,
-                      height: 48,
-                      width: 200,
-                      fontSize: 14,
-                      onTap: _openMissionsDialog,
-                    ),
-                    if (_hasMissionClaimable)
-                      Positioned(
-                        right: -4,
-                        top: -4,
-                        child: Container(
-                          width: 14,
-                          height: 14,
-                          decoration: BoxDecoration(
-                            color: GameConstants.danger,
-                            shape: BoxShape.circle,
-                            border: Border.all(color: GameConstants.surface, width: 2),
-                          ),
-                        ),
-                      ),
-                  ],
-                ),
-
-                const SizedBox(height: GameConstants.spacingMd),
-
-                // Dashboard button
-                AnimatedButton(
-                  label: 'DASHBOARD',
-                  icon: Icons.leaderboard,
-                  color: GameConstants.surfaceLight,
-                  height: 48,
-                  width: 200,
-                  fontSize: 14,
-                  onTap: _navigateToDashboard,
-                ),
-
-                const SizedBox(height: GameConstants.spacingMd),
-
-                // Leaderboard button
-                AnimatedButton(
-                  label: 'LEADERBOARD',
-                  icon: Icons.emoji_events,
-                  gradient: GameConstants.goldGradient,
-                  height: 48,
-                  width: 200,
-                  fontSize: 14,
-                  onTap: () async {
-                    final error = await PlayGamesService.instance.showLeaderboard();
-                    if (error != null && mounted) {
-                      ScaffoldMessenger.of(context).showSnackBar(
-                        SnackBar(
-                          content: Text(error),
-                          backgroundColor: GameConstants.dangerLight,
-                        ),
-                      );
-                    }
-                  },
-                ),
-
-                const SizedBox(height: GameConstants.spacingMd),
-
-                // Daily reward button -- always visible
-                AnimatedButton(
-                  label: 'DAILY REWARD',
-                  subtitle: _canClaimDailyReward ? 'Tap to claim!' : null,
-                  icon: Icons.card_giftcard,
-                  gradient: GameConstants.goldGradient,
-                  height: 48,
-                  width: 200,
-                  fontSize: 13,
-                  pulse: _canClaimDailyReward,
-                  onTap: _openDailyRewardDialog,
-                ),
+                _buildActionGrid(),
               ],
             ),
           ),
-
-          const SizedBox(height: GameConstants.spacingMd),
         ],
+      ),
+    );
+  }
+
+  Widget _buildActionGrid() {
+    return GridView.count(
+      padding: EdgeInsets.zero,
+      shrinkWrap: true,
+      physics: const NeverScrollableScrollPhysics(),
+      crossAxisCount: 2,
+      mainAxisSpacing: 12,
+      crossAxisSpacing: 12,
+      childAspectRatio: 2.5,
+      children: [
+        _buildActionTile(
+          label: 'Shop',
+          subtitle: 'Skins & coins',
+          icon: Icons.store,
+          color: GameConstants.coinGold,
+          onTap: _navigateToShop,
+        ),
+        _buildActionTile(
+          label: 'Rewards',
+          subtitle: _canClaimDailyReward ? 'Claim bonus!' : 'Daily bonus',
+          icon: Icons.card_giftcard,
+          color: GameConstants.warning,
+          showBadge: _canClaimDailyReward,
+          onTap: _openDailyRewardDialog,
+        ),
+        _buildActionTile(
+          label: 'Missions',
+          subtitle: _hasMissionClaimable ? 'Rewards ready' : 'Daily goals',
+          icon: Icons.flag,
+          color: GameConstants.accent,
+          showBadge: _hasMissionClaimable,
+          onTap: _openMissionsDialog,
+        ),
+        _buildActionTile(
+          label: 'Stats',
+          subtitle: 'Run history',
+          icon: Icons.leaderboard,
+          color: GameConstants.purple,
+          onTap: _navigateToDashboard,
+        ),
+      ],
+    );
+  }
+
+  Widget _buildActionTile({
+    required String label,
+    required String subtitle,
+    required IconData icon,
+    required Color color,
+    required VoidCallback onTap,
+    bool showBadge = false,
+  }) {
+    return GestureDetector(
+      onTap: onTap,
+      child: GlassCard(
+        padding: const EdgeInsets.symmetric(
+          horizontal: 12,
+          vertical: GameConstants.spacingSm,
+        ),
+        borderRadius: GameConstants.radiusLg,
+        glowBorder: showBadge,
+        glowColor: color,
+        child: Stack(
+          clipBehavior: Clip.none,
+          children: [
+            Row(
+              children: [
+                Container(
+                  width: 38,
+                  height: 38,
+                  decoration: BoxDecoration(
+                    color: color.withValues(alpha: 0.18),
+                    borderRadius: BorderRadius.circular(GameConstants.radiusMd),
+                    border: Border.all(
+                      color: color.withValues(alpha: 0.38),
+                      width: 1,
+                    ),
+                  ),
+                  child: Icon(icon, color: color, size: 21),
+                ),
+                const SizedBox(width: GameConstants.spacingSm),
+                Expanded(
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        label.toUpperCase(),
+                        style: GameConstants.labelSmall.copyWith(
+                          color: GameConstants.onSurface,
+                          fontWeight: FontWeight.w900,
+                          letterSpacing: 0.7,
+                        ),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        subtitle,
+                        style: GameConstants.labelSmall.copyWith(
+                          color: GameConstants.onSurfaceDim,
+                          fontSize: 9,
+                        ),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+            if (showBadge)
+              Positioned(
+                right: -2,
+                top: -2,
+                child: Container(
+                  width: 10,
+                  height: 10,
+                  decoration: BoxDecoration(
+                    color: GameConstants.danger,
+                    shape: BoxShape.circle,
+                    border: Border.all(
+                      color: GameConstants.surface,
+                      width: 1.5,
+                    ),
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildDailyChallengeCard() {
+    final challenge = _todayChallenge;
+    if (challenge == null) return const SizedBox.shrink();
+
+    return GestureDetector(
+      onTap: _navigateToDailyChallenge,
+      child: GlassCard(
+        padding: const EdgeInsets.symmetric(
+          horizontal: GameConstants.spacingMd,
+          vertical: 12,
+        ),
+        glowBorder: true,
+        glowColor: GameConstants.warning,
+        child: Row(
+          children: [
+            Container(
+              width: 48,
+              height: 48,
+              decoration: BoxDecoration(
+                gradient: GameConstants.goldGradient,
+                borderRadius: BorderRadius.circular(GameConstants.radiusMd),
+              ),
+              child: const Icon(
+                Icons.calendar_today,
+                color: Colors.white,
+                size: 24,
+              ),
+            ),
+            const SizedBox(width: GameConstants.spacingMd),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    'DAILY CHALLENGE',
+                    style: GameConstants.labelLarge.copyWith(
+                      color: GameConstants.warning,
+                      fontWeight: FontWeight.w900,
+                      letterSpacing: 0.8,
+                    ),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    challenge.title,
+                    style: GameConstants.bodyMedium.copyWith(
+                      color: GameConstants.onSurface,
+                      fontWeight: FontWeight.w800,
+                    ),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    _yesterdayBest > 0
+                        ? 'Beat yesterday: ${_yesterdayBest}m! • Best today ${_dailyBest}m • Streak $_dailyStreak'
+                        : 'Best ${_dailyBest}m • Tries $_dailyAttempts • Streak $_dailyStreak',
+                    style: GameConstants.labelSmall.copyWith(
+                      color: GameConstants.onSurfaceDim,
+                    ),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                ],
+              ),
+            ),
+            const Icon(
+              Icons.play_arrow,
+              color: GameConstants.warning,
+              size: 28,
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -438,62 +603,64 @@ class _MainMenuScreenState extends State<MainMenuScreen>
 
     return GlassCard(
       padding: const EdgeInsets.all(GameConstants.spacingMd),
-      margin: const EdgeInsets.symmetric(horizontal: GameConstants.spacingXl),
-      child: Column(
-        children: [
-          Text(
-            skinName,
-            style: GameConstants.headlineMedium.copyWith(
-              color: GameConstants.onSurface,
-            ),
-          ),
-          const SizedBox(height: GameConstants.spacingSm),
-
-          // Bouncing character sprite
-          AnimatedBuilder(
-            animation: _characterBounceAnimation,
-            builder: (context, child) {
-              return Transform.translate(
-                offset: Offset(0, _characterBounceAnimation.value),
-                child: Container(
-                  width: 72,
-                  height: 72,
-                  decoration: BoxDecoration(
-                    gradient: GameConstants.accentGradient,
-                    shape: BoxShape.circle,
-                    boxShadow: [
-                      BoxShadow(
-                        color: GameConstants.accent.withValues(alpha: 0.3),
-                        blurRadius: 12,
-                        spreadRadius: 2,
-                      ),
-                    ],
-                  ),
-                  child: Center(
-                    child: CharacterPreview(
-                      skinId: _selectedCharacter,
-                      size: 52,
-                      animationType: 'run',
-                    ),
-                  ),
-                ),
-              );
-            },
-          ),
-
-          const SizedBox(height: GameConstants.spacingMd),
-
-          GestureDetector(
-            onTap: _navigateToShop,
-            child: Text(
-              'Tap to change character',
-              style: GameConstants.bodyMedium.copyWith(
-                color: GameConstants.accent,
-                decoration: TextDecoration.underline,
+      child: SizedBox(
+        width: double.infinity,
+        child: Column(
+          children: [
+            Text(
+              skinName,
+              style: GameConstants.headlineMedium.copyWith(
+                color: GameConstants.onSurface,
               ),
             ),
-          ),
-        ],
+            const SizedBox(height: GameConstants.spacingSm),
+
+            // Bouncing character sprite
+            AnimatedBuilder(
+              animation: _characterBounceAnimation,
+              builder: (context, child) {
+                return Transform.translate(
+                  offset: Offset(0, _characterBounceAnimation.value),
+                  child: Container(
+                    width: 60,
+                    height: 60,
+                    decoration: BoxDecoration(
+                      gradient: GameConstants.accentGradient,
+                      shape: BoxShape.circle,
+                      boxShadow: [
+                        BoxShadow(
+                          color: GameConstants.accent.withValues(alpha: 0.3),
+                          blurRadius: 12,
+                          spreadRadius: 2,
+                        ),
+                      ],
+                    ),
+                    child: Center(
+                      child: CharacterPreview(
+                        skinId: _selectedCharacter,
+                        size: 44,
+                        animationType: 'run',
+                      ),
+                    ),
+                  ),
+                );
+              },
+            ),
+
+            const SizedBox(height: GameConstants.spacingSm),
+
+            GestureDetector(
+              onTap: _navigateToShop,
+              child: Text(
+                'Tap to change character',
+                style: GameConstants.bodyMedium.copyWith(
+                  color: GameConstants.accent,
+                  decoration: TextDecoration.underline,
+                ),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -527,9 +694,28 @@ class _MainMenuScreenState extends State<MainMenuScreen>
   }
 
   void _navigateToGame() {
-    Navigator.of(context).push(
-      SlideLeftTransition(page: const GameScreen()),
-    ).then((_) {
+    _navigateToGameScreen(const GameRunMode.normal());
+  }
+
+  void _navigateToDailyChallenge() {
+    final challenge = _todayChallenge ?? DailyChallenge.forDate(DateTime.now());
+    _navigateToGameScreen(
+      GameRunMode.dailyChallenge(
+        seed: challenge.seed,
+        challengeId: challenge.id,
+        title: challenge.title,
+      ),
+    );
+  }
+
+  void _navigateToGameScreen(GameRunMode runMode) {
+    if (_isNavigating) return;
+    _isNavigating = true;
+
+    Navigator.of(
+      context,
+    ).push(SlideLeftTransition(page: GameScreen(runMode: runMode))).then((_) {
+      _isNavigating = false;
       // Resume menu music when returning from game
       AudioManager.instance.startMenuMusic();
       // Refresh data when returning from game
@@ -542,9 +728,13 @@ class _MainMenuScreenState extends State<MainMenuScreen>
   }
 
   void _navigateToShop() {
-    Navigator.of(context).push(
-      SlideLeftTransition(page: const ShopScreen()),
-    ).then((_) {
+    if (_isNavigating) return;
+    _isNavigating = true;
+
+    Navigator.of(
+      context,
+    ).push(SlideLeftTransition(page: const ShopScreen())).then((_) {
+      _isNavigating = false;
       // Refresh coins when returning from shop
       _loadGameData().then((_) {
         if (mounted) {
@@ -555,9 +745,13 @@ class _MainMenuScreenState extends State<MainMenuScreen>
   }
 
   void _navigateToSettings() {
-    Navigator.of(context).push(
-      SlideUpTransition(page: const SettingsScreen()),
-    ).then((_) {
+    if (_isNavigating) return;
+    _isNavigating = true;
+
+    Navigator.of(
+      context,
+    ).push(SlideUpTransition(page: const SettingsScreen())).then((_) {
+      _isNavigating = false;
       // Refresh data when returning from settings
       _loadGameData().then((_) {
         if (mounted) {
@@ -568,9 +762,14 @@ class _MainMenuScreenState extends State<MainMenuScreen>
   }
 
   void _navigateToDashboard() {
-    Navigator.of(context).push(
-      SlideLeftTransition(page: const DashboardScreen()),
-    );
+    if (_isNavigating) return;
+    _isNavigating = true;
+
+    Navigator.of(
+      context,
+    ).push(SlideLeftTransition(page: const DashboardScreen())).then((_) {
+      _isNavigating = false;
+    });
   }
 
   void _toggleSound() async {
@@ -598,18 +797,32 @@ class _MainMenuScreenState extends State<MainMenuScreen>
   }
 
   Future<void> _openDailyRewardDialog() async {
-    final claimed = await showDailyRewardDialog(context);
-    if (claimed) {
-      await _loadGameData();
-      if (mounted) setState(() {});
+    if (_isDialogOpen) return;
+    _isDialogOpen = true;
+
+    try {
+      final claimed = await showDailyRewardDialog(context);
+      if (claimed) {
+        await _loadGameData();
+        if (mounted) setState(() {});
+      }
+    } finally {
+      _isDialogOpen = false;
     }
   }
 
   Future<void> _openMissionsDialog() async {
-    final claimed = await showMissionsDialog(context);
-    if (claimed) {
-      await _loadGameData();
-      if (mounted) setState(() {});
+    if (_isDialogOpen) return;
+    _isDialogOpen = true;
+
+    try {
+      final claimed = await showMissionsDialog(context);
+      if (claimed) {
+        await _loadGameData();
+        if (mounted) setState(() {});
+      }
+    } finally {
+      _isDialogOpen = false;
     }
   }
 }

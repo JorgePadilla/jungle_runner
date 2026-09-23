@@ -197,7 +197,12 @@ class AdService {
     );
   }
   
-  /// Show rewarded ad
+  /// Show rewarded ad.
+  ///
+  /// AdMob can fire `onUserEarnedReward` before the full-screen ad is
+  /// dismissed. Deliver the app-level reward callback only after dismissal so
+  /// gameplay actions such as CONTINUE cannot resume behind the still-visible
+  /// ad activity.
   Future<void> showRewardedAd({
     required Function(RewardItem reward) onRewarded,
     VoidCallback? onAdClosed,
@@ -207,20 +212,26 @@ class AdService {
       onAdClosed?.call();
       return;
     }
-    
+
+    RewardItem? pendingReward;
+
     _rewardedAd!.fullScreenContentCallback = FullScreenContentCallback(
       onAdShowedFullScreenContent: (ad) {
         debugPrint('Rewarded ad showed full screen content');
       },
       onAdDismissedFullScreenContent: (ad) {
         debugPrint('Rewarded ad dismissed');
+        final earnedReward = pendingReward;
         ad.dispose();
         _isRewardedLoaded = false;
         _rewardedAd = null;
-        
+
         // Load next ad
         _loadRewardedAd();
-        
+
+        if (earnedReward != null) {
+          onRewarded(earnedReward);
+        }
         onAdClosed?.call();
       },
       onAdFailedToShowFullScreenContent: (ad, error) {
@@ -228,16 +239,17 @@ class AdService {
         ad.dispose();
         _isRewardedLoaded = false;
         _rewardedAd = null;
-        
+
         // Load next ad
         _loadRewardedAd();
-        
+
         onAdClosed?.call();
       },
     );
-    
+
     _rewardedAd!.show(onUserEarnedReward: (AdWithoutView ad, RewardItem reward) {
-      onRewarded(reward);
+      debugPrint('Rewarded ad reward earned; waiting for dismissal');
+      pendingReward = reward;
     });
   }
   

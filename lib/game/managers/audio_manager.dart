@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flame_audio/flame_audio.dart';
 import 'package:flutter/foundation.dart' show debugPrint;
 
@@ -16,6 +18,12 @@ class AudioManager {
   static const String _deathSound = 'sfx/death.wav';
   static const String _powerUpSound = 'sfx/powerup.wav';
   static const String _buttonSound = 'sfx/button.wav';
+  static const String _slideSound = 'sfx/slide.wav';
+  static const String _doubleJumpSound = 'sfx/double_jump.wav';
+  static const String _nearMissSound = 'sfx/near_miss.wav';
+  static const String _milestoneSound = 'sfx/milestone.wav';
+  static const String _missionSound = 'sfx/mission.wav';
+  static const String _reviveSound = 'sfx/revive.wav';
   static const String _gameMusic = 'music/jungle_theme.mp3';
   static const String _menuMusic = 'music/jungle_groove.mp3';
   
@@ -24,6 +32,16 @@ class AudioManager {
   bool _isInitialized = false;
   bool _isMusicPlaying = false;
   String? _currentTrack;
+
+  // Guards async BGM starts against stale completions. FlameAudio.bgm.play()
+  // returns a Future; if Game Over stops music while an earlier play request is
+  // still resolving, that stale request must not mark music as playing again.
+  int _musicRequestToken = 0;
+
+  // Track active one-shot SFX players so Game Over can stop any lingering
+  // gameplay sounds before showing the results overlay.
+  final Set<AudioPlayer> _activeSfxPlayers = {};
+  int _sfxRequestToken = 0;
 
   /// Initialize audio manager and preload sounds
   Future<void> init() async {
@@ -36,6 +54,12 @@ class AudioManager {
       await _preloadSound(_deathSound);
       await _preloadSound(_powerUpSound);
       await _preloadSound(_buttonSound);
+      await _preloadSound(_slideSound);
+      await _preloadSound(_doubleJumpSound);
+      await _preloadSound(_nearMissSound);
+      await _preloadSound(_milestoneSound);
+      await _preloadSound(_missionSound);
+      await _preloadSound(_reviveSound);
       
       _isInitialized = true;
       debugPrint('AudioManager: Successfully initialized');
@@ -59,12 +83,38 @@ class AudioManager {
   /// Play sound effect with error handling
   void _playSound(String path) {
     if (!_soundEnabled || !_isInitialized) return;
-    
-    try {
-      FlameAudio.play(path, volume: 0.7);
-    } catch (e) {
-      debugPrint('AudioManager: Warning - Failed to play $path: $e');
-    }
+
+    final requestToken = _sfxRequestToken;
+
+    unawaited(
+      FlameAudio.play(path, volume: 0.7).then((player) {
+        if (requestToken != _sfxRequestToken) {
+          unawaited(_stopAndDisposePlayer(player));
+          return;
+        }
+
+        _activeSfxPlayers.add(player);
+        late final StreamSubscription<void> completionSubscription;
+        completionSubscription = player.onPlayerComplete.listen(
+          (_) {
+            _activeSfxPlayers.remove(player);
+            unawaited(completionSubscription.cancel());
+            unawaited(_disposePlayer(player));
+          },
+          onDone: () {
+            _activeSfxPlayers.remove(player);
+            unawaited(completionSubscription.cancel());
+          },
+          onError: (Object error) {
+            _activeSfxPlayers.remove(player);
+            unawaited(completionSubscription.cancel());
+            debugPrint('AudioManager: Warning - SFX completion failed: $error');
+          },
+        );
+      }).catchError((Object error) {
+        debugPrint('AudioManager: Warning - Failed to play $path: $error');
+      }),
+    );
   }
 
   /// Play jump sound
@@ -92,22 +142,65 @@ class AudioManager {
     _playSound(_buttonSound);
   }
 
+  /// Play slide whoosh
+  void playSlide() {
+    _playSound(_slideSound);
+  }
+
+  /// Play double-jump chirp
+  void playDoubleJump() {
+    _playSound(_doubleJumpSound);
+  }
+
+  /// Play near-miss swish
+  void playNearMiss() {
+    _playSound(_nearMissSound);
+  }
+
+  /// Play milestone arpeggio
+  void playMilestone() {
+    _playSound(_milestoneSound);
+  }
+
+  /// Play mission-complete jingle
+  void playMissionComplete() {
+    _playSound(_missionSound);
+  }
+
+  /// Play revive shimmer
+  void playRevive() {
+    _playSound(_reviveSound);
+  }
+
   /// Play a specific music track (stops current if different)
   Future<void> _playTrack(String track, {double volume = 0.3}) async {
     if (!_musicEnabled) return;
-    
-    // If already playing this track, don't restart
+
+    // If already playing this track, don't restart.
     if (_isMusicPlaying && _currentTrack == track) return;
-    
-    // Stop current track before switching
+
+    final requestToken = ++_musicRequestToken;
+
+    // Stop current track before switching.
     if (_isMusicPlaying) {
       try {
         FlameAudio.bgm.stop();
       } catch (_) {}
+      _isMusicPlaying = false;
+      _currentTrack = null;
     }
-    
+
     try {
       await FlameAudio.bgm.play(track, volume: volume);
+
+      // A newer start/stop request happened while this async play was waiting.
+      // Stop immediately so stale startup cannot leak music onto Game Over.
+      if (requestToken != _musicRequestToken || !_musicEnabled) {
+        FlameAudio.bgm.stop();
+        debugPrint('AudioManager: Ignored stale music start for $track');
+        return;
+      }
+
       _isMusicPlaying = true;
       _currentTrack = track;
       debugPrint('AudioManager: Playing $track');
@@ -126,16 +219,52 @@ class AudioManager {
     await _playTrack(_menuMusic, volume: 0.25);
   }
 
-  /// Stop background music
+  /// Stop background music and invalidate any in-flight async start.
   void stopBackgroundMusic() {
+    _musicRequestToken++;
+    _isMusicPlaying = false;
+    _currentTrack = null;
+
     try {
       FlameAudio.bgm.stop();
-      _isMusicPlaying = false;
-      _currentTrack = null;
       debugPrint('AudioManager: Stopped background music');
     } catch (e) {
       debugPrint('AudioManager: Warning - Failed to stop background music: $e');
     }
+  }
+
+  /// Stop all active one-shot sound effects and invalidate in-flight starts.
+  void stopSoundEffects() {
+    _sfxRequestToken++;
+
+    for (final player in List<AudioPlayer>.from(_activeSfxPlayers)) {
+      unawaited(_stopAndDisposePlayer(player));
+    }
+    _activeSfxPlayers.clear();
+    debugPrint('AudioManager: Stopped sound effects');
+  }
+
+  Future<void> _stopAndDisposePlayer(AudioPlayer player) async {
+    try {
+      await player.stop();
+    } catch (e) {
+      debugPrint('AudioManager: Warning - Failed to stop SFX player: $e');
+    }
+    await _disposePlayer(player);
+  }
+
+  Future<void> _disposePlayer(AudioPlayer player) async {
+    try {
+      await player.dispose();
+    } catch (e) {
+      debugPrint('AudioManager: Warning - Failed to dispose SFX player: $e');
+    }
+  }
+
+  /// Stop every gameplay audio source controlled by this manager.
+  void stopGameplayAudio() {
+    stopBackgroundMusic();
+    stopSoundEffects();
   }
 
   /// Pause background music

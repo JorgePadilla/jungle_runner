@@ -20,23 +20,26 @@ class GameConstants {
   static const Color blue = Color(0xFF1E88E5);
 
   // ── Semantic Color Palette ────────────────────────────────────────
-  static const Color surface = Color(0xFF1A1A2E);
-  static const Color surfaceLight = Color(0xFF252542);
-  static const Color onSurface = Color(0xFFE8E8F0);
-  static const Color onSurfaceDim = Color(0xFF9E9EB8);
-  static const Color accent = Color(0xFF00D4AA);
+  // Premium obsidian/champagne/teal system.
+  static const Color surface = Color(0xFF101018);        // deep obsidian
+  static const Color surfaceLight = Color(0xFF1C1C28);
+  static const Color onSurface = Color(0xFFF2EFE9);      // champagne-tinted white
+  static const Color onSurfaceDim = Color(0xFFA8A4B3);
+  static const Color accent = Color(0xFF00D4AA);         // teal
   static const Color accentLight = Color(0xFF33FFCC);
+  static const Color champagne = Color(0xFFE6C079);      // premium gold
+  static const Color champagneDeep = Color(0xFFD4AF37);
   static const Color danger = Color(0xFFFF4757);
   static const Color dangerLight = Color(0xFFFF6B81);
   static const Color success = Color(0xFF2ED573);
   static const Color successLight = Color(0xFF7BED9F);
-  static const Color warning = Color(0xFFFFD700);
-  static const Color warningDark = Color(0xFFE6A800);
+  static const Color warning = Color(0xFFE6C079);        // champagne instead of raw yellow
+  static const Color warningDark = Color(0xFFC9A227);
   static const Color coinGold = Color(0xFFFFD700);
   static const Color coinGoldDark = Color(0xFFCC9900);
-  static const Color cardBg = Color(0xFF16213E);
-  static const Color cardBgLight = Color(0xFF1A2744);
-  static const Color shimmer = Color(0xFF3A3A5C);
+  static const Color cardBg = Color(0xFF16161F);          // obsidian cards
+  static const Color cardBgLight = Color(0xFF1F1F2B);
+  static const Color shimmer = Color(0xFF2A2A3C);
 
   // ── UI Constants (legacy) ─────────────────────────────────────────
   static const double buttonHeight = 60;
@@ -162,9 +165,9 @@ class GameConstants {
     begin: Alignment.topCenter,
     end: Alignment.bottomCenter,
     colors: [
-      Color(0xFF0F0C29),
-      Color(0xFF302B63),
-      Color(0xFF24243E),
+      Color(0xFF0D0D14), // obsidian night sky
+      Color(0xFF161622),
+      Color(0xFF101018),
     ],
   );
 
@@ -177,7 +180,7 @@ class GameConstants {
   static const LinearGradient goldGradient = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Color(0xFFFFD700), Color(0xFFFFA502)],
+    colors: [champagne, Color(0xFFC9A227)], // champagne → deep brass
   );
 
   static const LinearGradient dangerGradient = LinearGradient(
@@ -188,6 +191,14 @@ class GameConstants {
 
   // ── Google Play Games Services ────────────────────────────────────
   static const String androidLeaderboardId = 'CgkI5uy33KUPEAIQAA';
+
+  // Achievement IDs — placeholders: create these in Play Console and replace.
+  static const String achievementFirstRun = '';        // "First Swing" — play 1 run
+  static const String achievementDistance500 = '';     // "Jungle Explorer" — run 500m
+  static const String achievementDistance2000 = '';    // "Canopy Master" — run 2000m
+  static const String achievementCoins1000 = '';       // "Coin Collector" — 1000 lifetime coins
+  static const String achievementFirstSkin = '';       // "Fashion Frog" — buy any skin
+  static const String achievementNearMiss = '';        // "Daredevil" — first near-miss
 }
 
 /// Ad Unit IDs (Jungle Runner)
@@ -220,6 +231,23 @@ class AdConstants {
   static const String prodRewardedIdIOS = testRewardedId;
 }
 
+/// Google Play Billing product ids and local reward mapping.
+///
+/// Start with one consumable coin pack. Future store items (larger coin packs,
+/// direct-sell skins, bundles, remove-ads) should be added here so the billing
+/// service stays reusable and product ids remain centralized.
+class PurchaseConstants {
+  static const String smallCoinPackId = 'coins_small_5000';
+
+  static const Set<String> productIds = {
+    smallCoinPackId,
+  };
+
+  static const Map<String, int> coinPackRewards = {
+    smallCoinPackId: 5000,
+  };
+}
+
 /// Storage keys for SharedPreferences
 class StorageKeys {
   static const String highScore = 'high_score';
@@ -235,4 +263,11 @@ class StorageKeys {
   static const String magnetLevel = 'magnet_level';
   static const String doubleCoins = 'double_coins_purchased';
   static const String completedMissionsCount = 'completed_missions_count';
+  static const String processedPurchaseIds = 'processed_purchase_ids';
+
+  // Daily Challenge (fully offline; computed from local calendar date)
+  static const String dailyChallengeBestPrefix = 'daily_challenge_best_';
+  static const String dailyChallengeAttemptsPrefix = 'daily_challenge_attempts_';
+  static const String dailyChallengeLastPlayed = 'daily_challenge_last_played';
+  static const String dailyChallengeStreak = 'daily_challenge_streak';
 }

@@ -1,10 +1,13 @@
+import 'dart:async';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../utils/constants.dart';
 import '../services/storage_service.dart';
+import '../services/purchase_service.dart';
 import '../game/config/game_config.dart';
+import '../game/config/skin_visuals.dart';
 import '../widgets/glass_card.dart';
 import '../widgets/animated_button.dart';
 import '../widgets/character_preview.dart';
@@ -20,7 +23,9 @@ class ShopScreen extends StatefulWidget {
 
 class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
   late StorageService _storageService;
+  final PurchaseService _purchaseService = PurchaseService.instance;
   late TabController _tabController;
+  int _lastDeliverySequence = 0;
 
   // ── Animations ──────────────────────────────────────────────────
   late AnimationController _entranceController;
@@ -40,6 +45,7 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
   int _magnetLevel = 1;
   bool _isDoubleCoinsPurchased = false;
   bool _isLoading = true;
+  bool _isBottomSheetOpen = false;
   String? _celebratingSkinId;
 
   // Sorted skin ids – featured (most expensive) first.
@@ -48,7 +54,7 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
   @override
   void initState() {
     super.initState();
-    _tabController = TabController(length: 2, vsync: this);
+    _tabController = TabController(length: 3, vsync: this);
     _prepareSkinOrder();
     _setupAnimations();
     _initializeData();
@@ -116,14 +122,65 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
     _magnetLevel = await _storageService.getMagnetLevel();
     _isDoubleCoinsPurchased = await _storageService.isDoubleCoinsPurchased();
 
+    // Initialize billing in the background; the Coins tab reacts to updates.
+    _lastDeliverySequence = _purchaseService.deliverySequence;
+    _purchaseService.addListener(_onPurchaseServiceChanged);
+    unawaited(_purchaseService.init());
+
     if (mounted) {
       setState(() => _isLoading = false);
       _entranceController.forward();
     }
   }
 
+  void _onPurchaseServiceChanged() {
+    if (!mounted) return;
+
+    // A coin pack was successfully delivered — refresh balance + celebrate.
+    if (_purchaseService.deliverySequence != _lastDeliverySequence) {
+      _lastDeliverySequence = _purchaseService.deliverySequence;
+      final awarded = _purchaseService.lastAwardedCoins;
+      _refreshData().then((_) {
+        if (mounted) {
+          _coinBounceController.forward(from: 0);
+          HapticFeedback.heavyImpact();
+          _showStoreSnack('+$awarded coins added!', isError: false);
+        }
+      });
+      return;
+    }
+
+    // Surface cancellations / errors from the store.
+    final error = _purchaseService.lastError;
+    final message = _purchaseService.lastMessage;
+    if (error != null && !_purchaseService.isPurchasing) {
+      _showStoreSnack(error, isError: true);
+    } else if (message != null &&
+        message != 'Purchase pending...' &&
+        !message.contains('coins added')) {
+      _showStoreSnack(message, isError: false);
+    }
+
+    setState(() {});
+  }
+
+  void _showStoreSnack(String text, {required bool isError}) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).clearSnackBars();
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(text),
+        backgroundColor:
+            isError ? GameConstants.danger : GameConstants.accent,
+        duration: const Duration(seconds: 2),
+        behavior: SnackBarBehavior.floating,
+      ),
+    );
+  }
+
   @override
   void dispose() {
+    _purchaseService.removeListener(_onPurchaseServiceChanged);
     _tabController.dispose();
     _entranceController.dispose();
     _coinBounceController.dispose();
@@ -270,6 +327,7 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
               tabs: const [
                 Tab(text: 'SKINS'),
                 Tab(text: 'UPGRADES'),
+                Tab(text: 'COINS'),
               ],
             ),
           ),
@@ -282,6 +340,7 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
             children: [
               _buildSkinsTab(),
               _buildUpgradesTab(),
+              _buildCoinsTab(),
             ],
           ),
         ),
@@ -345,6 +404,121 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
           isPurchased: _isDoubleCoinsPurchased,
           price: GameConfig.doubleCoinsPrice,
           onPurchase: _purchaseDoubleCoins,
+        ),
+      ],
+    );
+  }
+
+  // ── Coins tab (real-money IAP) ────────────────────────────────
+  Widget _buildCoinsTab() {
+    final product = _purchaseService.smallCoinPackProduct;
+    final reward =
+        PurchaseConstants.coinPackRewards[PurchaseConstants.smallCoinPackId] ??
+            0;
+    final loading = _purchaseService.isLoadingProducts;
+    final available = product != null;
+    final priceLabel = product?.price ?? '\$0.99';
+
+    return ListView(
+      padding: const EdgeInsets.all(GameConstants.spacingMd),
+      physics: const BouncingScrollPhysics(),
+      children: [
+        Padding(
+          padding: const EdgeInsets.symmetric(
+              horizontal: GameConstants.spacingMd,
+              vertical: GameConstants.spacingSm),
+          child: Text(
+            'Top up your coins to unlock skins and upgrades faster!',
+            textAlign: TextAlign.center,
+            style: GameConstants.bodyMedium.copyWith(fontSize: 15),
+          ),
+        ),
+        const SizedBox(height: GameConstants.spacingSm),
+        GlassCard(
+          padding: const EdgeInsets.all(GameConstants.spacingLg),
+          borderRadius: GameConstants.radiusLg,
+          glowBorder: true,
+          glowColor: GameConstants.coinGold,
+          child: Column(
+            children: [
+              Row(
+                children: [
+                  Container(
+                    padding: const EdgeInsets.all(12),
+                    decoration: BoxDecoration(
+                      color: GameConstants.coinGold.withValues(alpha: 0.18),
+                      borderRadius:
+                          BorderRadius.circular(GameConstants.radiusMd),
+                    ),
+                    child: const Icon(Icons.monetization_on_rounded,
+                        color: GameConstants.coinGold, size: 40),
+                  ),
+                  const SizedBox(width: GameConstants.spacingMd),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('Small Coin Pack',
+                            style: GameConstants.labelLarge
+                                .copyWith(fontSize: 18)),
+                        const SizedBox(height: 4),
+                        Text('$reward coins',
+                            style: GameConstants.bodyMedium.copyWith(
+                                color: GameConstants.coinGold, fontSize: 15)),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: GameConstants.spacingLg),
+              SizedBox(
+                width: double.infinity,
+                child: AnimatedButton(
+                  label: _purchaseService.isPurchasing
+                      ? 'Processing...'
+                      : available
+                          ? 'BUY  $priceLabel'
+                          : loading
+                              ? 'Loading...'
+                              : 'Unavailable',
+                  icon: Icons.shopping_cart_rounded,
+                  gradient: GameConstants.accentGradient,
+                  pulse: available && !_purchaseService.isPurchasing,
+                  onTap: (!available || _purchaseService.isPurchasing)
+                      ? null
+                      : () {
+                          HapticFeedback.mediumImpact();
+                          _purchaseService.buySmallCoinPack();
+                        },
+                ),
+              ),
+              if (!available && !loading) ...[
+                const SizedBox(height: GameConstants.spacingMd),
+                Text(
+                  'Store unavailable. Try again later.',
+                  textAlign: TextAlign.center,
+                  style: GameConstants.bodyMedium.copyWith(
+                      color: GameConstants.onSurfaceDim, fontSize: 13),
+                ),
+                const SizedBox(height: GameConstants.spacingSm),
+                TextButton(
+                  onPressed: loading
+                      ? null
+                      : () => _purchaseService.refreshProducts(),
+                  child: Text('Retry',
+                      style: GameConstants.labelLarge
+                          .copyWith(color: GameConstants.accent, fontSize: 14)),
+                ),
+              ],
+            ],
+          ),
+        ),
+        const SizedBox(height: GameConstants.spacingMd),
+        Text(
+          'More coin packs and store items coming soon.',
+          textAlign: TextAlign.center,
+          style: GameConstants.bodyMedium
+              .copyWith(color: GameConstants.onSurfaceDim, fontSize: 12),
         ),
       ],
     );
@@ -451,43 +625,57 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
     final canAfford = _totalCoins >= price;
 
     return GlassCard(
-      padding: const EdgeInsets.all(GameConstants.spacingMd),
+      padding: const EdgeInsets.fromLTRB(
+        GameConstants.spacingMd,
+        GameConstants.spacingSm + 2,
+        GameConstants.spacingMd,
+        GameConstants.spacingSm + 2,
+      ),
       borderRadius: GameConstants.radiusLg,
       glowBorder: !isPurchased,
       glowColor: color,
       child: Row(
         children: [
           Container(
-            padding: const EdgeInsets.all(10),
+            padding: const EdgeInsets.all(9),
             decoration: BoxDecoration(
               color: color.withValues(alpha: 0.15),
               borderRadius: BorderRadius.circular(12),
             ),
-            child: Icon(icon, color: color, size: 28),
+            child: Icon(icon, color: color, size: 26),
           ),
-          const SizedBox(width: GameConstants.spacingMd),
+          const SizedBox(width: GameConstants.spacingSm),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(title, style: GameConstants.headlineMedium.copyWith(fontSize: 16)),
-                Text(description, style: GameConstants.bodyMedium),
+                Text(title,
+                    style: GameConstants.headlineMedium.copyWith(fontSize: 15)),
+                Text(
+                  description,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: GameConstants.bodyMedium.copyWith(fontSize: 13),
+                ),
               ],
             ),
           ),
-          const SizedBox(width: GameConstants.spacingSm),
+          const SizedBox(width: GameConstants.spacingXs),
           if (isPurchased)
             _buildMaxTag(label: 'ACTIVE')
           else
             Column(
+              mainAxisSize: MainAxisSize.min,
               children: [
-                _buildPriceTag(price, canAfford),
-                const SizedBox(height: 8),
+                _buildPriceTag(price, canAfford, compact: true),
+                const SizedBox(height: 4),
                 AnimatedButton(
                   label: 'BUY',
-                  width: 70,
-                  height: 32,
-                  fontSize: 11,
+                  width: 64,
+                  height: 28,
+                  fontSize: 10,
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                   gradient: canAfford ? GameConstants.goldGradient : null,
                   color: canAfford ? null : Colors.white10,
                   onTap: onPurchase,
@@ -499,9 +687,12 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
     );
   }
 
-  Widget _buildPriceTag(int price, bool canAfford) {
+  Widget _buildPriceTag(int price, bool canAfford, {bool compact = false}) {
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+      padding: EdgeInsets.symmetric(
+        horizontal: compact ? 6 : 8,
+        vertical: compact ? 3 : 4,
+      ),
       decoration: BoxDecoration(
         color: Colors.black26,
         borderRadius: BorderRadius.circular(GameConstants.radiusSm),
@@ -509,14 +700,18 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(Icons.monetization_on_rounded, color: canAfford ? GameConstants.coinGold : Colors.grey, size: 14),
-          const SizedBox(width: 4),
+          Icon(
+            Icons.monetization_on_rounded,
+            color: canAfford ? GameConstants.coinGold : Colors.grey,
+            size: compact ? 12 : 14,
+          ),
+          SizedBox(width: compact ? 3 : 4),
           Text(
             price.toString(),
             style: TextStyle(
               color: canAfford ? GameConstants.coinGold : Colors.grey,
               fontWeight: FontWeight.bold,
-              fontSize: 13,
+              fontSize: compact ? 12 : 13,
             ),
           ),
         ],
@@ -546,33 +741,34 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
 
   // ── Carousel ──────────────────────────────────────────────────
   Widget _buildCarousel() {
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final cardWidth = constraints.maxWidth * 0.62;
-        final viewFraction = cardWidth / constraints.maxWidth;
-        return PageView.builder(
-          controller: PageController(viewportFraction: viewFraction),
-          itemCount: _sortedSkinIds.length,
-          physics: const BouncingScrollPhysics(),
-          itemBuilder: (context, index) {
-            final skinId = _sortedSkinIds[index];
-            final isFeatured = index == 0; // Most expensive
-            return Padding(
-              padding: const EdgeInsets.symmetric(
-                  horizontal: GameConstants.spacingSm,
-                  vertical: GameConstants.spacingMd),
-              child: _SkinCard(
-                skinId: skinId,
-                isFeatured: isFeatured,
-                isUnlocked: _unlockedSkins.contains(skinId),
-                isSelected: _selectedSkin == skinId,
-                canAfford: _totalCoins >= (GameConfig.skinPrices[skinId] ?? 0),
-                celebrating: _celebratingSkinId == skinId,
-                celebrationAnimation: _celebrationController,
-                onTap: () => _onSkinTapped(skinId),
-              ),
-            );
-          },
+    // 2-column grid: every skin fully visible at once, no peeking neighbours
+    // overlapping, and badges/locks can't clip against adjacent cards.
+    return GridView.builder(
+      padding: const EdgeInsets.fromLTRB(
+        GameConstants.spacingMd,
+        GameConstants.spacingSm,
+        GameConstants.spacingMd,
+        GameConstants.spacingLg,
+      ),
+      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+        crossAxisCount: 2,
+        mainAxisSpacing: GameConstants.spacingMd,
+        crossAxisSpacing: GameConstants.spacingMd,
+        childAspectRatio: 0.78,
+      ),
+      itemCount: _sortedSkinIds.length,
+      itemBuilder: (context, index) {
+        final skinId = _sortedSkinIds[index];
+        final isFeatured = index == 0; // Most expensive
+        return _SkinCard(
+          skinId: skinId,
+          isFeatured: isFeatured,
+          isUnlocked: _unlockedSkins.contains(skinId),
+          isSelected: _selectedSkin == skinId,
+          canAfford: _totalCoins >= (GameConfig.skinPrices[skinId] ?? 0),
+          celebrating: _celebratingSkinId == skinId,
+          celebrationAnimation: _celebrationController,
+          onTap: () => _onSkinTapped(skinId),
         );
       },
     );
@@ -731,14 +927,29 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
     }
   }
 
+  Future<T?> _showSingleBottomSheet<T>({
+    required WidgetBuilder builder,
+    bool isScrollControlled = false,
+  }) {
+    if (_isBottomSheetOpen) return Future<T?>.value();
+    _isBottomSheetOpen = true;
+
+    return showModalBottomSheet<T>(
+      context: context,
+      backgroundColor: Colors.transparent,
+      isScrollControlled: isScrollControlled,
+      builder: builder,
+    ).whenComplete(() {
+      _isBottomSheetOpen = false;
+    });
+  }
+
   void _showUpgradeConfirmSheet({
     required String title,
     required int price,
     required VoidCallback onConfirm,
   }) {
-    showModalBottomSheet(
-      context: context,
-      backgroundColor: Colors.transparent,
+    _showSingleBottomSheet(
       builder: (ctx) => _PurchaseSheet(
         skinName: '', // Not used for upgrades but required by widget
         skinId: '',
@@ -753,9 +964,7 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
   // ── Purchase bottom sheet ─────────────────────────────────────
   void _showPurchaseSheet(String skinId, int price) {
     final name = GameConfig.skinNames[skinId] ?? skinId;
-    showModalBottomSheet(
-      context: context,
-      backgroundColor: Colors.transparent,
+    _showSingleBottomSheet(
       isScrollControlled: true,
       builder: (ctx) => _PurchaseSheet(
         skinName: name,
@@ -772,9 +981,7 @@ class _ShopScreenState extends State<ShopScreen> with TickerProviderStateMixin {
 
   // ── Insufficient coins sheet ──────────────────────────────────
   void _showInsufficientSheet(int price) {
-    showModalBottomSheet(
-      context: context,
-      backgroundColor: Colors.transparent,
+    _showSingleBottomSheet(
       builder: (ctx) => _InsufficientSheet(
         price: price,
         coins: _totalCoins,
@@ -848,9 +1055,10 @@ class _SkinCardState extends State<_SkinCard>
     return GestureDetector(
       onTap: widget.onTap,
       child: Stack(
-        clipBehavior: Clip.none,
         children: [
-          // Card
+          // Card — badges live INSIDE the flow so nothing clips against
+          // neighbouring cards in the carousel, and the lock only ever
+          // covers the character preview, never the price/button.
           GlassCard(
             borderRadius: GameConstants.radiusXl,
             glowBorder: widget.isSelected,
@@ -865,14 +1073,46 @@ class _SkinCardState extends State<_SkinCard>
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
+                // Badge row — reserved slot keeps layout stable even when empty
+                // Scales down when FEATURED + PREMIUM don't fit side by side
+                // on narrow cards, instead of overflowing.
+                SizedBox(
+                  height: 20,
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        if (widget.isFeatured) _featuredBadge(),
+                        if (widget.isFeatured &&
+                            GameConfig.isPremiumSkin(widget.skinId))
+                          const SizedBox(width: GameConstants.spacingXs),
+                        if (GameConfig.isPremiumSkin(widget.skinId))
+                          _premiumBadge(),
+                      ],
+                    ),
+                  ),
+                ),
                 const SizedBox(height: GameConstants.spacingSm),
-                // Character preview
-                Expanded(child: _preview(isLocked)),
+
+                // Character preview with its own local lock indicator
+                Expanded(
+                  child: Stack(
+                    alignment: Alignment.center,
+                    children: [
+                      _preview(isLocked),
+                      if (isLocked) _lockIconBadge(),
+                    ],
+                  ),
+                ),
+
                 const SizedBox(height: GameConstants.spacingMd),
                 // Name
                 Text(
                   name,
                   textAlign: TextAlign.center,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                   style: GameConstants.headlineMedium.copyWith(
                     fontSize: 18,
                     color: isLocked
@@ -887,17 +1127,6 @@ class _SkinCardState extends State<_SkinCard>
               ],
             ),
           ),
-
-          // Featured badge
-          if (widget.isFeatured)
-            Positioned(
-              top: -10,
-              right: 12,
-              child: _featuredBadge(),
-            ),
-
-          // Lock overlay
-          if (isLocked) _lockOverlay(),
 
           // Celebration sparkles
           if (widget.celebrating)
@@ -1068,59 +1297,63 @@ class _SkinCardState extends State<_SkinCard>
     );
   }
 
-  // ── Lock overlay ──────────────────────────────────────────────
-  Widget _lockOverlay() {
-    return Positioned.fill(
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(GameConstants.radiusXl),
-        child: Container(
-          color: Colors.black.withValues(alpha: 0.25),
-          child: Center(
-            child: Container(
-              padding: const EdgeInsets.all(12),
-              decoration: BoxDecoration(
-                color: Colors.black.withValues(alpha: 0.4),
-                shape: BoxShape.circle,
-              ),
-              child: const Icon(Icons.lock_rounded,
-                  color: Colors.white70, size: 28),
+  // ── Premium badge ─────────────────────────────────────────────
+  Widget _premiumBadge() {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+      decoration: BoxDecoration(
+        gradient: const LinearGradient(
+          colors: [Color(0xFF8E2DE2), Color(0xFF4A00E0)],
+        ),
+        borderRadius: BorderRadius.circular(GameConstants.radiusSm),
+        boxShadow: [
+          BoxShadow(
+            color: const Color(0xFF8E2DE2).withValues(alpha: 0.4),
+            blurRadius: 8,
+          ),
+        ],
+      ),
+      child: const Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(Icons.workspace_premium_rounded, color: Colors.white, size: 14),
+          SizedBox(width: 3),
+          Text(
+            'PREMIUM',
+            style: TextStyle(
+              fontSize: 9,
+              fontWeight: FontWeight.w900,
+              color: Colors.white,
+              letterSpacing: 1,
             ),
           ),
+        ],
+      ),
+    );
+  }
+
+  // ── Lock badge ────────────────────────────────────────────────
+  /// Small lock chip pinned over the character preview only — the price and
+  /// button below stay fully visible and tappable.
+  Widget _lockIconBadge() {
+    return IgnorePointer(
+      child: Container(
+        padding: const EdgeInsets.all(10),
+        decoration: BoxDecoration(
+          color: Colors.black.withValues(alpha: 0.55),
+          shape: BoxShape.circle,
+          border: Border.all(
+            color: Colors.white.withValues(alpha: 0.25),
+            width: 1.5,
+          ),
         ),
+        child: const Icon(Icons.lock_rounded, color: Colors.white, size: 22),
       ),
     );
   }
 
   // ── Helpers ───────────────────────────────────────────────────
-  Color _skinColor(String id) {
-    switch (id) {
-      case 'golden':
-        return const Color(0xFFFFD700);
-      case 'dark':
-        return const Color(0xFF6C5CE7);
-      case 'rainbow':
-        return const Color(0xFFFF6B81);
-      case 'ninja':
-        return const Color(0xFF2ED573);
-      default:
-        return const Color(0xFF00D4AA);
-    }
-  }
-
-  String _skinEmoji(String id) {
-    switch (id) {
-      case 'golden':
-        return '🏃';
-      case 'dark':
-        return '🎭';
-      case 'rainbow':
-        return '💃';
-      case 'ninja':
-        return '🐸';
-      default:
-        return '🐸';
-    }
-  }
+  Color _skinColor(String id) => SkinVisuals.accentColorFor(id);
 }
 
 // ══════════════════════════════════════════════════════════════════

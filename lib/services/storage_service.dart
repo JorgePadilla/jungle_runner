@@ -49,6 +49,15 @@ class StorageService {
     return false;
   }
 
+  // Processed purchases (prevents double-awarding consumable IAPs)
+  Future<List<String>> getProcessedPurchaseIds() async {
+    return _prefs?.getStringList(StorageKeys.processedPurchaseIds) ?? [];
+  }
+
+  Future<void> setProcessedPurchaseIds(List<String> purchaseIds) async {
+    await _prefs?.setStringList(StorageKeys.processedPurchaseIds, purchaseIds);
+  }
+
   // Unlocked Skins
   Future<List<String>> getUnlockedSkins() async {
     final skins = _prefs?.getStringList(StorageKeys.unlockedSkins);
@@ -96,7 +105,10 @@ class StorageService {
   }
 
   Future<void> setLastDailyReward(DateTime date) async {
-    await _prefs?.setInt(StorageKeys.lastDailyReward, date.millisecondsSinceEpoch);
+    await _prefs?.setInt(
+      StorageKeys.lastDailyReward,
+      date.millisecondsSinceEpoch,
+    );
   }
 
   Future<bool> canClaimDailyReward() async {
@@ -200,9 +212,25 @@ class StorageService {
     required int magnets,
     required int slides,
     required int jumps,
+    bool replaceLatest = false,
   }) async {
     final history = _prefs?.getStringList('run_history') ?? [];
     final now = DateTime.now().millisecondsSinceEpoch;
+
+    // A revived run that ends again replaces its earlier entry, and its
+    // earlier values are backed out of the lifetime totals so the run is
+    // counted exactly once.
+    var runsDelta = 1;
+    var prev = const [0, 0, 0, 0, 0, 0, 0];
+    if (replaceLatest && history.isNotEmpty) {
+      final parts = history.removeAt(0).split('|');
+      prev = List.generate(
+        7,
+        (i) => i < parts.length ? (int.tryParse(parts[i]) ?? 0) : 0,
+      );
+      runsDelta = 0;
+    }
+
     // Store as "timestamp|score|coins|shields|magnets|slides|jumps"
     history.insert(0, '$now|$score|$coins|$shields|$magnets|$slides|$jumps');
     // Keep last 100 runs
@@ -210,11 +238,14 @@ class StorageService {
     await _prefs?.setStringList('run_history', history);
 
     // Update lifetime stats
-    final totalRuns = (_prefs?.getInt('total_runs') ?? 0) + 1;
-    final totalDistance = (_prefs?.getInt('total_distance') ?? 0) + score;
-    final totalCoinsEarned = (_prefs?.getInt('total_coins_earned') ?? 0) + coins;
-    final totalJumps = (_prefs?.getInt('total_jumps') ?? 0) + jumps;
-    final totalSlides = (_prefs?.getInt('total_slides') ?? 0) + slides;
+    final totalRuns = (_prefs?.getInt('total_runs') ?? 0) + runsDelta;
+    final totalDistance =
+        (_prefs?.getInt('total_distance') ?? 0) + score - prev[1];
+    final totalCoinsEarned =
+        (_prefs?.getInt('total_coins_earned') ?? 0) + coins - prev[2];
+    final totalJumps = (_prefs?.getInt('total_jumps') ?? 0) + jumps - prev[6];
+    final totalSlides =
+        (_prefs?.getInt('total_slides') ?? 0) + slides - prev[5];
     await _prefs?.setInt('total_runs', totalRuns);
     await _prefs?.setInt('total_distance', totalDistance);
     await _prefs?.setInt('total_coins_earned', totalCoinsEarned);
@@ -253,6 +284,69 @@ class StorageService {
       'totalSlides': _prefs?.getInt('total_slides') ?? 0,
       'highScore': _prefs?.getInt(StorageKeys.highScore) ?? 0,
     };
+  }
+
+  // === Daily Challenge (offline) ===
+
+  Future<int> getDailyChallengeBest(String challengeId) async {
+    return _prefs?.getInt(
+          '${StorageKeys.dailyChallengeBestPrefix}$challengeId',
+        ) ??
+        0;
+  }
+
+  Future<void> setDailyChallengeBest(String challengeId, int score) async {
+    await _prefs?.setInt(
+      '${StorageKeys.dailyChallengeBestPrefix}$challengeId',
+      score,
+    );
+  }
+
+  Future<int> getDailyChallengeAttempts(String challengeId) async {
+    return _prefs?.getInt(
+          '${StorageKeys.dailyChallengeAttemptsPrefix}$challengeId',
+        ) ??
+        0;
+  }
+
+  Future<void> incrementDailyChallengeAttempts(String challengeId) async {
+    final current = await getDailyChallengeAttempts(challengeId);
+    await _prefs?.setInt(
+      '${StorageKeys.dailyChallengeAttemptsPrefix}$challengeId',
+      current + 1,
+    );
+  }
+
+  Future<int> getDailyChallengeStreak() async {
+    return _prefs?.getInt(StorageKeys.dailyChallengeStreak) ?? 0;
+  }
+
+  /// Records a completed daily challenge run. Updates daily best, attempt count,
+  /// and the streak. [yesterdayId] is the previous day's challenge id, passed in
+  /// by the caller to avoid coupling this service to the DailyChallenge model.
+  Future<void> recordDailyChallengeCompleted(
+    String challengeId,
+    int score,
+    String yesterdayId, {
+    bool countAttempt = true,
+  }) async {
+    final currentBest = await getDailyChallengeBest(challengeId);
+    if (score > currentBest) {
+      await setDailyChallengeBest(challengeId, score);
+    }
+
+    if (countAttempt) await incrementDailyChallengeAttempts(challengeId);
+
+    final lastPlayed = _prefs?.getString(StorageKeys.dailyChallengeLastPlayed);
+    if (lastPlayed != challengeId) {
+      final oldStreak = await getDailyChallengeStreak();
+      final newStreak = lastPlayed == yesterdayId ? oldStreak + 1 : 1;
+      await _prefs?.setInt(StorageKeys.dailyChallengeStreak, newStreak);
+      await _prefs?.setString(
+        StorageKeys.dailyChallengeLastPlayed,
+        challengeId,
+      );
+    }
   }
 
   // Clear all data (for testing)

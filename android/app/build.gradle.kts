@@ -62,3 +62,10 @@ android {
 flutter {
     source = "../.."
 }
+
+dependencies {
+    // Provides androidx.activity.enableEdgeToEdge() for Android 15 edge-to-edge
+    // compatibility (see MainActivity.kt).
+    implementation("androidx.activity:activity-ktx:1.9.3")
+}
+

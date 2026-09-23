@@ -58,6 +58,9 @@ class _AnimatedButtonState extends State<AnimatedButton>
   late Animation<double> _scaleAnimation;
   late Animation<double> _pulseAnimation;
 
+  static const Duration _tapDebounce = Duration(milliseconds: 450);
+  DateTime? _lastTapAt;
+
   @override
   void initState() {
     super.initState();
@@ -105,6 +108,14 @@ class _AnimatedButtonState extends State<AnimatedButton>
 
   void _onTapUp(TapUpDetails _) {
     _scaleController.reverse();
+    // Debounce rapid repeated taps so a single button press cannot fire its
+    // action twice (e.g. double-pushing a route or double-triggering an ad).
+    final now = DateTime.now();
+    if (_lastTapAt != null &&
+        now.difference(_lastTapAt!) < _tapDebounce) {
+      return;
+    }
+    _lastTapAt = now;
     if (widget.haptic) HapticFeedback.lightImpact();
     widget.onTap?.call();
   }

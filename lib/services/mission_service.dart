@@ -199,6 +199,17 @@ class MissionService {
     final missions = await getActiveMissions();
     return missions.any((m) => m.completed && !m.claimed);
   }
+
+  /// IDs of missions completed but not yet claimed, with coin rewards —
+  /// used to show the mid-run "Mission complete!" banner.
+  Future<Map<String, int>> claimableMissionsWithRewards() async {
+    final missions = await getActiveMissions();
+    final out = <String, int>{};
+    for (final m in missions) {
+      if (m.completed && !m.claimed) out[m.id] = m.coinReward;
+    }
+    return out;
+  }
 }
 
 /// Internal helper for mission templates.

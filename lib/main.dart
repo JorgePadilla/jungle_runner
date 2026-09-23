@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'dart:async';
 import 'package:flutter/services.dart';
 
 import 'services/ad_service.dart';
@@ -26,12 +27,10 @@ void main() async {
   ]);
   await _applyFullscreenMode();
   
-  // Set system UI overlay style
+  // Keep icons readable without forcing deprecated Android 15 system bar colors.
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(
-      statusBarColor: Colors.transparent,
       statusBarIconBrightness: Brightness.light,
-      systemNavigationBarColor: Colors.black,
       systemNavigationBarIconBrightness: Brightness.light,
     ),
   );
@@ -47,17 +46,19 @@ Future<void> _applyFullscreenMode() {
 
 Future<void> _initializeServices() async {
   try {
-    // Initialize ad service
-    await AdService.instance.initialize();
-    
-    // Initialize storage service
+    // Initialize storage first — it's tiny and the menu needs it immediately.
     await StorageService.getInstance();
-    
-    // Initialize audio (preload SFX so menu music + sounds are ready)
-    await AudioManager.instance.init();
-    
-    // Initialize Play Games (sign in silently)
-    await PlayGamesService.instance.init();
+
+    // Initialize the Mobile Ads SDK. Banner/interstitial loads happen lazily
+    // from their screens, so this just primes the SDK.
+    await AdService.instance.initialize();
+
+    // Audio preload + Play Games silent sign-in are NOT required for the first
+    // frame and can add noticeable startup jank if awaited here. Kick them off
+    // in the background after startup so the splash/menu renders promptly.
+    // submitScore()/audio playback both lazily initialize if needed.
+    unawaited(AudioManager.instance.init());
+    unawaited(PlayGamesService.instance.init());
 
     debugPrint('Services initialized successfully');
   } catch (e) {

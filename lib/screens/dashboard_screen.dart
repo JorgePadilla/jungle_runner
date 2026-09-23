@@ -74,7 +74,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
             ),
           ),
           const SizedBox(width: GameConstants.spacingMd),
-          Text('DASHBOARD',
+          Text('STATS',
               style: GameConstants.headlineMedium
                   .copyWith(color: GameConstants.onSurface)),
         ],
@@ -123,7 +123,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
     final totalCoins = _stats['totalCoinsEarned'] ?? 0;
     final totalJumps = _stats['totalJumps'] ?? 0;
     final totalSlides = _stats['totalSlides'] ?? 0;
-    final avgScore = totalRuns > 0 ? (totalDistance / totalRuns).round() : 0;
+    final avgDistance = totalRuns > 0 ? (totalDistance / totalRuns).round() : 0;
 
     return Column(
       children: [
@@ -168,7 +168,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     Icons.repeat, 'Total Runs', '$totalRuns', GameConstants.accent)),
             const SizedBox(width: GameConstants.spacingMd),
             Expanded(
-                child: _statCard(Icons.straighten, 'Avg Score', '${avgScore}m',
+                child: _statCard(Icons.straighten, 'Avg Run', '${avgDistance}m',
                     GameConstants.blue)),
           ],
         ),
@@ -225,8 +225,6 @@ class _DashboardScreenState extends State<DashboardScreen> {
     final date = run['date'] as DateTime;
     final score = run['score'] as int;
     final coins = run['coins'] as int;
-    final jumps = run['jumps'] as int;
-    final slides = run['slides'] as int;
     final isHighScore = score == (_stats['highScore'] ?? 0) && score > 0;
     final timeAgo = _timeAgo(date);
 
@@ -250,7 +248,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
               ),
             ),
 
-            // Score
+            // Distance
             Expanded(
               child: Row(
                 children: [
@@ -310,9 +308,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
   String _timeAgo(DateTime date) {
     final diff = DateTime.now().difference(date);
     if (diff.inMinutes < 1) return 'now';
-    if (diff.inMinutes < 60) return '${diff.inMinutes}m';
-    if (diff.inHours < 24) return '${diff.inHours}h';
-    if (diff.inDays < 7) return '${diff.inDays}d';
+    if (diff.inMinutes < 60) return '${diff.inMinutes} min ago';
+    if (diff.inHours < 24) return '${diff.inHours}h ago';
+    if (diff.inDays < 7) return '${diff.inDays}d ago';
     return '${date.month}/${date.day}';
   }
 }

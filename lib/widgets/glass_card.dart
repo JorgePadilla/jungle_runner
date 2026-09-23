@@ -38,6 +38,8 @@ class GlassCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Obsidian glass: tinted with the card background instead of pure white,
+    // plus a champagne hairline on top for the premium edge highlight.
     return Container(
       margin: margin,
       decoration: BoxDecoration(
@@ -57,9 +59,9 @@ class GlassCard extends StatelessWidget {
               ]
             : [
                 BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.2),
-                  blurRadius: 12,
-                  offset: const Offset(0, 4),
+                  color: Colors.black.withValues(alpha: 0.45),
+                  blurRadius: 16,
+                  offset: const Offset(0, 6),
                 ),
               ],
       ),
@@ -70,13 +72,20 @@ class GlassCard extends StatelessWidget {
           child: Container(
             padding: padding,
             decoration: BoxDecoration(
-              color: Colors.white.withValues(alpha: opacity),
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [
+                  GameConstants.cardBgLight.withValues(alpha: opacity + 0.55),
+                  GameConstants.cardBg.withValues(alpha: opacity + 0.40),
+                ],
+              ),
               borderRadius: BorderRadius.circular(borderRadius),
               border: Border.all(
                 color: borderColor ??
                     (glowBorder
                         ? glowColor.withValues(alpha: 0.6)
-                        : Colors.white.withValues(alpha: 0.15)),
+                        : Colors.white.withValues(alpha: 0.08)),
                 width: borderWidth,
               ),
             ),

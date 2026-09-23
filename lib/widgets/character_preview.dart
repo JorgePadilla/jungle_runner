@@ -1,9 +1,9 @@
 import 'package:flame/widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flame/flame.dart';
-import 'package:flame/sprite.dart';
 import 'package:flame/extensions.dart';
 import '../game/config/game_config.dart';
+import '../game/config/skin_visuals.dart';
 
 class CharacterPreview extends StatefulWidget {
   final String skinId;
@@ -22,16 +22,6 @@ class CharacterPreview extends StatefulWidget {
 }
 
 class _CharacterPreviewState extends State<CharacterPreview> {
-  // Default and ninja PNG assets are currently identical. Apply a distinct
-  // shadow-purple tint to the unlockable ninja skin so it reads as different
-  // in the shop/menu previews while preserving the original Jungle Frog art.
-  static const ColorFilter _ninjaColorFilter = ColorFilter.matrix([
-    0.45, 0.00, 0.10, 0, 20,
-    0.00, 0.35, 0.20, 0, 8,
-    0.15, 0.10, 0.65, 0, 45,
-    0.00, 0.00, 0.00, 1, 0,
-  ]);
-
   late Future<SpriteAnimation> _animationFuture;
 
   @override
@@ -50,7 +40,8 @@ class _CharacterPreviewState extends State<CharacterPreview> {
   }
 
   Future<SpriteAnimation> _loadAnimation() async {
-    final image = await Flame.images.load('player/${widget.animationType}_${widget.skinId}.png');
+    final baseSkinId = GameConfig.baseSkinFor(widget.skinId);
+    final image = await Flame.images.load('player/${widget.animationType}_$baseSkinId.png');
 
     int amount = 12;
     if (widget.animationType == 'idle') amount = 11;
@@ -82,9 +73,9 @@ class _CharacterPreviewState extends State<CharacterPreview> {
           return SizedBox(
             width: widget.size,
             height: widget.size,
-            child: widget.skinId == 'ninja'
+            child: SkinVisuals.colorFilterFor(widget.skinId) != null
                 ? ColorFiltered(
-                    colorFilter: _ninjaColorFilter,
+                    colorFilter: SkinVisuals.colorFilterFor(widget.skinId)!,
                     child: preview,
                   )
                 : preview,
@@ -120,6 +111,10 @@ class _CharacterPreviewState extends State<CharacterPreview> {
       case 'dark': return '🎭';
       case 'rainbow': return '💃';
       case 'ninja': return '🐸';
+      case 'jade': return '💚';
+      case 'lava': return '🔥';
+      case 'cyber': return '⚡';
+      case 'king': return '👑';
       default: return '🐸';
     }
   }

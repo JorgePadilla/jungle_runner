@@ -1,6 +1,5 @@
 import 'package:flame/components.dart';
 import 'package:flame/flame.dart';
-import 'package:flame/sprite.dart';
 import 'package:flutter/material.dart';
 import 'dart:math' as math;
 import '../config/game_config.dart';
@@ -188,8 +187,6 @@ class SawObstacle extends Obstacle {
 }
 
 class ObstacleFactory {
-  static final math.Random _random = math.Random();
-
   /// Weighted obstacle pool — jump and slide types mixed for variety.
   static const List<ObstacleType> _weightedPool = [
     // Jump obstacles (60%)
@@ -206,8 +203,21 @@ class ObstacleFactory {
     ObstacleType.saw,
   ];
   
-  static ObstacleType getRandomObstacleType() {
-    return _weightedPool[_random.nextInt(_weightedPool.length)];
+  static ObstacleType getRandomObstacleType(math.Random random) {
+    return _weightedPool[random.nextInt(_weightedPool.length)];
+  }
+
+  /// Jump-only pool used for the opening obstacles of a run. These require a
+  /// tap-to-jump (the first mechanic taught in the tutorial) and never a slide,
+  /// so brand-new players aren't punished by an unfamiliar mechanic up front.
+  static const List<ObstacleType> _jumpOnlyPool = [
+    ObstacleType.log,
+    ObstacleType.rockHead,
+    ObstacleType.fire,
+  ];
+
+  static ObstacleType getRandomJumpObstacleType(math.Random random) {
+    return _jumpOnlyPool[random.nextInt(_jumpOnlyPool.length)];
   }
   
   static Obstacle createObstacle(ObstacleType type, Vector2 position) {

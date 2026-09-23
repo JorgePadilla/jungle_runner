@@ -3,6 +3,7 @@ import 'package:flame/flame.dart';
 import 'package:flutter/material.dart';
 import 'dart:math' as math;
 import '../config/game_config.dart';
+import '../config/skin_visuals.dart';
 
 enum PlayerState { running, jumping, doubleJumping, sliding }
 
@@ -24,25 +25,23 @@ class Player extends PositionComponent {
   double _invincibilityTimer = 0;
   static const double _transitionInvincibility = 0.1; // 100ms (~6 frames)
 
+  /// Jump-cut bookkeeping (variable jump height)
+  bool _jumpHeld = true;
+  bool _hasJumpCut = false;
+  double _jumpHoldTime = 0;
+
+  /// Coyote time: seconds after walking off... n/a for runners, but reused
+  /// as a landing buffer — taps registered slightly before touchdown fire
+  /// the moment the player lands, so fast inputs never feel eaten.
+  double _jumpBufferTimer = 0;
+  static const double _jumpBufferWindow = 0.12; // 120ms
+
   // Sprite components (nullable until onLoad completes)
   SpriteAnimationComponent? _runAnimation;
   SpriteComponent? _jumpSprite;
   SpriteComponent? _slideSprite;
   SpriteAnimationComponent? _idleAnimation;
   bool _spritesLoaded = false;
-
-  // Current visible sprite
-  Component? _currentSprite;
-
-  // Default and ninja PNG assets are currently identical. Apply a distinct
-  // shadow-purple tint to the unlockable ninja skin in-game so it does not
-  // look like the free Jungle Frog starter skin.
-  static const ColorFilter _ninjaColorFilter = ColorFilter.matrix([
-    0.45, 0.00, 0.10, 0, 20,
-    0.00, 0.35, 0.20, 0, 8,
-    0.15, 0.10, 0.65, 0, 45,
-    0.00, 0.00, 0.00, 1, 0,
-  ]);
 
   // Hitbox shrink factor -- makes collisions more forgiving
   static const double _hitboxShrink = 0.25; // 25% smaller on each side
@@ -60,8 +59,10 @@ class Player extends PositionComponent {
   }
 
   Future<void> _loadSprites() async {
+    final baseSkinId = GameConfig.baseSkinFor(_skinId);
+
     // Load run animation (12 frames)
-    final runImage = await Flame.images.load('player/run_$_skinId.png');
+    final runImage = await Flame.images.load('player/run_$baseSkinId.png');
     final runAnimation = SpriteAnimation.fromFrameData(
       runImage,
       SpriteAnimationData.sequenced(
@@ -76,7 +77,7 @@ class Player extends PositionComponent {
     );
 
     // Load idle animation (11 frames)
-    final idleImage = await Flame.images.load('player/idle_$_skinId.png');
+    final idleImage = await Flame.images.load('player/idle_$baseSkinId.png');
     final idleAnimation = SpriteAnimation.fromFrameData(
       idleImage,
       SpriteAnimationData.sequenced(
@@ -91,13 +92,13 @@ class Player extends PositionComponent {
     );
 
     // Load single sprites
-    final jumpSprite = await Sprite.load('player/jump_$_skinId.png');
+    final jumpSprite = await Sprite.load('player/jump_$baseSkinId.png');
     _jumpSprite = SpriteComponent(
       sprite: jumpSprite,
       size: size,
     );
 
-    final slideSprite = await Sprite.load('player/slide_$_skinId.png');
+    final slideSprite = await Sprite.load('player/slide_$baseSkinId.png');
     _slideSprite = SpriteComponent(
       sprite: slideSprite,
       size: size,
@@ -129,16 +130,13 @@ class Player extends PositionComponent {
     switch (_state) {
       case PlayerState.running:
         _runAnimation?.opacity = 1;
-        _currentSprite = _runAnimation;
         break;
       case PlayerState.jumping:
       case PlayerState.doubleJumping:
         _jumpSprite?.opacity = 1;
-        _currentSprite = _jumpSprite;
         break;
       case PlayerState.sliding:
         _slideSprite?.opacity = 1;
-        _currentSprite = _slideSprite;
         break;
     }
   }
@@ -149,12 +147,45 @@ class Player extends PositionComponent {
     _updatePhysics(dt);
     _updatePowerUps(dt);
     if (_invincibilityTimer > 0) _invincibilityTimer -= dt;
+
+    // Drain jump buffer while grounded — buffered taps fire on landing.
+    if (_jumpBufferTimer > 0) {
+      _jumpBufferTimer -= dt;
+      if (_isOnGround && _state != PlayerState.sliding) {
+        _jumpBufferTimer = 0;
+        _doJump();
+      }
+    }
   }
 
   void _updatePhysics(double dt) {
-    // Apply gravity
+    // Apply asymmetric gravity with an apex-hang window: near the top of the
+    // arc gravity eases off so the player "floats" briefly — this makes
+    // clearing tall obstacles readable and fair without feeling floaty.
     if (!_isOnGround) {
-      _velocityY += GameConfig.gravity * dt;
+      double g = _velocityY < 0 ? GameConfig.gravityUp : GameConfig.gravityDown;
+
+      // Apex hang: rising slowly (near the top) → soften gravity.
+      if (_velocityY > -GameConfig.apexHangThreshold &&
+          _velocityY <= GameConfig.apexHangThreshold) {
+        g *= GameConfig.apexHangGravityScale;
+      }
+
+      _velocityY += g * dt;
+
+      // Jump-cut: applied once when the finger lifted early (checked via
+      // _jumpHeld, which only flips after a deliberate long-enough hold).
+      if (_velocityY < 0 && !_jumpHeld && !_hasJumpCut) {
+        _velocityY *= GameConfig.jumpCutMultiplier;
+        _hasJumpCut = true;
+      }
+    } else {
+      _jumpHoldTime = 0;
+    }
+
+    // Track hold duration while rising (used by jump-cut threshold check).
+    if (!_isOnGround && _velocityY < 0) {
+      _jumpHoldTime += dt;
     }
 
     // Update position
@@ -206,14 +237,54 @@ class Player extends PositionComponent {
 
   void jump() {
     if (_isOnGround) {
-      _velocityY = -GameConfig.jumpVelocity;  // Negative = upward
-      setState(PlayerState.jumping);
-      _isOnGround = false;
-    } else if (!_hasDoubleJumped && _state == PlayerState.jumping) {
+      _doJump();
+    } else if (!_hasDoubleJumped &&
+        (_state == PlayerState.jumping || _state == PlayerState.doubleJumping)) {
+      // Double jump: allowed while rising OR falling (more forgiving —
+      // players often panic-tap a beat late, mid-fall).
       _velocityY = -GameConfig.doubleJumpVelocity;  // Negative = upward
       setState(PlayerState.doubleJumping);
       _hasDoubleJumped = true;
+      _hasJumpCut = false;
     }
+  }
+
+  /// Execute a grounded jump.
+  void _doJump() {
+    _velocityY = -GameConfig.jumpVelocity; // Negative = upward
+    setState(PlayerState.jumping);
+    _isOnGround = false;
+    _hasDoubleJumped = false;
+    _jumpHeld = true;
+    _hasJumpCut = false;
+  }
+
+  /// Called when the player releases the tap — enables variable jump height.
+  void onTapReleased() {
+    // A deliberate early release (held at least [jumpCutMinHoldTime]) cuts
+    // the rise. Quick taps below that threshold keep the full jump — runners
+    // live on rapid taps, so accidental micro-hops must not exist.
+    if (_jumpHoldTime >= GameConfig.jumpCutMinHoldTime) {
+      _jumpHeld = false;
+    }
+  }
+
+  /// Request a jump from any state. If it can't execute right now (mid-air,
+  /// double jump already spent), buffer it so it fires on landing.
+  void requestJump() {
+    final couldJump = _isOnGround ||
+        (!_hasDoubleJumped &&
+            (_state == PlayerState.jumping || _state == PlayerState.doubleJumping));
+    jump();
+    if (!couldJump) {
+      _jumpBufferTimer = _jumpBufferWindow;
+    }
+  }
+
+  /// Reset jump-cut state (e.g. after revive or game restart).
+  void resetJumpCut() {
+    _jumpHeld = true;
+    _hasJumpCut = false;
   }
 
   void slide() {
@@ -287,10 +358,11 @@ class Player extends PositionComponent {
 
   @override
   void render(Canvas canvas) {
-    if (_skinId == 'ninja') {
+    final colorFilter = SkinVisuals.colorFilterFor(_skinId);
+    if (colorFilter != null) {
       canvas.saveLayer(
         Rect.fromLTWH(0, 0, size.x, size.y),
-        Paint()..colorFilter = _ninjaColorFilter,
+        Paint()..colorFilter = colorFilter,
       );
       super.render(canvas);
       canvas.restore();
@@ -311,7 +383,7 @@ class Player extends PositionComponent {
 
   void _drawShield(Canvas canvas) {
     final paint = Paint()
-      ..color = Colors.blue.withOpacity(0.3)
+      ..color = Colors.blue.withValues(alpha: 0.3)
       ..style = PaintingStyle.stroke
       ..strokeWidth = 3;
 
@@ -323,7 +395,7 @@ class Player extends PositionComponent {
 
   void _drawMagnet(Canvas canvas) {
     final paint = Paint()
-      ..color = Colors.yellow.withOpacity(0.3)
+      ..color = Colors.yellow.withValues(alpha: 0.3)
       ..style = PaintingStyle.stroke
       ..strokeWidth = 2;
 

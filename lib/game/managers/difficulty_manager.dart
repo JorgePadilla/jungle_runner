@@ -79,8 +79,16 @@ class DifficultyManager extends Component {
   /// Get distance traveled in meters (converted from pixels)
   double get distanceTraveled => _distanceInMeters;
   
-  /// Get score based on distance in meters
-  int get score => (_distanceInMeters * GameConfig.scoreMultiplier).round();
+  /// Get score based on distance in meters (+ any bonus points)
+  int get score => (_distanceInMeters * GameConfig.scoreMultiplier).round() + _bonusScore;
+
+  /// Extra points earned from near-misses etc.
+  int _bonusScore = 0;
+
+  /// Add one-time bonus points (near-miss rewards).
+  void addBonusScore(int points) {
+    _bonusScore += points;
+  }
   
   /// Get current speed level (for display)
   int get speedLevel => _currentSpeedLevel;
@@ -95,6 +103,7 @@ class DifficultyManager extends Component {
     _distanceTraveledPx = 0;
     _currentSpeedLevel = 0;
     _currentObstacleLevel = 0;
+    _bonusScore = 0;
     
     // Notify listeners of reset values
     onSpeedChanged?.call(_currentSpeed);

@@ -48,9 +48,10 @@ class PlayGamesService {
   /// Submit a score to the leaderboard
   Future<void> submitScore(int score) async {
     try {
+      // Lazily initialize if startup deferred sign-in or it hasn't run yet,
+      // so a fast first run still has a chance to submit.
       if (!_isInitialized) {
-        debugPrint('[PlayGames] Not initialized, skipping score submission');
-        return;
+        await init();
       }
 
       if (!isSignedIn) {
@@ -115,6 +116,46 @@ class PlayGamesService {
 
   /// Check if player is currently signed in
   bool get isSignedIn => _player != null;
+
+  // ── Achievements ──────────────────────────────────────────────
+  // IDs must match Google Play Console → Play Games Services → Achievements.
+  // Placeholders until Jorge creates the achievements in Play Console;
+  // unlock calls silently no-op when the ID doesn't exist.
+
+  /// Unlock an achievement by its Play Games ID (if signed in).
+  Future<void> unlockAchievement(String androidId) async {
+    if (androidId.isEmpty) return;
+    try {
+      if (!_isInitialized) await init();
+      if (!isSignedIn) return;
+
+      await Achievements.unlock(
+        achievement: Achievement(androidID: androidId),
+      );
+      debugPrint('[PlayGames] Achievement unlocked: $androidId');
+    } catch (e) {
+      debugPrint('[PlayGames] Failed to unlock $androidId: $e');
+    }
+  }
+
+  /// Show the native achievements screen. Returns error string or null on success.
+  Future<String?> showAchievements() async {
+    try {
+      if (!_isInitialized) await init();
+      if (!isSignedIn) {
+        try {
+          await GameAuth.signIn();
+          await Future.delayed(const Duration(milliseconds: 500));
+        } catch (_) {
+          return 'Sign in to Google Play Games to view achievements';
+        }
+      }
+      await Achievements.showAchievements();
+      return null;
+    } catch (e) {
+      return 'Could not open achievements: $e';
+    }
+  }
 
   /// Get the player's display name if signed in
   String? get playerName => _player?.displayName;
