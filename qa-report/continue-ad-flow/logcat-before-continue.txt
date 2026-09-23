@@ -1,0 +1,567 @@
+--------- beginning of main
+06-28 09:15:44.967   528  1793 D AidlBufferPool: Destruction - bufferpool2 0xb4007e78f00420c8 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+06-28 09:15:44.975   470   719 D NativePermissionController: checkPermission: missing 1 for 10230
+06-28 09:15:44.975   470   719 D NativePermissionController: checkPermission: missing 3 for 10230
+06-28 09:15:44.975   470   719 D NativePermissionController: checkPermission: missing 5 for 10230
+06-28 09:15:44.975   470   719 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+06-28 09:15:44.975   470   719 I AF::AfPlaybackCommon: creating track with enforcement level 2 shouldHarden 1
+06-28 09:15:44.979   647   871 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 34
+--------- beginning of system
+06-28 09:15:44.979   647   949 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:44.979   647   949 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:44.980   647   949 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 34
+06-28 09:15:45.178   647  1823 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/6267 clientId=android.media.AudioManager@eff58d8xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@b786b31 callingPack=com.taphn.jungle_runner
+06-28 09:15:45.178   647  1823 W AS.AudioService: Audio Settings Permission Denial: setMode() from pid=6267, uid=10230
+06-28 09:15:45.178   647  1823 W AS.AudioService: Missing permission for setMode()
+06-28 09:15:45.179   647  1823 W AS.AudioService: Audio Settings Permission Denial: setSpeakerphoneOn() from pid=6267, uid=10230
+06-28 09:15:45.181   470   719 D NativePermissionController: checkPermission: missing 1 for 10230
+06-28 09:15:45.181   470   719 D NativePermissionController: checkPermission: missing 3 for 10230
+06-28 09:15:45.181   470   719 D NativePermissionController: checkPermission: missing 5 for 10230
+06-28 09:15:45.182   470   719 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+06-28 09:15:45.182   470   719 I AF::AfPlaybackCommon: creating track with enforcement level 2 shouldHarden 1
+06-28 09:15:45.184   647  1823 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 35
+06-28 09:15:45.184   647   871 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.184   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.184   647  1823 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 35
+06-28 09:15:45.195   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.195   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.400   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.400   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.445   647  1823 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/6267 clientId=android.media.AudioManager@eff58d8xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@fbd8797 callingPack=com.taphn.jungle_runner
+06-28 09:15:45.445   647   871 W AS.AudioService: Audio Settings Permission Denial: setMode() from pid=6267, uid=10230
+06-28 09:15:45.445   647   871 W AS.AudioService: Missing permission for setMode()
+06-28 09:15:45.445   647   871 W AS.AudioService: Audio Settings Permission Denial: setSpeakerphoneOn() from pid=6267, uid=10230
+06-28 09:15:45.448   647   871 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 35
+06-28 09:15:45.448   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.449   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.449   647  1823 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 35
+06-28 09:15:45.656   647   871 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.657   647   871 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.730   647   871 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/6267 clientId=android.media.AudioManager@eff58d8xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@7b7896d callingPack=com.taphn.jungle_runner
+06-28 09:15:45.730   647   871 W AS.AudioService: Audio Settings Permission Denial: setMode() from pid=6267, uid=10230
+06-28 09:15:45.730   647   871 W AS.AudioService: Missing permission for setMode()
+06-28 09:15:45.730   647   871 W AS.AudioService: Audio Settings Permission Denial: setSpeakerphoneOn() from pid=6267, uid=10230
+06-28 09:15:45.732   647   871 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 35
+06-28 09:15:45.733   647   949 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.733   647   949 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.733   647   949 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 35
+06-28 09:15:45.928   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:45.929   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:46.880   647   748 D ActivityManager: freezing 2398 com.google.android.apps.messaging
+06-28 09:15:46.910   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:15:47.279  1063  1186 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+06-28 09:15:47.279  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+06-28 09:15:47.279  1063  1186 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+06-28 09:15:47.279  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+06-28 09:15:47.279  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-28 09:15:47.279   647   949 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:47.279  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1)
+06-28 09:15:47.279  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) lastNotifiedSignalStrength level: 0
+06-28 09:15:47.279  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) currSignalStrength level: 0
+06-28 09:15:49.152  3776  3783 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 09:15:49.153  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:49.153  3776  3783 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 09:15:49.154  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:49.155  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:49.156  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:49.156  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:49.157  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:49.158  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:49.158  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:49.158  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-28 09:15:49.159  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-MlkitBarcodeUi.optional_261133100400.apk has no usable artifacts
+06-28 09:15:49.160  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-28 09:15:49.160  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-28 09:15:49.161  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000015/dl-TfliteDynamiteDynamite.integ_260580502100400.apk has no usable artifacts
+06-28 09:15:49.161  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-28 09:15:49.162  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261133100400.apk has no usable artifacts
+06-28 09:15:49.163  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-PlayCloudSearch.optional_261133100000.apk has no usable artifacts
+06-28 09:15:49.164  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-TfliteDynamiteDynamite.integ_252130102100400.apk has no usable artifacts
+06-28 09:15:49.164  3776  3784 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/10FF5D5C646CC9E2F04BD9D73A072BD012EF1A7A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:49.165  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-Appsearch.optional_261133100400.apk has no usable artifacts
+06-28 09:15:49.166  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_260235100400.apk has no usable artifacts
+06-28 09:15:49.167  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-VisionOcr.optional_260235100000.apk has no usable artifacts
+06-28 09:15:49.167  3776  3784 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/B6402974DF4684369D814F4D7E0A178D1E5CD2F5/the.apk has no usable artifacts
+06-28 09:15:49.168  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261133100400.apk has no usable artifacts
+06-28 09:15:49.169  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261133100000.apk has no usable artifacts
+06-28 09:15:49.170  3776  3784 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/7C26F94942E0B3DC400FC8F3A2AF71B87FD5F04D/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:49.170  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+06-28 09:15:49.170  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000017/dl-Games.optional_261133100000.apk has no usable artifacts
+06-28 09:15:49.171  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_260235100000.apk has no usable artifacts
+06-28 09:15:49.239   528  6597 D AidlBufferPool: bufferpool2 0xb4007e78f003ad28 : 4(18432 size) total buffers - 1(4608 size) used buffers - 413/418 (recycle/alloc) - 7/417 (fetch/transfer)
+06-28 09:15:49.339  6267  6267 I flutter : AudioManager: Stopped background music
+06-28 09:15:49.345   647   949 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/6267 clientId=android.media.AudioManager@eff58d8xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@edad431 callingPack=com.taphn.jungle_runner
+06-28 09:15:49.346   524  2982 D NuPlayerDriver: pause(0xb4007d69a200b810)
+06-28 09:15:49.347   647   949 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:49.347   647   949 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:49.350   647   949 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/6267 clientId=android.media.AudioManager@eff58d8xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@5504f69 callingPack=com.taphn.jungle_runner
+06-28 09:15:49.351   647  1823 W AS.AudioService: Audio Settings Permission Denial: setMode() from pid=6267, uid=10230
+06-28 09:15:49.351   647  1823 W AS.AudioService: Missing permission for setMode()
+06-28 09:15:49.351   647  1823 W AS.AudioService: Audio Settings Permission Denial: setSpeakerphoneOn() from pid=6267, uid=10230
+06-28 09:15:49.365  6267  6628 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+06-28 09:15:49.365  6267  6628 I MediaCodec: Retry enabled for HDCP failure
+06-28 09:15:49.366  6267  6628 W n.jungle_runner: Failed to query component store for system resources: 6
+06-28 09:15:49.367  6267  6629 D CCodec  : allocate(c2.android.raw.decoder)
+06-28 09:15:49.367  6267  6629 I CCodec  : setting up 'default' as default (vendor) store
+06-28 09:15:49.370  6267  6629 W n.jungle_runner: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 09:15:49.370  6267  6629 I CCodec  : Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+06-28 09:15:49.370  6267  6629 D CCodecConfig: read media type: audio/raw
+06-28 09:15:49.373  6267  6629 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+06-28 09:15:49.374  6267  6629 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+06-28 09:15:49.374  6267  6629 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+06-28 09:15:49.374  6267  6629 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+06-28 09:15:49.376  6267  6629 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+06-28 09:15:49.376  6267  6629 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+06-28 09:15:49.376  6267  6629 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+06-28 09:15:49.378  6267  6629 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+06-28 09:15:49.378  6267  6629 D CCodecConfig: c2 config diff is Dict {
+06-28 09:15:49.378  6267  6629 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+06-28 09:15:49.378  6267  6629 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 65536
+06-28 09:15:49.378  6267  6629 D CCodecConfig:   c2::u32 input.delay.value = 0
+06-28 09:15:49.378  6267  6629 D CCodecConfig:   string input.media-type.value = "audio/raw"
+06-28 09:15:49.378  6267  6629 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+06-28 09:15:49.378  6267  6629 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+06-28 09:15:49.378  6267  6629 D CCodecConfig:   string output.media-type.value = "audio/raw"
+06-28 09:15:49.378  6267  6629 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+06-28 09:15:49.378  6267  6629 D CCodecConfig:   c2::u32 raw.pcm-encoding.value = 0
+06-28 09:15:49.378  6267  6629 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+06-28 09:15:49.378  6267  6629 D CCodecConfig: }
+06-28 09:15:49.379   524  6596 D CCodecBuffers: [c2.android.mp3.decoder#550:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+06-28 09:15:49.379   524  6596 D CCodecBuffers: [c2.android.mp3.decoder#550:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
+06-28 09:15:49.379   524  6595 D MediaCodec: keep callback message for reclaim
+06-28 09:15:49.380   524  6596 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-28 09:15:49.381  6267  6628 I MediaCodec: media_quality service unavailable, skipping updatePictureProfile
+06-28 09:15:49.382  6267  6629 D CCodec  : [c2.android.raw.decoder] buffers are bound to CCodec for this session
+06-28 09:15:49.382  6267  6629 D CCodecConfig: no c2 equivalents for durationUs
+06-28 09:15:49.382  6267  6629 D CCodecConfig: no c2 equivalents for track-id
+06-28 09:15:49.382  6267  6629 D CCodecConfig: no c2 equivalents for bits-per-sample
+06-28 09:15:49.382  6267  6629 D CCodecConfig: no c2 equivalents for flags
+06-28 09:15:49.382  6267  6629 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 1
+06-28 09:15:49.383  6267  6629 D CCodec  : encoding statistics level = 0
+06-28 09:15:49.383  6267  6629 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t bitrate = 64000
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t channel-count = 1
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t max-input-size = 65536
+06-28 09:15:49.383  6267  6629 D CCodec  :   string mime = "audio/raw"
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t pcm-encoding = 2
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t sample-rate = 44100
+06-28 09:15:49.383  6267  6629 D CCodec  : }
+06-28 09:15:49.383  6267  6629 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t channel-count = 1
+06-28 09:15:49.383  6267  6629 D CCodec  :   string mime = "audio/raw"
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t pcm-encoding = 2
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t sample-rate = 44100
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t channel-mask = 0
+06-28 09:15:49.383  6267  6629 D CCodec  :   int32_t android._config-pcm-encoding = 2
+06-28 09:15:49.383  6267  6629 D CCodec  : }
+06-28 09:15:49.383   647   871 D ActivityManager: sync unfroze 3020 com.google.android.gms.unstable for 6
+06-28 09:15:49.383  6267  6629 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+06-28 09:15:49.384  6267  6629 E n.jungle_runner: Failed to query component interface for required system resources: 6
+06-28 09:15:49.385  6267  6629 D CCodecBufferChannel: [c2.android.raw.decoder#333] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+06-28 09:15:49.386  6267  6629 I CCodecBufferChannel: [c2.android.raw.decoder#333] Created output block pool with allocatorID 16 => poolID 56 - OK
+06-28 09:15:49.387  6267  6629 D CCodecBufferChannel: [c2.android.raw.decoder#333] Configured output block pool ids 56 => OK
+06-28 09:15:49.387   528   946 E Codec2-ComponentInterface: We have a failed config
+06-28 09:15:49.392   528  6630 D SimpleC2Component: Using output block pool with poolID 56 => got 56 - 0
+06-28 09:15:49.395   520  5550 D MediaBufferGroup: creating MemoryDealer
+06-28 09:15:49.396   647   871 W ProcessStats: Tracking association SourceState{e5b1af9 com.google.android.gms/10227 BTop #3332} whose proc state 2 is better than process ProcessState{208320f com.google.android.gms.unstable/10227 pkg=com.google.android.gms} proc state 14 (40 skipped)
+06-28 09:15:49.397   528   946 W mediaswcodec: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 09:15:49.398  6267  6629 W n.jungle_runner: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 09:15:49.403  6267  6629 D CCodecBufferChannel: [c2.android.raw.decoder#333] MediaCodec discarded an unknown buffer
+06-28 09:15:49.403  6267  6629 D CCodecBufferChannel: [c2.android.raw.decoder#333] MediaCodec discarded an unknown buffer
+06-28 09:15:49.403  6267  6629 D CCodecBufferChannel: [c2.android.raw.decoder#333] MediaCodec discarded an unknown buffer
+06-28 09:15:49.407  6267  6634 D CCodec  : hold CodecLooper(1) until release
+06-28 09:15:49.407   528   620 D AidlBufferPool: Destruction - bufferpool2 0xb4007e78f003e6f8 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+06-28 09:15:49.408   528   620 D AidlBufferPool: Destruction - bufferpool2 0xb4007e78f00420c8 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+06-28 09:15:49.426   647  1824 D FileUtils: Rounded bytes from 3155017728 to 4000000000
+06-28 09:15:49.427  3020  5557 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+06-28 09:15:49.427  3020  5557 W libc    : Access denied finding property "service.adb.tls.port"
+06-28 09:15:49.423  3020  3020 W binder:3020_7: type=1400 audit(0.0:41): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=52 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+06-28 09:15:49.434   470   719 D NativePermissionController: checkPermission: missing 1 for 10230
+06-28 09:15:49.434   470   719 D NativePermissionController: checkPermission: missing 3 for 10230
+06-28 09:15:49.434   470   719 D NativePermissionController: checkPermission: missing 5 for 10230
+06-28 09:15:49.434   470   719 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+06-28 09:15:49.434   470   719 I AF::AfPlaybackCommon: creating track with enforcement level 2 shouldHarden 1
+06-28 09:15:49.436   647   949 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:49.436   647  1824 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 36
+06-28 09:15:49.436   647   871 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:49.437   647  1824 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 36
+06-28 09:15:49.445  1218  2007 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-28 09:15:49.445  1218  2007 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-28 09:15:49.449  1535  6631 I GamesModuleInfoProvider: (REDACTED) Retrieved module info: %s
+06-28 09:15:49.451  6267  6267 I flutter : AudioManager: Stopped background music
+06-28 09:15:49.453   647   871 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/6267 clientId=android.media.AudioManager@eff58d8xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@edad431 callingPack=com.taphn.jungle_runner
+06-28 09:15:49.456   524  6596 D CCodecBuffers: [c2.android.mp3.decoder#550:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+06-28 09:15:49.456   524  6596 D CCodecBuffers: [c2.android.mp3.decoder#550:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
+06-28 09:15:49.456   524  6596 D CCodecBuffers: [c2.android.mp3.decoder#550:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 2
+06-28 09:15:49.457   524  6595 D MediaCodec: keep callback message for reclaim
+06-28 09:15:49.457   524  6596 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-28 09:15:49.480  1535  1879 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+06-28 09:15:49.480  1535  1879 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@261133035@26.11.33 (260400-887465546):204)
+06-28 09:15:49.480  1535  1879 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@261133035@26.11.33 (260400-887465546):4)
+06-28 09:15:49.533  1535  1879 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+06-28 09:15:49.533  1535  1879 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@261133035@26.11.33 (260400-887465546):204)
+06-28 09:15:49.533  1535  1879 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@261133035@26.11.33 (260400-887465546):4)
+06-28 09:15:49.573  1535  1541 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb40070842c05a8c0) with descriptor: '(not cached)'
+06-28 09:15:49.574  1535  1542 W System  : A resource failed to call close. 
+06-28 09:15:49.671   647  1823 E AppOps  : package com.google.android.play.games not found, can't check for attributionTag null
+06-28 09:15:49.671  1535  6631 I ScopedIdsTransformer: Data holder does not have a player id field. Doing nothing.
+06-28 09:15:49.681  6267  6267 I flutter : [PlayGames] Score submitted: 32
+06-28 09:15:49.916   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:15:49.919   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 09:15:49.924   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 09:15:49.946   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:49.946   647  1823 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 09:15:49.960  6267  6515 D AidlBufferPool: bufferpool2 0xb4007084fc0e2878 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+06-28 09:15:49.960  6267  6515 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+06-28 09:15:50.072   470   551 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+06-28 09:15:50.505   528   626 D AidlBufferPoolAcc: evictor expired: 2, evicted: 0
+06-28 09:15:50.505   524  4307 D AidlBufferPoolAcc: evictor expired: 1, evicted: 0
+06-28 09:15:52.920   647   828 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-28 09:15:52.920   647   828 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-28 09:15:52.920   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:15:52.922   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:52.922   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:52.922   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:52.922   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:52.922   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:52.923   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:52.923   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:52.923  1218  1231 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-28 09:15:52.923  1218  1231 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+06-28 09:15:52.924  1636  2002 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=57 ]
+06-28 09:15:52.924  1636  2196 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[13662ff3-ad7b]>Handler" thread_id=63 ]
+06-28 09:15:52.926   647   871 D ActivityManager: sync unfroze 2398 com.google.android.apps.messaging for 7
+06-28 09:15:52.929  2398  2687 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+06-28 09:15:52.943   432  4278 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 35828928
+06-28 09:15:52.943   432  4278 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+06-28 09:15:52.943   432  6505 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+06-28 09:15:52.943   432  4278 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: stopping PCM stream
+06-28 09:15:53.001  1636  2196 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=63 ]
+06-28 09:15:54.506   524  4307 D AidlBufferPool: bufferpool2 0xb4007d684201c9b8 : 9(73728 size) total buffers - 4(32768 size) used buffers - 478/487 (recycle/alloc) - 30/968 (fetch/transfer)
+06-28 09:15:54.506   524  4307 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+06-28 09:15:54.506   528   626 D AidlBufferPool: bufferpool2 0xb4007e78f003ad28 : 4(18432 size) total buffers - 2(9216 size) used buffers - 476/484 (recycle/alloc) - 10/484 (fetch/transfer)
+06-28 09:15:54.506   528   626 D AidlBufferPoolAcc: evictor expired: 3, evicted: 1
+06-28 09:15:54.988  6267  6515 D AidlBufferPool: bufferpool2 0xb4007084fc117b78 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+06-28 09:15:54.988  6267  6515 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+06-28 09:15:55.927   647   828 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-28 09:15:55.928   647   828 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-28 09:15:55.929   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:55.929   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:55.929   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:55.929   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:55.929  1636  2196 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[13662ff3-ad7b]>Handler" thread_id=63 ]
+06-28 09:15:55.929   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:55.929   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:15:55.929  1636  2002 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=57 ]
+06-28 09:15:55.930  2398  2687 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+06-28 09:15:55.930   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:15:55.931  1636  2196 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=63 ]
+06-28 09:15:55.931  1218  1231 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-28 09:15:55.931  1218  1231 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+06-28 09:15:55.932   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 09:15:55.936   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 09:15:57.282  1063  1186 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+06-28 09:15:57.282  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+06-28 09:15:57.282  1063  1186 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+06-28 09:15:57.282  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+06-28 09:15:57.282  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-28 09:15:57.282  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1)
+06-28 09:15:57.282  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) lastNotifiedSignalStrength level: 0
+06-28 09:15:57.282  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) currSignalStrength level: 0
+06-28 09:15:58.936   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:15:59.164  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 09:15:59.164  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:59.165  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 09:15:59.166  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:59.166  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:59.167  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:59.168  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:59.169  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:59.169  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:59.170  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:59.170  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-28 09:15:59.173  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-MlkitBarcodeUi.optional_261133100400.apk has no usable artifacts
+06-28 09:15:59.173  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-28 09:15:59.173  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-28 09:15:59.174  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000015/dl-TfliteDynamiteDynamite.integ_260580502100400.apk has no usable artifacts
+06-28 09:15:59.174  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-28 09:15:59.175  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261133100400.apk has no usable artifacts
+06-28 09:15:59.176  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-PlayCloudSearch.optional_261133100000.apk has no usable artifacts
+06-28 09:15:59.176  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-TfliteDynamiteDynamite.integ_252130102100400.apk has no usable artifacts
+06-28 09:15:59.177  3776  3783 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/10FF5D5C646CC9E2F04BD9D73A072BD012EF1A7A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:59.178  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-Appsearch.optional_261133100400.apk has no usable artifacts
+06-28 09:15:59.179  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_260235100400.apk has no usable artifacts
+06-28 09:15:59.180  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-VisionOcr.optional_260235100000.apk has no usable artifacts
+06-28 09:15:59.180  3776  3783 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/B6402974DF4684369D814F4D7E0A178D1E5CD2F5/the.apk has no usable artifacts
+06-28 09:15:59.181  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261133100400.apk has no usable artifacts
+06-28 09:15:59.182  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261133100000.apk has no usable artifacts
+06-28 09:15:59.182  3776  3783 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/7C26F94942E0B3DC400FC8F3A2AF71B87FD5F04D/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:15:59.183  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+06-28 09:15:59.183  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000017/dl-Games.optional_261133100000.apk has no usable artifacts
+06-28 09:15:59.184  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_260235100000.apk has no usable artifacts
+06-28 09:16:01.941   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:16:01.944   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 09:16:01.948   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 09:16:02.547   647  2062 I AppSearchIcing: icing-search-engine.cc:2487: Persisting data to disk with mode 3
+06-28 09:16:02.551   647  2062 I AppSearchIcing: icing-search-engine.cc:2502: PersistToDisk completed.
+06-28 09:16:02.794  1535  1535 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS xflg=0x4 pkg=com.google.android.gms }
+06-28 09:16:04.495   647   748 D ActivityManager: freezing 3020 com.google.android.gms.unstable
+06-28 09:16:04.947   647   828 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-28 09:16:04.947   647   828 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-28 09:16:04.947   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:16:04.948   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:04.948   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:04.948  1636  2196 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[13662ff3-ad7b]>Handler" thread_id=63 ]
+06-28 09:16:04.948   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:04.948  1636  2002 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=57 ]
+06-28 09:16:04.948   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:04.948  2398  2687 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+06-28 09:16:04.949   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:04.949   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:04.949   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:04.949   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:04.949   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:04.950  1636  2196 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=63 ]
+06-28 09:16:04.950  1218  1393 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-28 09:16:04.950  1218  1393 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+06-28 09:16:06.623   647   678 D ActivityManager: sync unfroze 3792 com.android.keychain for 10
+06-28 09:16:06.624   647   678 D ActivityManager: sync unfroze 3605 com.android.settings for 10
+06-28 09:16:06.624   647   678 D ActivityManager: sync unfroze 3090 com.android.dynsystem:dynsystem for 10
+06-28 09:16:06.624   647   678 D ActivityManager: sync unfroze 3053 com.android.dynsystem for 10
+06-28 09:16:07.286  1063  1186 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+06-28 09:16:07.286  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+06-28 09:16:07.286  1063  1186 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+06-28 09:16:07.286  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+06-28 09:16:07.286  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-28 09:16:07.286  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1)
+06-28 09:16:07.286  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) lastNotifiedSignalStrength level: 0
+06-28 09:16:07.286  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) currSignalStrength level: 0
+06-28 09:16:07.713   647   803 E Nl80211Native: getChannelsMhzForBand: Wiphy index not recorded for band 8
+06-28 09:16:07.713   647   803 E Nl80211Native: getChannelsMhzForBand: Wiphy index not recorded for band 16
+06-28 09:16:07.713   647   803 D Nl80211Native: Ignoring unsupported scan type 2
+06-28 09:16:07.713   647   803 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{56}, nlmsg_type{29()}, nlmsg_flags{5(NLM_F_REQUEST|NLM_F_ACK)}, nlmsg_seq{39}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{33}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{-32723}, nla_value{04000000}, }, StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }, StructNlAttr{ nla_len{12}, nla_type{-32724}, nla_value{080000008F090000}, }, StructNlAttr{ nla_len{8}, nla_type{158}, nla_value{00000000}, }]} }
+06-28 09:16:07.713   647   803 I Nl80211Proxy: Received NLMSG_ERROR with error 0 for message GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{56}, nlmsg_type{29()}, nlmsg_flags{5(NLM_F_REQUEST|NLM_F_ACK)}, nlmsg_seq{39}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{33}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{-32723}, nla_value{04000000}, }, StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }, StructNlAttr{ nla_len{12}, nla_type{-32724}, nla_value{080000008F090000}, }, StructNlAttr{ nla_len{8}, nla_type{158}, nla_value{00000000}, }]} }
+06-28 09:16:07.763   647   799 D WifiNative: Scan result ready event
+06-28 09:16:07.763   647   803 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{20}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{40}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{5}, version{1}, reserved{0} }}, attributes{[]} }
+06-28 09:16:07.763   647   803 I Nl80211Proxy: Received NLMSG_DONE for message GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{20}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{40}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{5}, version{1}, reserved{0} }}, attributes{[]} }
+06-28 09:16:07.764   647   803 W Nl80211Utils: Malformed NEW_INTERFACE response: missing attributes
+06-28 09:16:07.764   647   803 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{28}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{41}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{32}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }]} }
+06-28 09:16:07.764   647   803 I Nl80211Proxy: Received NLMSG_DONE for message GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{28}, nlmsg_type{29()}, nlmsg_flags{769(NLM_F_REQUEST|NLM_F_DUMP)}, nlmsg_seq{41}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{32}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{10000000}, }]} }
+06-28 09:16:07.765  1218  1231 I WifiScanner: onFullResults
+06-28 09:16:07.765  1218  1393 I WifiScanner: onFullResults
+06-28 09:16:07.767   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:16:07.951   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:16:09.321  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 09:16:09.322  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:09.324  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 09:16:09.325  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:09.326  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:09.329  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:09.330  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:09.331  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:09.333  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:09.334  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:09.334  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-28 09:16:09.336  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-MlkitBarcodeUi.optional_261133100400.apk has no usable artifacts
+06-28 09:16:09.337  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-28 09:16:09.337  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-28 09:16:09.338  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000015/dl-TfliteDynamiteDynamite.integ_260580502100400.apk has no usable artifacts
+06-28 09:16:09.338  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-28 09:16:09.339  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261133100400.apk has no usable artifacts
+06-28 09:16:09.340  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-PlayCloudSearch.optional_261133100000.apk has no usable artifacts
+06-28 09:16:09.340  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-TfliteDynamiteDynamite.integ_252130102100400.apk has no usable artifacts
+06-28 09:16:09.341  3776  3783 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/10FF5D5C646CC9E2F04BD9D73A072BD012EF1A7A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:09.342  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-Appsearch.optional_261133100400.apk has no usable artifacts
+06-28 09:16:09.343  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_260235100400.apk has no usable artifacts
+06-28 09:16:09.344  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-VisionOcr.optional_260235100000.apk has no usable artifacts
+06-28 09:16:09.345  3776  3784 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/B6402974DF4684369D814F4D7E0A178D1E5CD2F5/the.apk has no usable artifacts
+06-28 09:16:09.345  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261133100400.apk has no usable artifacts
+06-28 09:16:09.346  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261133100000.apk has no usable artifacts
+06-28 09:16:09.347  3776  3784 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/7C26F94942E0B3DC400FC8F3A2AF71B87FD5F04D/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:09.347  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+06-28 09:16:09.348  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000017/dl-Games.optional_261133100000.apk has no usable artifacts
+06-28 09:16:09.349  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_260235100000.apk has no usable artifacts
+06-28 09:16:10.957   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:16:13.963   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:16:16.501  1535  1535 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+06-28 09:16:16.501  1535  1535 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+06-28 09:16:16.502  1218  5987 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+06-28 09:16:16.506  1535  1535 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+06-28 09:16:16.506  1535  1535 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+06-28 09:16:16.513  1218  6563 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+06-28 09:16:16.524  1218  1218 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+06-28 09:16:16.530  1535  5197 D nativeloader: Load /data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/base.apk!/lib/arm64-v8a/libgeller_jni_lite_lib.so using class loader ns clns-10 (caller=/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/base.apk): ok
+06-28 09:16:16.537  1535  1535 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+06-28 09:16:16.537  1218  5987 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+06-28 09:16:16.552  1535  1535 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+06-28 09:16:16.552  1535  1535 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+06-28 09:16:16.553  1218  6563 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+06-28 09:16:16.564  1218  1218 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.libs.gmscorelogger.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentDirectBootAwareApiService }
+06-28 09:16:16.587  1535  5577 I LocationHistory: [DataProvider] Opening SQLite [CONTEXT service_id=314 ]
+06-28 09:16:16.612  1535  5197 W jmqw    : Failed to create JWT helper. This is unexpected
+06-28 09:16:16.612  1535  5197 W jmqw    : java.lang.NoSuchMethodException: gxrx.getScopes []
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at java.lang.Class.getMethod(Class.java:2935)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at java.lang.Class.getMethod(Class.java:2435)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at jmqu.<init>(:com.google.android.gms@261133035@26.11.33 (260400-887465546):15)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at jmqw.<clinit>(:com.google.android.gms@261133035@26.11.33 (260400-887465546):27)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at fazp.a(:com.google.android.gms@261133035@26.11.33 (260400-887465546):650)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at fcqy.a(:com.google.android.gms@261133035@26.11.33 (260400-887465546):43)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hggs.d(:com.google.android.gms@261133035@26.11.33 (260400-887465546):3)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hggu.run(:com.google.android.gms@261133035@26.11.33 (260400-887465546):38)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgig.execute(:com.google.android.gms@261133035@26.11.33 (260400-887465546):1)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgjo.hy(:com.google.android.gms@261133035@26.11.33 (260400-887465546):6)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgiu.hy(:com.google.android.gms@261133035@26.11.33 (260400-887465546):3)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hggu.g(:com.google.android.gms@261133035@26.11.33 (260400-887465546):10)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at fcqx.a(:com.google.android.gms@261133035@26.11.33 (260400-887465546):20)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgin.a(:com.google.android.gms@261133035@26.11.33 (260400-887465546):20)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgkr.a(:com.google.android.gms@261133035@26.11.33 (260400-887465546):3)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgjs.run(:com.google.android.gms@261133035@26.11.33 (260400-887465546):19)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgkt.run(:com.google.android.gms@261133035@26.11.33 (260400-887465546):5)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgip.run(:com.google.android.gms@261133035@26.11.33 (260400-887465546):53)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgig.execute(:com.google.android.gms@261133035@26.11.33 (260400-887465546):1)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgip.execute(:com.google.android.gms@261133035@26.11.33 (260400-887465546):76)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgjo.hy(:com.google.android.gms@261133035@26.11.33 (260400-887465546):6)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgir.b(:com.google.android.gms@261133035@26.11.33 (260400-887465546):33)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at fcdg.a(:com.google.android.gms@261133035@26.11.33 (260400-887465546):160)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at fbwk.b(:com.google.android.gms@261133035@26.11.33 (260400-887465546):28)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.iF(:com.google.android.gms@261133035@26.11.33 (260400-887465546):239)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at cwyb.a(:com.google.android.gms@261133035@26.11.33 (260400-887465546):9)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgkr.a(:com.google.android.gms@261133035@26.11.33 (260400-887465546):3)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgjs.run(:com.google.android.gms@261133035@26.11.33 (260400-887465546):19)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at hgkt.run(:com.google.android.gms@261133035@26.11.33 (260400-887465546):5)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at bikd.c(:com.google.android.gms@261133035@26.11.33 (260400-887465546):50)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at bikd.run(:com.google.android.gms@261133035@26.11.33 (260400-887465546):73)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at bipu.run(:com.google.android.gms@261133035@26.11.33 (260400-887465546):8)
+06-28 09:16:16.612  1535  5197 W jmqw    : 	at java.lang.Thread.run(Thread.java:1572)
+06-28 09:16:16.633  1535  1879 W gawz    : GddFileGroupPopulator: Account was not provided, skipping private sync for corpus: GDD_ODLH_FA_REGIONS, configuration: GddOdlhFaRegions
+06-28 09:16:16.635  1535  1879 I fybm    : (REDACTED) Starting batch sync for corpora: %s
+06-28 09:16:16.641  1535  5577 I LocationHistory: [DataProvider] Opening SQLite [CONTEXT service_id=314 ]
+06-28 09:16:16.647  1535  2717 I fyev    : (REDACTED) Setting isLegacySQLite mode to %s.
+06-28 09:16:16.647  1535  2717 I fyev    : The GellerConfig is not present, returning null.
+06-28 09:16:16.647  1535  2717 I fyev    : (REDACTED) The GellerConfig is not present, defaulting isUploadEnabled for corpus %s to true.
+06-28 09:16:16.648  1535  1879 I fybm    : (REDACTED) The syncToken for corpus %s is %s and the syncRequestReason is %s
+06-28 09:16:16.884  1535  6676 I fyev    : (REDACTED) Writing metadata key: %s, corpus: %s
+06-28 09:16:16.894  1535  1879 I fyev    : (REDACTED) Setting isLegacySQLite mode to %s.
+06-28 09:16:16.896  1535  6676 I fyev    : (REDACTED) Writing metadata key: %s, corpus: %s
+06-28 09:16:16.898  1535  1879 I fyev    : (REDACTED) Writing data for these Geller corpora: %s
+06-28 09:16:16.900  1535  1879 I fyev    : (REDACTED) Writing metadata key: %s, corpus: %s
+06-28 09:16:16.901  1535  1879 I fyev    : (REDACTED) Writing metadata key: %s, corpus: %s
+06-28 09:16:16.901  1535  1879 I fyev    : (REDACTED) Writing data for these Geller corpora: %s
+06-28 09:16:16.901  1535  1879 I fyev    : (REDACTED) Wrote %d elements for corpus %s
+06-28 09:16:16.901  1535  1879 I fyev    : (REDACTED) Writing metadata key: %s, corpus: %s
+06-28 09:16:16.901  1535  1879 I fyev    : (REDACTED) Writing metadata key: %s, corpus: %s
+06-28 09:16:16.902  1535  1879 I fyev    : (REDACTED) Writing data for these Geller corpora: %s
+06-28 09:16:16.903  1535  1879 I fyev    : (REDACTED) Wrote %d elements for corpus %s
+06-28 09:16:16.903  1535  1879 I fyev    : (REDACTED) Writing metadata key: %s, corpus: %s
+06-28 09:16:16.904  1535  1879 I fyev    : (REDACTED) Writing metadata key: %s, corpus: %s
+06-28 09:16:16.904  1535  2717 I LocationHistory: [DataProvider] Opening SQLite [CONTEXT service_id=314 ]
+06-28 09:16:16.906  1535  6672 W gawz    : GddFileGroupPopulator: Account was not provided, skipping private sync for corpus: GDD_ODLH_FA_REGIONS, configuration: GddOdlhFaRegions
+06-28 09:16:16.906  1535  6676 I fybm    : (REDACTED) Starting batch sync for corpora: %s
+06-28 09:16:16.912  1535  6672 I LocationHistory: [DataProvider] Opening SQLite [CONTEXT service_id=314 ]
+06-28 09:16:16.914  1535  1879 I fyev    : (REDACTED) Setting isLegacySQLite mode to %s.
+06-28 09:16:16.914  1535  6664 I fyev    : The GellerConfig is not present, returning null.
+06-28 09:16:16.914  1535  6664 I fyev    : (REDACTED) The GellerConfig is not present, defaulting isUploadEnabled for corpus %s to true.
+06-28 09:16:16.914  1535  6672 I fybm    : (REDACTED) The syncToken for corpus %s is %s and the syncRequestReason is %s
+06-28 09:16:16.928  1535  1535 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+06-28 09:16:16.929  1218  5563 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+06-28 09:16:16.947  1218  6563 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+06-28 09:16:16.951  1218  5563 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+06-28 09:16:16.969   647   828 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-28 09:16:16.969   647   828 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-28 09:16:16.970   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:16:16.972   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:16.972   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:16.972   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:16.972  1218  2390 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-28 09:16:16.973  1218  2390 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+06-28 09:16:16.973   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:16.973  2398  2687 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+06-28 09:16:16.973  1636  2196 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[13662ff3-ad7b]>Handler" thread_id=63 ]
+06-28 09:16:16.973  1636  2002 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=57 ]
+06-28 09:16:16.974   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:16.974   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:16.974   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:16.974   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:16.975   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 09:16:16.975  1636  2196 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=63 ]
+06-28 09:16:16.975   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 09:16:16.976   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 09:16:17.098  1535  1879 I fyev    : (REDACTED) Writing metadata key: %s, corpus: %s
+06-28 09:16:17.103  1535  1879 I fyev    : (REDACTED) Writing metadata key: %s, corpus: %s
+06-28 09:16:17.108  1535  1535 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+06-28 09:16:17.109  1218  6563 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+06-28 09:16:17.287  1063  1186 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+06-28 09:16:17.287  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+06-28 09:16:17.287  1063  1186 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+06-28 09:16:17.287  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+06-28 09:16:17.288  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-28 09:16:17.288  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1)
+06-28 09:16:17.288  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) lastNotifiedSignalStrength level: 0
+06-28 09:16:17.288  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) currSignalStrength level: 0
+06-28 09:16:19.153  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 09:16:19.155  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:19.155  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 09:16:19.156  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:19.157  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:19.158  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:19.158  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:19.159  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:19.160  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:19.161  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:19.161  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-28 09:16:19.162  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-MlkitBarcodeUi.optional_261133100400.apk has no usable artifacts
+06-28 09:16:19.162  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-28 09:16:19.162  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-28 09:16:19.163  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000015/dl-TfliteDynamiteDynamite.integ_260580502100400.apk has no usable artifacts
+06-28 09:16:19.163  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-28 09:16:19.164  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261133100400.apk has no usable artifacts
+06-28 09:16:19.164  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-PlayCloudSearch.optional_261133100000.apk has no usable artifacts
+06-28 09:16:19.165  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-TfliteDynamiteDynamite.integ_252130102100400.apk has no usable artifacts
+06-28 09:16:19.166  3776  3784 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/10FF5D5C646CC9E2F04BD9D73A072BD012EF1A7A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:19.166  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-Appsearch.optional_261133100400.apk has no usable artifacts
+06-28 09:16:19.167  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_260235100400.apk has no usable artifacts
+06-28 09:16:19.168  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-VisionOcr.optional_260235100000.apk has no usable artifacts
+06-28 09:16:19.168  3776  3784 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/B6402974DF4684369D814F4D7E0A178D1E5CD2F5/the.apk has no usable artifacts
+06-28 09:16:19.169  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261133100400.apk has no usable artifacts
+06-28 09:16:19.170  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261133100000.apk has no usable artifacts
+06-28 09:16:19.172  3776  3784 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/7C26F94942E0B3DC400FC8F3A2AF71B87FD5F04D/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 09:16:19.172  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+06-28 09:16:19.173  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000017/dl-Games.optional_261133100000.apk has no usable artifacts
+06-28 09:16:19.173  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_260235100000.apk has no usable artifacts
+06-28 09:16:19.547  6267  6267 I Ads     : This request is sent from a test device.
+06-28 09:16:19.551   647  1824 D FileUtils: Rounded bytes from 3155017728 to 4000000000
+06-28 09:16:19.554  6267  6267 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.CACHE
+06-28 09:16:19.555  1535  1535 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ads.service.CACHE xflg=0x4 pkg=com.google.android.gms }
+06-28 09:16:19.555  1535  1535 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ads.service.CACHE xflg=0x4 pkg=com.google.android.gms }
+06-28 09:16:19.557  6267  6706 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+06-28 09:16:19.558  1535  1535 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ads.service.START xflg=0x4 pkg=com.google.android.gms }
+06-28 09:16:19.558  1535  1535 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ads.service.START xflg=0x4 pkg=com.google.android.gms }
+06-28 09:16:19.567  1535  6462 W SQLiteLog: (28) double-quoted string literal: "1782479779567"
+06-28 09:16:19.567  1535  6462 W SQLiteLog: (28) double-quoted string literal: "1"
+06-28 09:16:19.573  1535  6462 I Ads     : SDK version: afma-sdk-a-v260480999.254715000.1
+06-28 09:16:19.573  1535  6462 I Ads     : HTTP timeout: 60000 milliseconds.
+06-28 09:16:19.975   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 09:16:19.984  6360  6415 E ashmem  : readlink(/proc/self/fd/120) failed: Operation not permitted
+06-28 09:16:19.985  6360  6415 E ashmem  : readlink(/proc/self/fd/122) failed: Operation not permitted
+06-28 09:16:19.985  6360  6415 E ashmem  : readlink(/proc/self/fd/148) failed: Operation not permitted
+06-28 09:16:20.003  6360  6371 W cr_WebViewSafeMode: SafeModeAction enablement checked before registerActions was called
+06-28 09:16:20.046  6267  6267 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-28 09:16:20.046  6267  6267 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-28 09:16:20.063  6267  6267 D FlutterJNI: Sending viewport metrics to the engine.
+06-28 09:16:20.076  6267  6267 I flutter : Banner ad loaded successfully
+06-28 09:16:20.079  6267  6267 D FlutterJNI: Sending viewport metrics to the engine.
+06-28 09:16:20.081  6360  6407 E ashmem  : readlink(/proc/self/fd/151) failed: Operation not permitted
+06-28 09:16:20.081  6360  6407 E ashmem  : readlink(/proc/self/fd/152) failed: Operation not permitted
+06-28 09:16:20.081  6360  6407 E ashmem  : readlink(/proc/self/fd/153) failed: Operation not permitted
+06-28 09:16:20.084  6360  6407 E ashmem  : readlink(/proc/self/fd/154) failed: Operation not permitted
+06-28 09:16:20.742  6719  6719 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-28 09:16:20.742  6719  6719 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-28 09:16:20.742  6719  6719 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-28 09:16:20.744   474   583 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-28 09:16:20.744   474   583 W skia    : AGTM parsing failed flags.readFromStream(s) at 159

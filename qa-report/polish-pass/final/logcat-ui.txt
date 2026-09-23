@@ -1,0 +1,78 @@
+06-28 08:57:49.720  3871  3871 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@4060021
+06-28 08:57:49.726   647   665 D CoreBackPreview: Window{54d7568 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@489a69, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+06-28 08:57:49.853  2720  2871 I Finsky  : [52] com.taphn.jungle_runner: Account from first account - [lpvpD0LXlNEP0Rsweugxu_O6FnKy5LHOkVd9mE6Rwpw]
+06-28 08:57:49.856  2720  2871 I Finsky  : [52] Billing preferred account via installer for com.taphn.jungle_runner: [lpvpD0LXlNEP0Rsweugxu_O6FnKy5LHOkVd9mE6Rwpw]
+06-28 08:57:49.899  2720  2876 I Finsky  : [53] com.taphn.jungle_runner: Account from first account - [lpvpD0LXlNEP0Rsweugxu_O6FnKy5LHOkVd9mE6Rwpw]
+06-28 08:57:49.899  2720  2876 I Finsky  : [53] Billing preferred account via installer for com.taphn.jungle_runner: [lpvpD0LXlNEP0Rsweugxu_O6FnKy5LHOkVd9mE6Rwpw]
+06-28 08:57:50.499  1218  2390 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-28 08:57:50.911  1063  1295 E DatabaseUtils: java.lang.SecurityException: No permission to access APN settings
+06-28 08:57:50.913  2720  2876 E RequestContextBuilder: java.lang.SecurityException: No permission to access APN settings
+06-28 08:57:50.913  2720  2876 E RequestContextBuilder: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3383)
+06-28 08:57:50.913  2720  2876 E RequestContextBuilder: 	at android.os.Parcel.createException(Parcel.java:3367)
+06-28 08:57:50.913  2720  2876 E RequestContextBuilder: 	at android.os.Parcel.readException(Parcel.java:3350)
+06-28 08:57:50.913  2720  2876 E RequestContextBuilder: 	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:225)
+06-28 08:57:50.913  2720  2876 E RequestContextBuilder: 	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:177)
+06-28 08:57:52.996  2720  2788 D Volley  : [41] bemy.g: /data/user/0/com.android.vending/cache/main/eEHURVPxe0J_uA8XGaRqjYF81gA: java.io.EOFException
+06-28 08:57:55.251   647  1463 D CoreBackPreview: Window{54d7568 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d158c63, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+06-28 08:57:55.541  3871  3916 E flutter : [ERROR:flutter/impeller/entity/contents/contents.cc(119)] Break on 'ImpellerValidationBreak' to inspect point of failure: Contents::SetInheritedOpacity should never be called when Contents::CanAcceptOpacity returns false.
+06-28 08:57:56.281  3871  3871 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@4060021
+06-28 08:57:56.282   647   720 D CoreBackPreview: Window{54d7568 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@47a8d66, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+06-28 08:57:56.316  2398  4323 E GoogleApiManager: java.lang.SecurityException: Unknown calling package name 'com.google.android.gms'.
+06-28 08:57:56.316  2398  4323 E GoogleApiManager: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3383)
+06-28 08:57:56.316  2398  4323 E GoogleApiManager: 	at android.os.Parcel.createException(Parcel.java:3367)
+06-28 08:57:56.316  2398  4323 E GoogleApiManager: 	at android.os.Parcel.readException(Parcel.java:3350)
+06-28 08:57:56.316  2398  4323 E GoogleApiManager: 	at android.os.Parcel.readException(Parcel.java:3292)
+06-28 08:57:59.241  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.threadnetwork' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.250  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.uprobestats' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.269  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.vibrator' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.294  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.uwb' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.294  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.bt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.294  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.widevine.nonupdatable' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.295  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.tzdata6' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.310  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.permission' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.330  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.gmssystem' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.347  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.wifi' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.355  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.contexthub' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.355  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.authsecret' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.360  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.apex.cts.shim' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.367  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.thermal' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.381  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.telephonycore' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.399  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.appsearch' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.399  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.media.swcodec' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.399  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.art' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.418  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.profiling' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.436  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.mediaprovider' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.449  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.uwb' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.451  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.virt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.451  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.neuralnetworks' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.451  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.crashrecovery' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.451  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.adbd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.452  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.resolv' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.459  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.i18n' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.460  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.dumpstate' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.460  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.configinfrastructure' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.460  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.media' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.461  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.conscrypt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.465  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.cas' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.474  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.neuralnetworks' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.476  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.webapp' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.478  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.runtime' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.482  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.ipsec' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.482  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.devicelock' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.482  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.power' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.484  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.ondevicepersonalization' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.496  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.sdkext' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.496  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.healthfitness' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.510  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.biometrics.fingerprint.virtual' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.512  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.adservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.513  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.tethering' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.515  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.extservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.516  1218  2124 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-28 08:57:59.519  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.nfcservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.534  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.os.statsd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.534  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.rebootescrow' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.545  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.cellbroadcast' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.545  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.npumanager' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.551  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.rkpd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.578  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.scheduling' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 08:57:59.586  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.gatekeeper' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)

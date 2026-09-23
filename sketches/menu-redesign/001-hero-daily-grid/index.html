@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jungle Runner Menu Sketch — Hero Daily Grid</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #111827;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: #f8fafc;
+    }
+    .phone {
+      width: 393px;
+      height: 852px;
+      border-radius: 34px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 15%, rgba(45,212,191,.25), transparent 34%),
+        linear-gradient(180deg, #172554 0%, #111827 56%, #0f172a 100%);
+      border: 10px solid #020617;
+      box-shadow: 0 30px 80px rgba(0,0,0,.55);
+      position: relative;
+    }
+    .safe { height: 100%; display: flex; flex-direction: column; padding: 18px 18px 0; }
+    .top { display:flex; align-items:center; justify-content:space-between; margin-bottom: 12px; }
+    .pills { display:flex; gap:8px; }
+    .pill, .icon {
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 999px;
+      padding: 7px 11px;
+      font-weight: 800;
+      font-size: 13px;
+      backdrop-filter: blur(10px);
+    }
+    .icons { display:flex; gap:8px; }
+    .icon { width: 35px; height: 35px; display:grid; place-items:center; padding:0; }
+    .title { text-align:center; margin-top: 6px; }
+    h1 { font-size: 36px; letter-spacing: 1px; color:#5eead4; text-shadow: 0 4px 0 #0f766e; line-height: .95; }
+    .subtitle { color:#cbd5e1; font-size: 14px; margin-top: 6px; }
+    .hero {
+      margin-top: 16px;
+      background: rgba(15,23,42,.72);
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 24px;
+      padding: 14px;
+      display:flex;
+      align-items:center;
+      gap: 14px;
+      box-shadow: inset 0 1px rgba(255,255,255,.08);
+    }
+    .frog {
+      width: 76px; height: 76px; border-radius: 22px;
+      background: linear-gradient(135deg,#14b8a6,#0f766e);
+      display:grid; place-items:center;
+      font-size: 42px;
+      box-shadow: 0 12px 30px rgba(20,184,166,.25);
+    }
+    .hero h2 { font-size: 18px; }
+    .hero p { font-size: 12px; color:#94a3b8; margin-top: 4px; }
+    .play {
+      margin-top: 14px;
+      width: 100%; height: 58px;
+      border:0; border-radius: 20px;
+      color:white; font-weight: 950; font-size: 20px; letter-spacing:.6px;
+      background: linear-gradient(135deg,#2dd4bf,#0891b2);
+      box-shadow: 0 14px 34px rgba(45,212,191,.3);
+      cursor:pointer;
+      transition: transform .15s ease;
+    }
+    .play:hover { transform: translateY(-2px); }
+    .daily {
+      margin-top: 14px;
+      border-radius: 22px;
+      padding: 14px;
+      background: linear-gradient(135deg, rgba(245,158,11,.26), rgba(217,119,6,.18));
+      border: 1px solid rgba(251,191,36,.55);
+      box-shadow: 0 10px 28px rgba(245,158,11,.16);
+    }
+    .daily .row { display:flex; align-items:center; justify-content:space-between; gap: 10px; }
+    .tag { font-size: 11px; font-weight: 950; letter-spacing: .8px; color:#fbbf24; }
+    .daily h3 { margin-top: 3px; font-size: 19px; }
+    .daily p { margin-top: 4px; color:#fde68a; font-size: 12px; }
+    .arrow { width: 38px; height: 38px; border-radius: 14px; display:grid; place-items:center; background:rgba(251,191,36,.22); color:#fbbf24; font-size:22px; }
+    .grid {
+      margin-top: 14px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .tile {
+      min-height: 72px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.09);
+      border-radius: 18px;
+      padding: 12px;
+      position:relative;
+    }
+    .tile strong { display:block; font-size: 13px; margin-top: 7px; }
+    .tile span { color:#94a3b8; font-size: 11px; }
+    .badge { position:absolute; top:8px; right:8px; width:10px; height:10px; border-radius:50%; background:#ef4444; }
+    .ad { margin-top:auto; height: 64px; display:grid; place-items:center; color:#334155; background:white; border-radius: 16px 16px 0 0; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="phone">
+    <main class="safe">
+      <div class="top">
+        <div class="pills"><div class="pill">🪙 785</div><div class="pill">🏆 106</div></div>
+        <div class="icons"><div class="icon">🔊</div><div class="icon">⚙️</div></div>
+      </div>
+      <div class="title"><h1>JUNGLE<br>RUNNER</h1><div class="subtitle">Run, Jump, Survive!</div></div>
+      <section class="hero">
+        <div class="frog">🐸</div>
+        <div><h2>Jungle Frog</h2><p>Tap to change character</p></div>
+      </section>
+      <button class="play" onclick="this.textContent='STARTING…'">▶ PLAY</button>
+      <section class="daily">
+        <div class="row">
+          <div><div class="tag">DAILY CHALLENGE</div><h3>Jungle Gauntlet</h3><p>Best 63m • Tries 3 • Streak 1</p></div>
+          <div class="arrow">▶</div>
+        </div>
+      </section>
+      <section class="grid">
+        <div class="tile">🛒<strong>Shop</strong><span>Skins & coins</span></div>
+        <div class="tile">🎁<strong>Daily Reward</strong><span>Claim bonus</span></div>
+        <div class="tile">🚩<span class="badge"></span><strong>Missions</strong><span>2 ready</span></div>
+        <div class="tile">🏆<strong>Leaderboard</strong><span>Compare scores</span></div>
+      </section>
+      <div class="ad">Test Ad — 320×50</div>
+    </main>
+  </div>
+</body>
+</html>

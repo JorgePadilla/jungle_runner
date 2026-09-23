@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jungle Runner Menu Sketch — Cards + Tabs</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { min-height:100vh; display:grid; place-items:center; background:#111827; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; color:white; }
+    .phone { width:393px; height:852px; border:10px solid #020617; border-radius:34px; overflow:hidden; background:linear-gradient(180deg,#172554,#0f172a); box-shadow:0 30px 80px rgba(0,0,0,.55); }
+    .safe { height:100%; display:flex; flex-direction:column; padding:16px 16px 0; }
+    .top { display:flex; justify-content:space-between; align-items:center; }
+    .pill,.icon { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.14); border-radius:999px; padding:8px 11px; font-size:13px; font-weight:800; }
+    .stack { display:flex; gap:8px; }
+    .icon { width:36px; height:36px; display:grid; place-items:center; padding:0; }
+    h1 { margin-top:16px; font-size:32px; color:#5eead4; text-shadow:0 4px 0 #0f766e; }
+    .sub { color:#cbd5e1; font-size:13px; margin-top:3px; }
+    .playcard { margin-top:16px; border-radius:28px; padding:18px; min-height:205px; background:radial-gradient(circle at 80% 20%,rgba(45,212,191,.28),transparent 40%),rgba(15,23,42,.78); border:1px solid rgba(255,255,255,.15); position:relative; overflow:hidden; }
+    .frog { position:absolute; right:20px; bottom:22px; font-size:84px; filter:drop-shadow(0 12px 20px rgba(0,0,0,.35)); }
+    .playcard h2 { font-size:24px; max-width:190px; }
+    .playcard p { color:#94a3b8; max-width:185px; font-size:13px; margin-top:8px; }
+    .play { position:absolute; left:18px; bottom:18px; border:0; border-radius:18px; padding:14px 28px; background:linear-gradient(135deg,#2dd4bf,#0891b2); color:white; font-weight:950; font-size:17px; box-shadow:0 12px 32px rgba(45,212,191,.26); }
+    .tabs { margin-top:14px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; }
+    .tab { padding:10px 4px; text-align:center; border-radius:14px; background:rgba(255,255,255,.08); color:#94a3b8; font-weight:800; font-size:12px; border:1px solid rgba(255,255,255,.1); cursor:pointer; }
+    .tab.active { background:rgba(245,158,11,.22); color:#fbbf24; border-color:rgba(251,191,36,.5); }
+    .panel { margin-top:10px; display:grid; gap:10px; }
+    .row { min-height:70px; display:flex; align-items:center; justify-content:space-between; padding:12px 14px; border-radius:20px; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.12); }
+    .row.gold { background:linear-gradient(135deg,rgba(245,158,11,.24),rgba(217,119,6,.16)); border-color:rgba(251,191,36,.5); }
+    .row strong { display:block; font-size:15px; }
+    .row span { display:block; color:#cbd5e1; font-size:12px; margin-top:3px; }
+    .chev { color:#fbbf24; font-size:24px; }
+    .ad { margin-top:auto; height:64px; background:#fff; color:#334155; display:grid; place-items:center; border-radius:16px 16px 0 0; font-size:12px; }
+  </style>
+</head>
+<body>
+  <div class="phone"><main class="safe">
+    <div class="top"><div class="stack"><div class="pill">🪙 785</div><div class="pill">🏆 106</div></div><div class="stack"><div class="icon">🔊</div><div class="icon">⚙️</div></div></div>
+    <h1>JUNGLE RUNNER</h1><div class="sub">Daily runs, missions, rewards</div>
+    <section class="playcard"><h2>Ready for another run?</h2><p>Jungle Frog is selected. Beat today’s route or chase your high score.</p><button class="play">▶ PLAY</button><div class="frog">🐸</div></section>
+    <nav class="tabs"><button class="tab active">Today</button><button class="tab">Progress</button><button class="tab">Store</button></nav>
+    <section class="panel">
+      <div class="row gold"><div>📅 <strong>Jungle Gauntlet</strong><span>Best 63m • Streak 1</span></div><div class="chev">▶</div></div>
+      <div class="row"><div>🎁 <strong>Daily Reward</strong><span>Claim your next coin bonus</span></div><div class="chev">›</div></div>
+      <div class="row"><div>🚩 <strong>Missions</strong><span>2 rewards ready</span></div><div class="chev">›</div></div>
+    </section>
+    <div class="ad">Test Ad — 320×50</div>
+  </main></div>
+</body>
+</html>

@@ -1,0 +1,1078 @@
+--------- beginning of main
+06-28 10:21:46.370 12025 12288 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+06-28 10:21:46.370 12025 12288 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+06-28 10:21:46.370 12025 12288 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+06-28 10:21:46.371 12025 12288 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+06-28 10:21:46.371 12025 12288 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+06-28 10:21:46.371 12025 12288 D ReflectedParamUpdater: ignored struct field raw.hdr-static-info.mastering
+06-28 10:21:46.371 12025 12288 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+06-28 10:21:46.371 12025 12288 D CCodecConfig: c2 config diff is Dict {
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 coded.pl.level = 28680
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 coded.pl.profile = 28672
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 coded.vui.color.range = 2
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 default.color.matrix = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 default.color.primaries = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 default.color.range = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 default.color.transfer = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 6291456
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 input.delay.value = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   Buffer input.hdr10-plus-info.value = {
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   }
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   string input.media-type.value = "video/x-vnd.on2.vp9"
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 output.delay.value = 8
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   Buffer output.hdr10-plus-info.value = {
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   }
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   string output.media-type.value = "video/raw"
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 raw.color.range = 2
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 raw.max-size.height = 240
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 raw.max-size.width = 320
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 raw.pixel-format.value = 35
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::i32 raw.rotation.flip = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::i32 raw.rotation.value = 0
+06-28 10:21:46.371 12025 12288 D CCodecConfig:   c2::u32 raw.sar.height
+06-28 10:21:46.371 12025 12288 W ColorUtils: expected specified color aspects (2:0:0:0)
+06-28 10:21:46.373 12025 12285 I MediaCodec: MediaCodec will operate in async mode
+06-28 10:21:46.373 12025 12132 I Surface : Creating surface for consumer ImageReader-1x1f22u256m2-12025-0 with slotExpansion=1 for 64 slots
+06-28 10:21:46.374 12025 12132 I MediaCodec: media_quality service unavailable, skipping updatePictureProfile
+06-28 10:21:46.374 12025 12285 D SurfaceUtils: connecting to surface 0xb40070850c08ee40, reason connectToSurface
+06-28 10:21:46.374 12025 12285 I MediaCodec: [c2.goldfish.vp9.decoder] setting surface generation to 12313601
+06-28 10:21:46.374 12025 12285 D SurfaceUtils: disconnecting from surface 0xb40070850c08ee40, reason connectToSurface(reconnect)
+06-28 10:21:46.374 12025 12285 D SurfaceUtils: connecting to surface 0xb40070850c08ee30, reason connectToSurface(reconnect-with-listener)
+06-28 10:21:46.374 12025 12288 D CCodec  : [c2.goldfish.vp9.decoder] buffers are bound to CCodec for this session
+06-28 10:21:46.374 12025 12288 D CCodecConfig: no c2 equivalents for color-standard
+06-28 10:21:46.374 12025 12288 D CCodecConfig: no c2 equivalents for native-window
+06-28 10:21:46.374 12025 12288 D CCodecConfig: no c2 equivalents for native-window-generation
+06-28 10:21:46.374 12025 12288 D CCodecConfig: no c2 equivalents for flags
+06-28 10:21:46.375 12025 12288 D CCodecConfig: config failed => CORRUPTED
+06-28 10:21:46.375 12025 12288 D CCodecConfig: c2 config diff is   c2::u32 default.color.matrix = 1
+06-28 10:21:46.375 12025 12288 D CCodecConfig:   c2::u32 default.color.primaries = 1
+06-28 10:21:46.375 12025 12288 D CCodecConfig:   c2::u32 default.color.range = 2
+06-28 10:21:46.375 12025 12288 D CCodecConfig:   c2::u32 default.color.transfer = 3
+06-28 10:21:46.375 12025 12288 D CCodecConfig:   c2::u32 raw.max-size.height = 360
+06-28 10:21:46.375 12025 12288 D CCodecConfig:   c2::u32 raw.max-size.width = 640
+06-28 10:21:46.375 12025 12288 D CCodecConfig:   c2::u32 raw.size.height = 360
+06-28 10:21:46.375 12025 12288 D CCodecConfig:   c2::u32 raw.size.width = 640
+06-28 10:21:46.375 12025 12288 D CCodec  : client requested max input size 86400, which is smaller than what component recommended (6291456); overriding with component recommendation.
+06-28 10:21:46.375 12025 12288 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+06-28 10:21:46.375 12025 12288 D CCodec  : encoding statistics level = 0
+06-28 10:21:46.375 12025 12288 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t height = 360
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t level = 256
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t max-input-size = 6291456
+06-28 10:21:46.375 12025 12288 D CCodec  :   string mime = "video/x-vnd.on2.vp9"
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t profile = 1
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t width = 640
+06-28 10:21:46.375 12025 12288 D CCodec  :   Rect crop(0, 0, 639, 359)
+06-28 10:21:46.375 12025 12288 D CCodec  : }
+06-28 10:21:46.375 12025 12288 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t android._color-format = 2135033992
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t android._video-scaling = 1
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t rotation-degrees = 0
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t color-standard = 4
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t color-range = 2
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t color-transfer = 3
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t sar-height = 1
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t sar-width = 1
+06-28 10:21:46.375 12025 12288 D CCodec  :   Rect crop(0, 0, 639, 359)
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t width = 640
+06-28 10:21:46.375 12025 12288 D CCodec  :   Buffer hdr10-plus-info = {
+06-28 10:21:46.375 12025 12288 D CCodec  :   }
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t height = 360
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t max-height = 360
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t max-width = 640
+06-28 10:21:46.375 12025 12288 D CCodec  :   string mime = "video/raw"
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t android._dataspace = 259
+06-28 10:21:46.375 12025 12288 D CCodec  :   int32_t color-format = 2130708361
+06-28 10:21:46.375 12025 12288 D CCodec  : }
+06-28 10:21:46.375 12025 12288 I CCodecConfig: query failed after returning 14 values (BAD_INDEX)
+06-28 10:21:46.375 12025 12288 D CCodecConfig: c2 config diff is   c2::u32 raw.color.matrix = 1
+06-28 10:21:46.375 12025 12288 D CCodecConfig:   c2::u32 raw.color.primaries = 1
+06-28 10:21:46.375 12025 12288 D CCodecConfig:   c2::u32 raw.color.transfer = 3
+06-28 10:21:46.375 12025 12288 E n.jungle_runner: Failed to query component interface for required system resources: 6
+06-28 10:21:46.375 12025 12132 D MediaCodec: keep callback message for reclaim
+06-28 10:21:46.376   435 12292 I android.hardware.media.c2-service-goldfish: calling init GoldfishVPX
+06-28 10:21:46.376 12025 12288 D C2Store : Using DMABUF Heaps
+06-28 10:21:46.376 12025 12288 D CCodecBufferChannel: [c2.goldfish.vp9.decoder#241] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+06-28 10:21:46.376 12025 12288 D CCodecBufferChannel: [c2.goldfish.vp9.decoder#241] Query output surface allocator returned 0 params => BAD_INDEX (6)
+06-28 10:21:46.376 12025 12288 D Codec2Client: GraphicBufferAllocator created
+06-28 10:21:46.377 12025 12288 I CCodecBufferChannel: [c2.goldfish.vp9.decoder#241] Created output block pool with allocatorID 18 => poolID 25 - OK
+06-28 10:21:46.377 12025 12288 D CCodecBufferChannel: [c2.goldfish.vp9.decoder#241] Configured output block pool ids 25 => OK
+06-28 10:21:46.377 12025 12288 D Codec2Client: setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+06-28 10:21:46.377 12025 12288 D LegacyGraphicsTracker: new surface in configuration: maxDequeueRequested(0), maxDequeueCommitted(3)
+06-28 10:21:46.377 12025 12288 D LegacyGraphicsTracker: new surface configured with id:51646981734402 gen:12313601 maxDequeue:3
+06-28 10:21:46.377 12025 12288 D LegacyGraphicsTracker: maxDequeueCount committed to IGBP: 12
+06-28 10:21:46.377 12025 12288 D LegacyGraphicsTracker: Cache size 0 -> 0: maybe_cleared(0), dequeued(0)
+06-28 10:21:46.377 12025 12288 D LegacyGraphicsTracker: maxDqueueCount change 3 -> 12: pending: 0
+06-28 10:21:46.377 12025 12288 D Codec2Client: setOutputSurface -- generation=12313601 consumer usage=0x900
+06-28 10:21:46.379   524   899 W ResourceManagerServiceUtils: Ignoring request to add new resource entry with value <= 0
+06-28 10:21:46.459 12025 12173 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-28 10:21:46.459 12025 12173 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-28 10:21:46.459 12025 12173 V DynamiteModule: Dynamite loader version >= 2, using loadModule2NoCrashUtils
+06-28 10:21:46.462 12025 12173 I Ads     : This request is sent from a test device.
+06-28 10:21:46.466 12025 12025 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@4c27c3b
+06-28 10:21:46.469 12025 12025 I PlatformViewsController: Hosting view in view hierarchy for platform view: 0
+--------- beginning of system
+06-28 10:21:46.469   647  1804 D CoreBackPreview: Window{e6b66f7 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b1a49a1, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+06-28 10:21:46.470 12025 12025 I PlatformViewsController: PlatformView is using SurfaceProducer backend
+06-28 10:21:46.471 12025 12025 I Surface : Creating surface for consumer unnamed-12025-3 with slotExpansion=1 for 64 slots
+06-28 10:21:46.471 12025 12025 I Surface : Creating surface for consumer ImageReader-1x1f22m7-12025-0 with slotExpansion=1 for 64 slots
+06-28 10:21:46.493 12025 12025 I Surface : Creating surface for consumer unnamed-12025-4 with slotExpansion=1 for 64 slots
+06-28 10:21:46.493   647  1804 D FileUtils: Rounded bytes from 3155017728 to 4000000000
+06-28 10:21:46.493 12025 12025 I Surface : Creating surface for consumer ImageReader-960x150f22m7-12025-1 with slotExpansion=1 for 64 slots
+06-28 10:21:46.510 12025 12025 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@10ce4f5
+06-28 10:21:46.511   647  1804 D CoreBackPreview: Window{e6b66f7 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2697c6, mPriority=-1, mIsAnimationCallback=false, mOverrideBehavior=0}
+06-28 10:21:46.513  1535 11442 W SQLiteLog: (28) double-quoted string literal: "1782483706513"
+06-28 10:21:46.513  1535 11442 W SQLiteLog: (28) double-quoted string literal: "1"
+06-28 10:21:46.514   435   523 W android.hardware.media.c2-service-goldfish: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:46.514 12025 12285 W n.jungle_runner: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:46.515   435 12292 D SimpleC2Component: Using output block pool with poolID 25 => got 25 - 0
+06-28 10:21:46.515   435 12292 I android.hardware.media.c2-service-goldfish: created decoder context w 640 h 360
+06-28 10:21:46.519  1535  1535 I Ads     : Received log message: <Google:HTML> You are currently using version 260480999.254715000.1 of the SDK, which is out of date. Please consider updating your SDK to the most recent SDK version to get the latest features and bug fixes. The latest SDK can be installed from https://goo.gle/android-install-instructions. More information about the SDK deprecation schedule is available at https://developers.google.com/admob/android/deprecation.
+06-28 10:21:46.520  1535 11442 I Ads     : SDK version: afma-sdk-a-v260480999.254715000.1
+06-28 10:21:46.520  1535 11442 I Ads     : HTTP timeout: 60000 milliseconds.
+06-28 10:21:46.530 12025 12288 D CCodecConfig: c2 config diff is   c2::u32 raw.crop.height = 360
+06-28 10:21:46.530 12025 12288 D CCodecConfig:   c2::u32 raw.crop.left = 0
+06-28 10:21:46.530 12025 12288 D CCodecConfig:   c2::u32 raw.crop.top = 0
+06-28 10:21:46.530 12025 12288 D CCodecConfig:   c2::u32 raw.crop.width = 640
+06-28 10:21:46.537   647  1804 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@eb97716 callingPack=com.taphn.jungle_runner
+06-28 10:21:46.542   647  1804 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@eb97716 callingPack=com.taphn.jungle_runner
+06-28 10:21:46.551   647  1804 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@eb97716 callingPack=com.taphn.jungle_runner
+06-28 10:21:46.564 12025 12025 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-28 10:21:46.564 12025 12025 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-28 10:21:46.567 12025 12140 D AAudio  : AAudioStream_requestStop(s#1) called
+06-28 10:21:46.567 12025 12140 D AAudioStream: setState(s#1) from 4 to 9
+06-28 10:21:46.567 12025 12140 D AudioTrack: stop(48): called with 18006 frames delivered
+06-28 10:21:46.568   647  1804 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:46.568   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:46.571 12025 12140 D AAudioStream: setState(s#1) from 9 to 10
+06-28 10:21:46.572  1042  1042 I bluetooth: system/btif/avrcp/avrcp_service.cc:533 SendMediaUpdate: track_changed=false :  play_state=true :  queue=false
+06-28 10:21:46.572  1042  1042 E MediaControlProfile: onCurrentPlayerStateUpdated: base actions not supported, player actions= 0, expected at least= 7f
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature PLAYBACK_SPEED support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature PLAYBACK_SPEED support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature PLAYBACK_SPEED support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature PLAYBACK_SPEED_NOTIFY support: true
+06-28 10:21:46.572  1042  1242 I BluetoothAdapterProperties: getBondedDevices: length=0
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature TRACK_POSITION support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature TRACK_POSITION_NOTIFY support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature MEDIA_STATE support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature MEDIA_STATE support: true
+06-28 10:21:46.572  1042  1242 I BluetoothAdapterProperties: getBondedDevices: length=0
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature MEDIA_CONTROL_POINT_OPCODES_SUPPORTED support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature MEDIA_STATE support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature MEDIA_STATE support: true
+06-28 10:21:46.572  1042  1242 I BluetoothAdapterProperties: getBondedDevices: length=0
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature MEDIA_STATE support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature SEEKING_SPEED support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature SEEKING_SPEED support: true
+06-28 10:21:46.572  1042  1042 W MediaControlGattService: Feature SEEKING_SPEED support: true
+06-28 10:21:46.572  1042  1042 W MediaControlProfile: MCS service state fields left unhandled: 
+06-28 10:21:46.572  1042  1042 W MediaControlProfile:    > PLAYER_NAME
+06-28 10:21:46.572  1042  1042 W MediaControlProfile:    > PLAYING_ORDER_SUPPORTED
+06-28 10:21:46.582 12025 12025 I flutter : Rewarded ad loaded successfully
+06-28 10:21:46.587 12025 12133 W cr_MediaCodecBridge: Releasing: c2.goldfish.vp9.decoder
+06-28 10:21:46.587 12025 12285 I Surface : Creating surface for consumer unnamed-12025-5 with slotExpansion=0 for 64 slots
+06-28 10:21:46.587 12025 12285 D SurfaceUtils: connecting to surface 0xb40070850c0aead0, reason connectToSurface
+06-28 10:21:46.587 12025 12285 I MediaCodec: [c2.goldfish.vp9.decoder] setting surface generation to 12313602
+06-28 10:21:46.587 12025 12285 D SurfaceUtils: disconnecting from surface 0xb40070850c0aead0, reason connectToSurface(reconnect)
+06-28 10:21:46.587 12025 12285 D SurfaceUtils: connecting to surface 0xb40070850c0aeac0, reason connectToSurface(reconnect-with-listener)
+06-28 10:21:46.587 12025 12285 D Codec2Client: setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+06-28 10:21:46.587 12025 12285 D LegacyGraphicsTracker: new surface in configuration: maxDequeueRequested(0), maxDequeueCommitted(12)
+06-28 10:21:46.587 12025 12285 D LegacyGraphicsTracker: new surface configured with id:51646981734405 gen:12313602 maxDequeue:12
+06-28 10:21:46.587 12025 12285 D LegacyGraphicsTracker: maxDequeueCount is already 12
+06-28 10:21:46.587 12025 12285 D Codec2Client: setOutputSurface -- generation=12313602 consumer usage=0x900
+06-28 10:21:46.587 12025 12285 D SurfaceUtils: disconnecting from surface 0xb40070850c08ee40, reason disconnectFromSurface
+06-28 10:21:46.588 12025 12285 D CCodecBufferChannel: [c2.goldfish.vp9.decoder#241] MediaCodec discarded an unknown buffer
+06-28 10:21:46.588 12025 12285 D CCodecBufferChannel: [c2.goldfish.vp9.decoder#241] MediaCodec discarded an unknown buffer
+06-28 10:21:46.589 12025 12297 D CCodec  : hold CodecLooper(1) until release
+06-28 10:21:46.591 12025 12285 D SurfaceUtils: disconnecting from surface 0xb40070850c0aead0, reason disconnectFromSurface
+06-28 10:21:46.591 12025 12036 E LegacyGraphicsTracker: cannot deallocate due to being stopped
+06-28 10:21:46.591 12025 12036 W Codec2-LegacyGraphicBufferAllocator: deallocate() 51646981734424 was not successful 1
+06-28 10:21:46.591 12025 12036 W C2IgbaBuffer: AHwb destruction notifying failure 0(0)
+06-28 10:21:46.591 12025 12036 E LegacyGraphicsTracker: cannot deallocate due to being stopped
+06-28 10:21:46.591 12025 12036 W Codec2-LegacyGraphicBufferAllocator: deallocate() 51646981734412 was not successful 1
+06-28 10:21:46.591 12025 12036 W C2IgbaBuffer: AHwb destruction notifying failure 0(0)
+06-28 10:21:46.591 12025 12133 W cr_MediaCodecBridge: Codec released
+06-28 10:21:46.598 12025 12025 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+06-28 10:21:46.598 12025 12025 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+06-28 10:21:46.612   524  4574 D NuPlayerDriver: NuPlayerDriver(0xb4007d69a2012f10) created, clientPid(12025)
+06-28 10:21:46.614   289   289 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+06-28 10:21:46.615   524  4574 D MediaPlayerService: OMX service is not available
+06-28 10:21:46.619   524  4574 W mediaserver: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:46.619   524  4574 W mediaserver: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:46.627   524 12301 D GenericSource: FileSource remote
+06-28 10:21:46.665   647  1804 I MediaFocusControl: requestAudioFocus() from uid/pid 10230/12025 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@eb97716 callingPack=com.taphn.jungle_runner req=1 flags=0x0 sdk=36
+06-28 10:21:46.668   647  1804 I AS.FadeOutManager: unfadeOutUid() uid:10230
+06-28 10:21:46.673   524 12300 I GenericSource: start
+06-28 10:21:46.676   524 12305 I MediaCodec: Retry enabled for HDCP failure
+06-28 10:21:46.677 12025 12025 I flutter : AudioManager: Playing music/jungle_groove.mp3
+06-28 10:21:46.678   524 12305 W mediaserver: Failed to query component store for system resources: 6
+06-28 10:21:46.678   524 12306 D CCodec  : allocate(c2.android.mp3.decoder)
+06-28 10:21:46.679   524 12306 I CCodec  : setting up 'default' as default (vendor) store
+06-28 10:21:46.682   528   620 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb4007e7810008840) with descriptor: 'android.hardware.media.bufferpool2.IAccessor'
+06-28 10:21:46.682   528   620 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb4007e781000ce60) with descriptor: 'android.hardware.media.bufferpool2.IAccessor'
+06-28 10:21:46.682   524   899 D AidlBufferPool: bufferpool2 0xb4007d684201c518 : 0(0 size) total buffers - 0(0 size) used buffers - 3980/3989 (recycle/alloc) - 17/7972 (fetch/transfer)
+06-28 10:21:46.682   524   899 D AidlBufferPool: Destruction - bufferpool2 0xb4007d684201c518 cached: 0/0M, 0/0% in use; allocs: 3989, 100% recycled; transfers: 7972, 100% unfetched
+06-28 10:21:46.682   524  4574 D AidlBufferPool: bufferpool2 0xb4007d6842022ad8 : 0(0 size) total buffers - 0(0 size) used buffers - 469/483 (recycle/alloc) - 13/958 (fetch/transfer)
+06-28 10:21:46.682   524  4574 D AidlBufferPool: Destruction - bufferpool2 0xb4007d6842022ad8 cached: 0/0M, 0/0% in use; allocs: 483, 97% recycled; transfers: 958, 99% unfetched
+06-28 10:21:46.683   524 12306 W mediaserver: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:46.683   524 12306 I CCodec  : Created component [c2.android.mp3.decoder] for [c2.android.mp3.decoder]
+06-28 10:21:46.683   524 12306 D CCodecConfig: read media type: audio/mpeg
+06-28 10:21:46.686   524 12306 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+06-28 10:21:46.686   524 12306 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+06-28 10:21:46.686   524 12306 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+06-28 10:21:46.686   524 12306 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+06-28 10:21:46.686   524 12306 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+06-28 10:21:46.687   524 12306 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+06-28 10:21:46.687   524 12306 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+06-28 10:21:46.688   524 12306 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-28 10:21:46.688   524 12306 D CCodecConfig: c2 config diff is Dict {
+06-28 10:21:46.688   524 12306 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+06-28 10:21:46.688   524 12306 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 8192
+06-28 10:21:46.688   524 12306 D CCodecConfig:   c2::u32 input.delay.value = 0
+06-28 10:21:46.688   524 12306 D CCodecConfig:   string input.media-type.value = "audio/mpeg"
+06-28 10:21:46.688   524 12306 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+06-28 10:21:46.688   524 12306 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+06-28 10:21:46.688   524 12306 D CCodecConfig:   string output.media-type.value = "audio/raw"
+06-28 10:21:46.688   524 12306 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+06-28 10:21:46.688   524 12306 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+06-28 10:21:46.688   524 12306 D CCodecConfig: }
+06-28 10:21:46.690   524 12305 I MediaCodec: media_quality service unavailable, skipping updatePictureProfile
+06-28 10:21:46.690   524 12306 D CCodec  : [c2.android.mp3.decoder] buffers are bound to CCodec for this session
+06-28 10:21:46.690   524 12306 D CCodecConfig: no c2 equivalents for durationUs
+06-28 10:21:46.690   524 12306 D CCodecConfig: no c2 equivalents for encoder-delay
+06-28 10:21:46.690   524 12306 D CCodecConfig: no c2 equivalents for encoder-padding
+06-28 10:21:46.690   524 12306 D CCodecConfig: no c2 equivalents for flags
+06-28 10:21:46.690   524 12306 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 128000
+06-28 10:21:46.691   524 12306 D CCodec  : encoding statistics level = 0
+06-28 10:21:46.691   524 12306 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t bitrate = 128000
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t channel-count = 2
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t max-input-size = 8192
+06-28 10:21:46.691   524 12306 D CCodec  :   string mime = "audio/mpeg"
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t sample-rate = 44100
+06-28 10:21:46.691   524 12306 D CCodec  : }
+06-28 10:21:46.691   524 12306 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t channel-count = 2
+06-28 10:21:46.691   524 12306 D CCodec  :   string mime = "audio/raw"
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t sample-rate = 44100
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t encoder-delay = 576
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t encoder-padding = 1152
+06-28 10:21:46.691   524 12306 D CCodec  :   int32_t android._config-pcm-encoding = 2
+06-28 10:21:46.691   524 12306 D CCodec  : }
+06-28 10:21:46.691   524 12306 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-28 10:21:46.691   524 12306 E mediaserver: Failed to query component interface for required system resources: 6
+06-28 10:21:46.691   524 12306 I MediaCodec: MediaCodec will operate in async mode
+06-28 10:21:46.691   524 12305 D MediaCodec: keep callback message for reclaim
+06-28 10:21:46.692 12025 12054 E ConsumerBase: [ImageReader-1x1f22m7-12025-0] abandonLocked: ConsumerBase is abandoned!
+06-28 10:21:46.692   528   620 D AidlBufferPool: bufferpool2 0xb4007e78f0039858 : 0(0 size) total buffers - 0(0 size) used buffers - 472/476 (recycle/alloc) - 7/476 (fetch/transfer)
+06-28 10:21:46.693   524 12306 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb4007d6a4201b840) with descriptor: 'android.hardware.media.bufferpool2.IAccessor'
+06-28 10:21:46.693   524 12306 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb4007d6a4201ab30) with descriptor: 'android.hardware.media.bufferpool2.IAccessor'
+06-28 10:21:46.693   524 12306 D CCodecBufferChannel: [c2.android.mp3.decoder#686] Created input block pool with allocatorID 16 => poolID 25 - OK (0)
+06-28 10:21:46.694   524 12306 I CCodecBufferChannel: [c2.android.mp3.decoder#686] Created output block pool with allocatorID 16 => poolID 64 - OK
+06-28 10:21:46.694   524 12306 D CCodecBufferChannel: [c2.android.mp3.decoder#686] Configured output block pool ids 64 => OK
+06-28 10:21:46.694   528   528 E Codec2-ComponentInterface: We have a failed config
+06-28 10:21:46.694   528  1793 D AidlBufferPool: Destruction - bufferpool2 0xb4007e78f0039858 cached: 0/0M, 0/0% in use; allocs: 476, 99% recycled; transfers: 476, 99% unfetched
+06-28 10:21:46.695   528  1793 D AidlBufferPool: bufferpool2 0xb4007e78f003e6f8 : 0(0 size) total buffers - 0(0 size) used buffers - 3981/3986 (recycle/alloc) - 22/3986 (fetch/transfer)
+06-28 10:21:46.695   528  1793 D AidlBufferPool: Destruction - bufferpool2 0xb4007e78f003e6f8 cached: 0/0M, 0/0% in use; allocs: 3986, 100% recycled; transfers: 3986, 99% unfetched
+06-28 10:21:46.695   528 12307 D SimpleC2Component: Using output block pool with poolID 64 => got 64 - 0
+06-28 10:21:46.695   528   528 W mediaswcodec: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:46.695   524 12306 W mediaserver: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:46.695   528 12307 I C2SoftMp3Dec: Reconfiguring decoder: 0->44100 Hz, 0->2 channels
+06-28 10:21:46.697   524  4442 W mediaserver: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:46.697   528 12307 W mediaswcodec: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:46.699   470  2090 D NativePermissionController: checkPermission: missing 1 for 10230
+06-28 10:21:46.699   470  2090 D NativePermissionController: checkPermission: missing 3 for 10230
+06-28 10:21:46.699   470  2090 D NativePermissionController: checkPermission: missing 5 for 10230
+06-28 10:21:46.699   470  2090 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+06-28 10:21:46.699   470  2090 D AudioFlinger: Client defaulted notificationFrames to 11488 for frameCount 22977
+06-28 10:21:46.699   470  2090 I AF::AfPlaybackCommon: creating track with enforcement level 2 shouldHarden 1
+06-28 10:21:46.704   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:46.705   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:46.707   524 12304 D AudioTrack: getTimestamp_l(49): device stall time corrected using current time 5067200757499
+06-28 10:21:46.947   647   748 D ActivityManager: freezing 1331 com.google.android.permissioncontroller
+06-28 10:21:46.950   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+06-28 10:21:46.950   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+06-28 10:21:46.950   647   805 D InetDiagMessage: Destroyed live tcp sockets for uids={10226} in 0ms
+06-28 10:21:46.968   470   571 W AudioTrackShared: releaseBuffer: dropped wake
+06-28 10:21:47.031 12119 12206 E ashmem  : readlink(/proc/self/fd/143) failed: Operation not permitted
+06-28 10:21:47.031 12119 12206 E ashmem  : readlink(/proc/self/fd/147) failed: Operation not permitted
+06-28 10:21:47.031 12119 12206 E ashmem  : readlink(/proc/self/fd/150) failed: Operation not permitted
+06-28 10:21:47.038 12025 12032 W n.jungle_runner: Cleared Reference was only reachable from finalizer (only reported once)
+06-28 10:21:47.075 12119 12129 W cr_WebViewSafeMode: SafeModeAction enablement checked before registerActions was called
+06-28 10:21:47.116   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+06-28 10:21:47.117   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+06-28 10:21:47.117   647   805 D InetDiagMessage: Destroyed live tcp sockets for uids={10182} in 0ms
+06-28 10:21:47.119   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+06-28 10:21:47.119   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+06-28 10:21:47.120   647   805 D InetDiagMessage: Destroyed live tcp sockets for uids={20182} in 2ms
+06-28 10:21:47.150 12025 12025 I DynamiteModule: Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+06-28 10:21:47.150 12025 12025 I DynamiteModule: Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+06-28 10:21:47.170 12025 12025 I HWUI    : Using FreeType backend (prop=Auto)
+06-28 10:21:47.171 12025 12032 I n.jungle_runner: Background young concurrent mark compact GC freed 4091KB AllocSpace bytes, 24(3200KB) LOS objects, 40% free, 9893KB/16MB, paused 906us,1.363ms total 140.906ms
+06-28 10:21:47.185 12025 12025 D FlutterJNI: Sending viewport metrics to the engine.
+06-28 10:21:47.220 12025 12025 I flutter : Banner ad loaded successfully
+06-28 10:21:47.222 12025 12025 D FlutterJNI: Sending viewport metrics to the engine.
+06-28 10:21:47.222 12119 12167 E ashmem  : readlink(/proc/self/fd/152) failed: Operation not permitted
+06-28 10:21:47.223 12119 12167 E ashmem  : readlink(/proc/self/fd/154) failed: Operation not permitted
+06-28 10:21:47.498 12025 12025 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): io.flutter.embedding.android.FlutterActivity$1@4c27c3b
+06-28 10:21:47.498   647  1804 D CoreBackPreview: Window{e6b66f7 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f11e913, mPriority=0, mIsAnimationCallback=true, mOverrideBehavior=0}
+06-28 10:21:47.501   647  1804 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@eb97716 callingPack=com.taphn.jungle_runner
+06-28 10:21:47.501   524  4442 D NuPlayerDriver: pause(0xb4007d69a2012f10)
+06-28 10:21:47.501   647  1804 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:47.502   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:47.506   647   665 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@eb97716 callingPack=com.taphn.jungle_runner
+06-28 10:21:47.514   647   665 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@eb97716 callingPack=com.taphn.jungle_runner
+06-28 10:21:47.515   524  4442 D NuPlayerDriver: reset(0xb4007d69a2012f10) at state 6
+06-28 10:21:47.523   524 12306 D CCodecBuffers: [c2.android.mp3.decoder#686:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+06-28 10:21:47.524   524 12305 D MediaCodec: keep callback message for reclaim
+06-28 10:21:47.524   524 12306 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-28 10:21:47.527   524 12321 D CCodec  : hold CodecLooper(1) until release
+06-28 10:21:47.528   528  1793 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb4007e781000caf0) with descriptor: 'android.hardware.media.bufferpool2.IClientManager'
+06-28 10:21:47.528   528  1793 D AidlBufferPool: Destruction - bufferpool2 0xb4007e78f0042a08 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+06-28 10:21:47.529   524 12300 D NuPlayerDriver: notifyResetComplete(0xb4007d69a2012f10)
+06-28 10:21:47.529   524  4574 D NuPlayerDriver: reset(0xb4007d69a2012f10) at state 0
+06-28 10:21:47.529   524  4574 W AMessage: failed to post message as target looper for handler 0 is gone.
+06-28 10:21:47.530 12025 12025 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+06-28 10:21:47.530 12025 12025 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+06-28 10:21:47.530 12025 12025 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+06-28 10:21:47.530 12025 12025 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+06-28 10:21:47.554 12025 12025 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+06-28 10:21:47.554 12025 12025 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+06-28 10:21:47.555   524  4574 D NuPlayerDriver: NuPlayerDriver(0xb4007d69a201b090) created, clientPid(12025)
+06-28 10:21:47.556   289   289 I hwservicemanager: getTransport: Cannot find entry android.hardware.media.omx@1.0::IOmx/default in either framework or device VINTF manifest.
+06-28 10:21:47.556   524  4574 D MediaPlayerService: OMX service is not available
+06-28 10:21:47.558   524  4574 W mediaserver: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:47.558   524  4574 W mediaserver: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:47.561   524 12325 D GenericSource: FileSource remote
+06-28 10:21:47.572   647   665 I MediaFocusControl: requestAudioFocus() from uid/pid 10230/12025 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@eb97716 callingPack=com.taphn.jungle_runner req=1 flags=0x0 sdk=36
+06-28 10:21:47.573   647   665 I AS.FadeOutManager: unfadeOutUid() uid:10230
+06-28 10:21:47.574   524 12324 I GenericSource: start
+06-28 10:21:47.577   524 12328 I MediaCodec: Retry enabled for HDCP failure
+06-28 10:21:47.578   524 12328 W mediaserver: Failed to query component store for system resources: 6
+06-28 10:21:47.578   524 12329 D CCodec  : allocate(c2.android.mp3.decoder)
+06-28 10:21:47.579   524 12329 I CCodec  : setting up 'default' as default (vendor) store
+06-28 10:21:47.581   524 12329 W mediaserver: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:47.581   524 12329 I CCodec  : Created component [c2.android.mp3.decoder] for [c2.android.mp3.decoder]
+06-28 10:21:47.581   524 12329 D CCodecConfig: read media type: audio/mpeg
+06-28 10:21:47.581   524 12329 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+06-28 10:21:47.581 12025 12025 I flutter : AudioManager: Playing music/jungle_theme.mp3
+06-28 10:21:47.581   524 12329 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+06-28 10:21:47.581   524 12329 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+06-28 10:21:47.581   524 12329 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+06-28 10:21:47.581   524 12329 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+06-28 10:21:47.581   524 12329 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+06-28 10:21:47.581   524 12329 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+06-28 10:21:47.582   524 12329 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-28 10:21:47.582   524 12329 D CCodecConfig: c2 config diff is Dict {
+06-28 10:21:47.582   524 12329 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+06-28 10:21:47.582   524 12329 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 8192
+06-28 10:21:47.582   524 12329 D CCodecConfig:   c2::u32 input.delay.value = 0
+06-28 10:21:47.582   524 12329 D CCodecConfig:   string input.media-type.value = "audio/mpeg"
+06-28 10:21:47.582   524 12329 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+06-28 10:21:47.582   524 12329 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+06-28 10:21:47.582   524 12329 D CCodecConfig:   string output.media-type.value = "audio/raw"
+06-28 10:21:47.582   524 12329 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+06-28 10:21:47.582   524 12329 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+06-28 10:21:47.582   524 12329 D CCodecConfig: }
+06-28 10:21:47.583   524 12328 I MediaCodec: media_quality service unavailable, skipping updatePictureProfile
+06-28 10:21:47.583   524 12329 D CCodec  : [c2.android.mp3.decoder] buffers are bound to CCodec for this session
+06-28 10:21:47.583   524 12329 D CCodecConfig: no c2 equivalents for durationUs
+06-28 10:21:47.583   524 12329 D CCodecConfig: no c2 equivalents for encoder-delay
+06-28 10:21:47.583   524 12329 D CCodecConfig: no c2 equivalents for encoder-padding
+06-28 10:21:47.583   524 12329 D CCodecConfig: no c2 equivalents for flags
+06-28 10:21:47.583   524 12329 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 320000
+06-28 10:21:47.583   524 12329 D CCodec  : encoding statistics level = 0
+06-28 10:21:47.583   524 12329 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t bitrate = 320000
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t channel-count = 2
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t max-input-size = 8192
+06-28 10:21:47.583   524 12329 D CCodec  :   string mime = "audio/mpeg"
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t sample-rate = 44100
+06-28 10:21:47.583   524 12329 D CCodec  : }
+06-28 10:21:47.583   524 12329 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t channel-count = 2
+06-28 10:21:47.583   524 12329 D CCodec  :   string mime = "audio/raw"
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t sample-rate = 44100
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t encoder-delay = 528
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t encoder-padding = 2352
+06-28 10:21:47.583   524 12329 D CCodec  :   int32_t android._config-pcm-encoding = 2
+06-28 10:21:47.583   524 12329 D CCodec  : }
+06-28 10:21:47.583   524 12329 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-28 10:21:47.583   524 12329 E mediaserver: Failed to query component interface for required system resources: 6
+06-28 10:21:47.583   524 12329 I MediaCodec: MediaCodec will operate in async mode
+06-28 10:21:47.583   524 12328 D MediaCodec: keep callback message for reclaim
+06-28 10:21:47.584   524 12329 D CCodecBufferChannel: [c2.android.mp3.decoder#485] Created input block pool with allocatorID 16 => poolID 26 - OK (0)
+06-28 10:21:47.584   524 12329 I CCodecBufferChannel: [c2.android.mp3.decoder#485] Created output block pool with allocatorID 16 => poolID 66 - OK
+06-28 10:21:47.585   524 12329 D CCodecBufferChannel: [c2.android.mp3.decoder#485] Configured output block pool ids 66 => OK
+06-28 10:21:47.585   528  1793 E Codec2-ComponentInterface: We have a failed config
+06-28 10:21:47.585   528 12330 D SimpleC2Component: Using output block pool with poolID 66 => got 66 - 0
+06-28 10:21:47.585   528  1793 W mediaswcodec: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:47.585   524 12329 W mediaserver: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:47.585   528 12330 I C2SoftMp3Dec: Reconfiguring decoder: 0->44100 Hz, 0->2 channels
+06-28 10:21:47.586   524  4442 W mediaserver: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:47.586   528 12330 W mediaswcodec: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:47.587   470   513 D NativePermissionController: checkPermission: missing 1 for 10230
+06-28 10:21:47.587   470   513 D NativePermissionController: checkPermission: missing 3 for 10230
+06-28 10:21:47.587   470   513 D NativePermissionController: checkPermission: missing 5 for 10230
+06-28 10:21:47.587   470   513 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000008) and output flags (00000002)
+06-28 10:21:47.587   470   513 D AudioFlinger: Client defaulted notificationFrames to 11488 for frameCount 22977
+06-28 10:21:47.587   470   513 I AF::AfPlaybackCommon: creating track with enforcement level 2 shouldHarden 1
+06-28 10:21:47.590   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:47.590   647  1782 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:47.590   524 12327 D AudioTrack: getTimestamp_l(50): device stall time corrected using current time 5068084480166
+06-28 10:21:47.853   470   571 W AudioTrackShared: releaseBuffer: dropped wake
+06-28 10:21:48.246  1063  1186 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+06-28 10:21:48.246  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+06-28 10:21:48.247  1063  1186 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+06-28 10:21:48.247  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+06-28 10:21:48.247  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-28 10:21:48.247  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1)
+06-28 10:21:48.247  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) lastNotifiedSignalStrength level: 0
+06-28 10:21:48.247  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) currSignalStrength level: 0
+06-28 10:21:48.756   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:21:49.054  1535  1535 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ads.service.START xflg=0x4 pkg=com.google.android.gms }
+06-28 10:21:49.088   647   748 D ActivityManager: freezing 3020 com.google.android.gms.unstable
+06-28 10:21:49.167  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 10:21:49.170  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:49.171  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 10:21:49.172  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:49.174  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:49.176  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:49.177  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:49.179  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:49.181  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:49.183  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:49.183  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-28 10:21:49.184  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-MlkitBarcodeUi.optional_261133100400.apk has no usable artifacts
+06-28 10:21:49.185  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-28 10:21:49.185  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-28 10:21:49.186  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000015/dl-TfliteDynamiteDynamite.integ_260580502100400.apk has no usable artifacts
+06-28 10:21:49.190  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-28 10:21:49.191  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261133100400.apk has no usable artifacts
+06-28 10:21:49.193  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-PlayCloudSearch.optional_261133100000.apk has no usable artifacts
+06-28 10:21:49.196  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-TfliteDynamiteDynamite.integ_252130102100400.apk has no usable artifacts
+06-28 10:21:49.198  3776  3776 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/10FF5D5C646CC9E2F04BD9D73A072BD012EF1A7A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:49.199  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-Appsearch.optional_261133100400.apk has no usable artifacts
+06-28 10:21:49.216  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_260235100400.apk has no usable artifacts
+06-28 10:21:49.216  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-VisionOcr.optional_260235100000.apk has no usable artifacts
+06-28 10:21:49.217  3776  3776 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/B6402974DF4684369D814F4D7E0A178D1E5CD2F5/the.apk has no usable artifacts
+06-28 10:21:49.218  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261133100400.apk has no usable artifacts
+06-28 10:21:49.219  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261133100000.apk has no usable artifacts
+06-28 10:21:49.222  3776  3776 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/7C26F94942E0B3DC400FC8F3A2AF71B87FD5F04D/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:49.222  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+06-28 10:21:49.223  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000017/dl-Games.optional_261133100000.apk has no usable artifacts
+06-28 10:21:49.224  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_260235100000.apk has no usable artifacts
+06-28 10:21:50.051   470   571 D AudioFlinger: mixer(0xb40070b8f635b790) throttle end: throttle time(5)
+06-28 10:21:50.688   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+06-28 10:21:50.688   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+06-28 10:21:50.688   647   805 D InetDiagMessage: Destroyed live tcp sockets for uids={10163} in 1ms
+06-28 10:21:50.688   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+06-28 10:21:50.688   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+06-28 10:21:50.689   647   805 D InetDiagMessage: Destroyed live tcp sockets for uids={20163} in 0ms
+06-28 10:21:51.392 12025 12291 D AidlBufferPool: bufferpool2 0xb4007084fc07c338 : 0(0 size) total buffers - 0(0 size) used buffers - 7/11 (recycle/alloc) - 4/19 (fetch/transfer)
+06-28 10:21:51.392 12025 12291 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+06-28 10:21:51.571 12025 12140 D AAudio  : AAudioStream_requestStop(s#1) called
+06-28 10:21:51.571 12025 12140 D AAudio  : AAudioStream_close(s#1) called ---------------
+06-28 10:21:51.571 12025 12140 D AAudioStream: setState(s#1) from 10 to 11
+06-28 10:21:51.572 12025 12140 D AAudioStream: setState(s#1) from 11 to 12
+06-28 10:21:51.572 12025 12140 D AAudioStream: ~AudioStream(s#1) mPlayerBase strongCount = 2
+06-28 10:21:51.573 12025 12140 D AAudio  : AAudioStream_close(s#1) returned 0 ---------
+06-28 10:21:51.685   528   626 D AidlBufferPoolAcc: evictor expired: 1, evicted: 0
+06-28 10:21:51.686   524  4307 D AidlBufferPoolAcc: evictor expired: 2, evicted: 0
+06-28 10:21:51.761   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:21:52.119   647   748 D ActivityManager: freezing 4233 com.google.android.webview:webview_service
+06-28 10:21:52.121   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+06-28 10:21:52.122   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+06-28 10:21:52.122   647   805 D InetDiagMessage: Destroyed live tcp sockets for uids={10182} in 1ms
+06-28 10:21:52.686   528   626 D AidlBufferPool: bufferpool2 0xb4007e78f003fbc8 : 0(0 size) total buffers - 0(0 size) used buffers - 43/47 (recycle/alloc) - 4/47 (fetch/transfer)
+06-28 10:21:52.686   528   626 D AidlBufferPool: bufferpool2 0xb4007e78f00412e8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/0 (recycle/alloc) - 0/0 (fetch/transfer)
+06-28 10:21:52.686   528   626 D AidlBufferPoolAcc: evictor expired: 4, evicted: 2
+06-28 10:21:52.687   524  4307 D AidlBufferPool: bufferpool2 0xb4007d684201f7f8 : 0(0 size) total buffers - 0(0 size) used buffers - 44/53 (recycle/alloc) - 8/94 (fetch/transfer)
+06-28 10:21:52.687   524  4307 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+06-28 10:21:52.876  1535  1535 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.safetynet.service.START xflg=0x4 pkg=com.google.android.gms }
+06-28 10:21:52.941   524 12329 D AidlBufferPool: bufferpool2 0xb4007d6842021168 : 8(65536 size) total buffers - 5(40960 size) used buffers - 218/226 (recycle/alloc) - 8/448 (fetch/transfer)
+06-28 10:21:52.941   528 12330 D AidlBufferPool: bufferpool2 0xb4007e78f0040758 : 4(18432 size) total buffers - 1(4608 size) used buffers - 221/225 (recycle/alloc) - 5/224 (fetch/transfer)
+06-28 10:21:53.705  2720  2720 I Finsky  : [2] SCH: job service start with id 9817.
+06-28 10:21:53.714  2720 11993 I Finsky  : [253] SCH: Satisfied jobs for 9817 are: 12-1
+06-28 10:21:53.717  2720 12338 I Finsky  : [263] SCH: Job 12-1 starting
+06-28 10:21:53.718  2720  2720 I Finsky  : [2] WM::SCH: Logging work start for 12-1
+06-28 10:21:53.735  2720  2720 I Finsky  : [2] [ContentSync] job started
+06-28 10:21:53.736   647  1803 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@a0cabd7 callingPack=com.taphn.jungle_runner
+06-28 10:21:53.737   647  1803 W AS.AudioService: Audio Settings Permission Denial: setMode() from pid=12025, uid=10230
+06-28 10:21:53.737   647  1803 W AS.AudioService: Missing permission for setMode()
+06-28 10:21:53.738   647  1803 W AS.AudioService: Audio Settings Permission Denial: setSpeakerphoneOn() from pid=12025, uid=10230
+06-28 10:21:53.756 12025 12346 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+06-28 10:21:53.756 12025 12346 I MediaCodec: Retry enabled for HDCP failure
+06-28 10:21:53.757 12025 12346 W n.jungle_runner: Failed to query component store for system resources: 6
+06-28 10:21:53.757 12025 12347 D CCodec  : allocate(c2.android.raw.decoder)
+06-28 10:21:53.762 12025 12347 I CCodec  : setting up 'default' as default (vendor) store
+06-28 10:21:53.765   528  1795 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb4007e7810009080) with descriptor: 'android.hardware.media.bufferpool2.IAccessor'
+06-28 10:21:53.765   524  4442 D AidlBufferPool: Destruction - bufferpool2 0xb4007d684201f7f8 cached: 0/0M, 0/0% in use; allocs: 53, 83% recycled; transfers: 94, 91% unfetched
+06-28 10:21:53.766 12025 12347 W n.jungle_runner: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:53.766 12025 12347 I CCodec  : Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+06-28 10:21:53.766 12025 12347 D CCodecConfig: read media type: audio/raw
+06-28 10:21:53.768 12025 12347 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+06-28 10:21:53.769 12025 12347 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+06-28 10:21:53.769 12025 12347 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+06-28 10:21:53.769 12025 12347 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+06-28 10:21:53.769 12025 12347 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+06-28 10:21:53.769 12025 12347 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+06-28 10:21:53.769 12025 12347 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+06-28 10:21:53.773 12025 12347 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+06-28 10:21:53.773 12025 12347 D CCodecConfig: c2 config diff is Dict {
+06-28 10:21:53.773 12025 12347 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+06-28 10:21:53.773 12025 12347 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 65536
+06-28 10:21:53.773 12025 12347 D CCodecConfig:   c2::u32 input.delay.value = 0
+06-28 10:21:53.773 12025 12347 D CCodecConfig:   string input.media-type.value = "audio/raw"
+06-28 10:21:53.773 12025 12347 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+06-28 10:21:53.773 12025 12347 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+06-28 10:21:53.773 12025 12347 D CCodecConfig:   string output.media-type.value = "audio/raw"
+06-28 10:21:53.773 12025 12347 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+06-28 10:21:53.773 12025 12347 D CCodecConfig:   c2::u32 raw.pcm-encoding.value = 0
+06-28 10:21:53.773 12025 12347 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+06-28 10:21:53.773 12025 12347 D CCodecConfig: }
+06-28 10:21:53.778 12025 12346 I MediaCodec: media_quality service unavailable, skipping updatePictureProfile
+06-28 10:21:53.778 12025 12347 D CCodec  : [c2.android.raw.decoder] buffers are bound to CCodec for this session
+06-28 10:21:53.778 12025 12347 D CCodecConfig: no c2 equivalents for durationUs
+06-28 10:21:53.778 12025 12347 D CCodecConfig: no c2 equivalents for track-id
+06-28 10:21:53.778 12025 12347 D CCodecConfig: no c2 equivalents for bits-per-sample
+06-28 10:21:53.778 12025 12347 D CCodecConfig: no c2 equivalents for flags
+06-28 10:21:53.778 12025 12347 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 1
+06-28 10:21:53.779 12025 12347 D CCodec  : encoding statistics level = 0
+06-28 10:21:53.779 12025 12347 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t bitrate = 64000
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t channel-count = 1
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t max-input-size = 65536
+06-28 10:21:53.779 12025 12347 D CCodec  :   string mime = "audio/raw"
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t pcm-encoding = 2
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t sample-rate = 44100
+06-28 10:21:53.779 12025 12347 D CCodec  : }
+06-28 10:21:53.779 12025 12347 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t channel-count = 1
+06-28 10:21:53.779 12025 12347 D CCodec  :   string mime = "audio/raw"
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t pcm-encoding = 2
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t sample-rate = 44100
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t channel-mask = 0
+06-28 10:21:53.779 12025 12347 D CCodec  :   int32_t android._config-pcm-encoding = 2
+06-28 10:21:53.779 12025 12347 D CCodec  : }
+06-28 10:21:53.779 12025 12347 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+06-28 10:21:53.780 12025 12347 E n.jungle_runner: Failed to query component interface for required system resources: 6
+06-28 10:21:53.781 12025 12347 D CCodecBufferChannel: [c2.android.raw.decoder#361] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+06-28 10:21:53.781 12025 12347 I CCodecBufferChannel: [c2.android.raw.decoder#361] Created output block pool with allocatorID 16 => poolID 68 - OK
+06-28 10:21:53.781 12025 12347 D CCodecBufferChannel: [c2.android.raw.decoder#361] Configured output block pool ids 68 => OK
+06-28 10:21:53.781   528   528 E Codec2-ComponentInterface: We have a failed config
+06-28 10:21:53.782   528 12348 D SimpleC2Component: Using output block pool with poolID 68 => got 68 - 0
+06-28 10:21:53.783   520   906 D MediaBufferGroup: creating MemoryDealer
+06-28 10:21:53.786   528   528 W mediaswcodec: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:53.786 12025 12347 W n.jungle_runner: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:53.787 12025 12347 D CCodecBufferChannel: [c2.android.raw.decoder#361] MediaCodec discarded an unknown buffer
+06-28 10:21:53.787 12025 12347 D CCodecBufferChannel: [c2.android.raw.decoder#361] MediaCodec discarded an unknown buffer
+06-28 10:21:53.787 12025 12347 D CCodecBufferChannel: [c2.android.raw.decoder#361] MediaCodec discarded an unknown buffer
+06-28 10:21:53.788 12025 12349 D CCodec  : hold CodecLooper(1) until release
+06-28 10:21:53.789   528   638 D AidlBufferPool: Destruction - bufferpool2 0xb4007e78f003d228 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+06-28 10:21:53.789   528   528 D AidlBufferPool: Destruction - bufferpool2 0xb4007e78f00409a8 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+06-28 10:21:53.796   470   513 D NativePermissionController: checkPermission: missing 1 for 10230
+06-28 10:21:53.796   470   513 D NativePermissionController: checkPermission: missing 3 for 10230
+06-28 10:21:53.796   470   513 D NativePermissionController: checkPermission: missing 5 for 10230
+06-28 10:21:53.797   470   513 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+06-28 10:21:53.797   470   513 I AF::AfPlaybackCommon: creating track with enforcement level 2 shouldHarden 1
+06-28 10:21:53.800   647  1803 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 51
+06-28 10:21:53.800   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:53.800   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:53.800   647   665 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 51
+06-28 10:21:53.803  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.threadnetwork' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.812  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.uprobestats' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.821  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.vibrator' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.833  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.uwb' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.833  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.bt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.835  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.widevine.nonupdatable' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.836  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.tzdata6' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.846  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.permission' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.853  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.gmssystem' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.865  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.wifi' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.868  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.contexthub' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.868  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.authsecret' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.871  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.apex.cts.shim' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.874  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.thermal' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.880  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.telephonycore' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.890  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.appsearch' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.890  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.media.swcodec' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.890  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.art' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.897  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.profiling' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.905  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.mediaprovider' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.912  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.uwb' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.913  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.virt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.914  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.neuralnetworks' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.914  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.crashrecovery' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.914  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.adbd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.915  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.resolv' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.920  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.i18n' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.922  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.dumpstate' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.922  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.configinfrastructure' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.922  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.media' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.923  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.conscrypt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.926  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.cas' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.932  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.neuralnetworks' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.933  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.webapp' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.934  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.runtime' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.934  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.ipsec' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.935  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.devicelock' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.940  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.power' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.941  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.ondevicepersonalization' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.946  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.sdkext' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.946  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.healthfitness' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.952  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.biometrics.fingerprint.virtual' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.953  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.adservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.954  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.tethering' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.958  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.extservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.963  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.nfcservices' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.971  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.os.statsd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.973  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.rebootescrow' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.975  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.cellbroadcast' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.978  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.npumanager' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.981  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.rkpd' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:53.995  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.scheduling' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:54.000  2720  2720 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.gatekeeper' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+06-28 10:21:54.004  2720  2720 I Finsky  : [2] App states replicator found 3 unowned apps
+06-28 10:21:54.007  2720  2876 I Finsky  : [53] Completed 0 account content syncs with 0 successful.
+06-28 10:21:54.007  2720  2720 I Finsky  : [2] [ContentSync] Installation state replication succeeded.
+06-28 10:21:54.007  2720  2720 I Finsky  : [2] SCH: jobFinished: 12-1. TimeElapsed: 290ms.
+06-28 10:21:54.008  2720  2720 I Finsky  : [2] WM::SCH: Logging work end for 12-1
+06-28 10:21:54.011   647  1782 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@3862e73 callingPack=com.taphn.jungle_runner
+06-28 10:21:54.011   647   665 W AS.AudioService: Audio Settings Permission Denial: setMode() from pid=12025, uid=10230
+06-28 10:21:54.011   647   665 W AS.AudioService: Missing permission for setMode()
+06-28 10:21:54.012   647   665 W AS.AudioService: Audio Settings Permission Denial: setSpeakerphoneOn() from pid=12025, uid=10230
+06-28 10:21:54.015   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.015   470  6086 D NativePermissionController: checkPermission: missing 1 for 10230
+06-28 10:21:54.015   470  6086 D NativePermissionController: checkPermission: missing 3 for 10230
+06-28 10:21:54.015   470  6086 D NativePermissionController: checkPermission: missing 5 for 10230
+06-28 10:21:54.015   470  6086 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+06-28 10:21:54.015   470  6086 I AF::AfPlaybackCommon: creating track with enforcement level 2 shouldHarden 1
+06-28 10:21:54.015   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.018   647  1804 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.018   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.018   647  1782 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 52
+06-28 10:21:54.018   647  1803 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 52
+06-28 10:21:54.020  2720  2886 I Finsky  : [54] SCH: Scheduling phonesky job Id: 1-1337, CT: 1782622194812, Constraints: [{ L: 43107690, D: 86307690, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+06-28 10:21:54.021  2720  2886 I Finsky  : [54] SCH: Scheduling phonesky job Id: 34-34, CT: 1782651323648, Constraints: [{ L: 79199844, D: 1375199844, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+06-28 10:21:54.021  2720  2886 I Finsky  : [54] SCH: Scheduling phonesky job Id: 34-35, CT: 1782651324179, Constraints: [{ L: 604800000, D: 2591999534, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+06-28 10:21:54.023  2720  2871 I Finsky  : [52] SCH: Scheduling 1 system job(s)
+06-28 10:21:54.023  2720  2871 I Finsky  : [52] SCH: Scheduling system job Id: 9822, L: 8788479, D: 51988479, C: false, I: false, N: 1
+06-28 10:21:54.025  2720 12338 I Finsky  : [263] SCH: job service finished with id 9817.
+06-28 10:21:54.225   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.226   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.278   647  1803 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@89c51a9 callingPack=com.taphn.jungle_runner
+06-28 10:21:54.279   647  1803 W AS.AudioService: Audio Settings Permission Denial: setMode() from pid=12025, uid=10230
+06-28 10:21:54.279   647  1803 W AS.AudioService: Missing permission for setMode()
+06-28 10:21:54.279   647  1803 W AS.AudioService: Audio Settings Permission Denial: setSpeakerphoneOn() from pid=12025, uid=10230
+06-28 10:21:54.281   647  1803 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 52
+06-28 10:21:54.281   647  1782 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.282   647  1782 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.282   647  1782 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 52
+06-28 10:21:54.478   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.478   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.563   647  1782 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@40b3ecf callingPack=com.taphn.jungle_runner
+06-28 10:21:54.564   647  1782 W AS.AudioService: Audio Settings Permission Denial: setMode() from pid=12025, uid=10230
+06-28 10:21:54.564   647  1782 W AS.AudioService: Missing permission for setMode()
+06-28 10:21:54.564   647  1782 W AS.AudioService: Audio Settings Permission Denial: setSpeakerphoneOn() from pid=12025, uid=10230
+06-28 10:21:54.566   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.566   647  1803 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 52
+06-28 10:21:54.566   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.567   647  1803 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 52
+06-28 10:21:54.767   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:21:54.784   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:54.784   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:57.773   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:21:58.227   524 12329 D AidlBufferPool: bufferpool2 0xb4007d6842021168 : 8(65536 size) total buffers - 5(40960 size) used buffers - 421/429 (recycle/alloc) - 16/854 (fetch/transfer)
+06-28 10:21:58.227   528 12330 D AidlBufferPool: bufferpool2 0xb4007e78f0040758 : 4(18432 size) total buffers - 1(4608 size) used buffers - 421/428 (recycle/alloc) - 8/427 (fetch/transfer)
+06-28 10:21:58.245  1063  1186 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+06-28 10:21:58.245  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+06-28 10:21:58.245  1063  1186 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+06-28 10:21:58.245  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+06-28 10:21:58.245  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-28 10:21:58.245  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1)
+06-28 10:21:58.245  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) lastNotifiedSignalStrength level: 0
+06-28 10:21:58.245  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) currSignalStrength level: 0
+06-28 10:21:58.606 12025 12025 I flutter : AudioManager: Stopped background music
+06-28 10:21:58.614   647  1803 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@eb97716 callingPack=com.taphn.jungle_runner
+06-28 10:21:58.614   524   899 D NuPlayerDriver: pause(0xb4007d69a201b090)
+06-28 10:21:58.615   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:58.615   647   665 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:58.619   647   665 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@a4b8ce1 callingPack=com.taphn.jungle_runner
+06-28 10:21:58.620   647   665 W AS.AudioService: Audio Settings Permission Denial: setMode() from pid=12025, uid=10230
+06-28 10:21:58.620   647   665 W AS.AudioService: Missing permission for setMode()
+06-28 10:21:58.620   647   665 W AS.AudioService: Audio Settings Permission Denial: setSpeakerphoneOn() from pid=12025, uid=10230
+06-28 10:21:58.626   524 12329 D CCodecBuffers: [c2.android.mp3.decoder#485:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+06-28 10:21:58.626   524 12329 D CCodecBuffers: [c2.android.mp3.decoder#485:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
+06-28 10:21:58.626   524 12329 D CCodecBuffers: [c2.android.mp3.decoder#485:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 2
+06-28 10:21:58.627   524 12328 D MediaCodec: keep callback message for reclaim
+06-28 10:21:58.628   524 12329 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-28 10:21:58.635 12025 12358 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+06-28 10:21:58.636 12025 12358 I MediaCodec: Retry enabled for HDCP failure
+06-28 10:21:58.637 12025 12358 W n.jungle_runner: Failed to query component store for system resources: 6
+06-28 10:21:58.639 12025 12359 D CCodec  : allocate(c2.android.raw.decoder)
+06-28 10:21:58.640 12025 12359 I CCodec  : setting up 'default' as default (vendor) store
+06-28 10:21:58.640   528  1795 D AidlBufferPool: bufferpool2 0xb4007e78f00412e8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/0 (recycle/alloc) - 0/0 (fetch/transfer)
+06-28 10:21:58.641 12025 12359 W n.jungle_runner: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:58.641 12025 12359 I CCodec  : Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+06-28 10:21:58.642 12025 12359 D CCodecConfig: read media type: audio/raw
+06-28 10:21:58.645 12025 12359 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+06-28 10:21:58.645 12025 12359 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+06-28 10:21:58.645 12025 12359 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+06-28 10:21:58.645 12025 12359 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+06-28 10:21:58.646 12025 12359 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+06-28 10:21:58.646 12025 12359 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+06-28 10:21:58.646 12025 12359 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+06-28 10:21:58.647 12025 12359 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+06-28 10:21:58.647 12025 12359 D CCodecConfig: c2 config diff is Dict {
+06-28 10:21:58.647 12025 12359 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+06-28 10:21:58.647 12025 12359 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 65536
+06-28 10:21:58.647 12025 12359 D CCodecConfig:   c2::u32 input.delay.value = 0
+06-28 10:21:58.647 12025 12359 D CCodecConfig:   string input.media-type.value = "audio/raw"
+06-28 10:21:58.647 12025 12359 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+06-28 10:21:58.647 12025 12359 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+06-28 10:21:58.647 12025 12359 D CCodecConfig:   string output.media-type.value = "audio/raw"
+06-28 10:21:58.647 12025 12359 D CCodecConfig:   c2::u32 raw.channel-count.value = 2
+06-28 10:21:58.647 12025 12359 D CCodecConfig:   c2::u32 raw.pcm-encoding.value = 0
+06-28 10:21:58.647 12025 12359 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+06-28 10:21:58.647 12025 12359 D CCodecConfig: }
+06-28 10:21:58.648 12025 12358 I MediaCodec: media_quality service unavailable, skipping updatePictureProfile
+06-28 10:21:58.648 12025 12359 D CCodec  : [c2.android.raw.decoder] buffers are bound to CCodec for this session
+06-28 10:21:58.648 12025 12359 D CCodecConfig: no c2 equivalents for durationUs
+06-28 10:21:58.648 12025 12359 D CCodecConfig: no c2 equivalents for track-id
+06-28 10:21:58.648 12025 12359 D CCodecConfig: no c2 equivalents for bits-per-sample
+06-28 10:21:58.648 12025 12359 D CCodecConfig: no c2 equivalents for flags
+06-28 10:21:58.648 12025 12359 D CCodecConfig: c2 config diff is   c2::u32 raw.channel-count.value = 1
+06-28 10:21:58.648 12025 12359 D CCodec  : encoding statistics level = 0
+06-28 10:21:58.648 12025 12359 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t bitrate = 64000
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t channel-count = 1
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t max-input-size = 65536
+06-28 10:21:58.648 12025 12359 D CCodec  :   string mime = "audio/raw"
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t pcm-encoding = 2
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t sample-rate = 44100
+06-28 10:21:58.648 12025 12359 D CCodec  : }
+06-28 10:21:58.648 12025 12359 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t android._codec-pcm-encoding = 2
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t channel-count = 1
+06-28 10:21:58.648 12025 12359 D CCodec  :   string mime = "audio/raw"
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t pcm-encoding = 2
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t sample-rate = 44100
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t channel-mask = 0
+06-28 10:21:58.648 12025 12359 D CCodec  :   int32_t android._config-pcm-encoding = 2
+06-28 10:21:58.648 12025 12359 D CCodec  : }
+06-28 10:21:58.648 12025 12359 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+06-28 10:21:58.649 12025 12359 E n.jungle_runner: Failed to query component interface for required system resources: 6
+06-28 10:21:58.649 12025 12359 D CCodecBufferChannel: [c2.android.raw.decoder#444] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+06-28 10:21:58.650 12025 12359 I CCodecBufferChannel: [c2.android.raw.decoder#444] Created output block pool with allocatorID 16 => poolID 70 - OK
+06-28 10:21:58.650 12025 12359 D CCodecBufferChannel: [c2.android.raw.decoder#444] Configured output block pool ids 70 => OK
+06-28 10:21:58.650   528   528 E Codec2-ComponentInterface: We have a failed config
+06-28 10:21:58.651   528 12361 D SimpleC2Component: Using output block pool with poolID 70 => got 70 - 0
+06-28 10:21:58.651   520   578 D MediaBufferGroup: creating MemoryDealer
+06-28 10:21:58.653   528   528 W mediaswcodec: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:58.653 12025 12359 W n.jungle_runner: AIBinder_linkToDeath is being called with a non-null cookie and no onUnlink callback set. Use AIBinder_DeathRecipient_setOnUnlinked to manage the lifetime of the cookie. This will become an abort.
+06-28 10:21:58.658 12025 12359 D CCodecBufferChannel: [c2.android.raw.decoder#444] MediaCodec discarded an unknown buffer
+06-28 10:21:58.658 12025 12359 D CCodecBufferChannel: [c2.android.raw.decoder#444] MediaCodec discarded an unknown buffer
+06-28 10:21:58.658 12025 12359 D CCodecBufferChannel: [c2.android.raw.decoder#444] MediaCodec discarded an unknown buffer
+06-28 10:21:58.659   647  1803 D ActivityManager: sync unfroze 3020 com.google.android.gms.unstable for 6
+06-28 10:21:58.661 12025 12362 D CCodec  : hold CodecLooper(1) until release
+06-28 10:21:58.662   528  1793 D AidlBufferPool: Destruction - bufferpool2 0xb4007e78f003d228 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+06-28 10:21:58.662   528  1795 D AidlBufferPool: Destruction - bufferpool2 0xb4007e78f00409a8 cached: 0/0M, 0/0% in use; allocs: 0, 0% recycled; transfers: 0, 0% unfetched
+06-28 10:21:58.666   647  1803 W ProcessStats: Tracking association SourceState{e5b1af9 com.google.android.gms/10227 BTop #5926} whose proc state 2 is better than process ProcessState{208320f com.google.android.gms.unstable/10227 pkg=com.google.android.gms} proc state 14 (28 skipped)
+06-28 10:21:58.667   470  6086 D NativePermissionController: checkPermission: missing 1 for 10230
+06-28 10:21:58.667   470  6086 D NativePermissionController: checkPermission: missing 3 for 10230
+06-28 10:21:58.667   470  6086 D NativePermissionController: checkPermission: missing 5 for 10230
+06-28 10:21:58.667   470  6086 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+06-28 10:21:58.667   470  6086 I AF::AfPlaybackCommon: creating track with enforcement level 2 shouldHarden 1
+06-28 10:21:58.669   647  1782 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:58.669   647  1782 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:58.670   647  1803 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 53
+06-28 10:21:58.670   647  1782 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 53
+06-28 10:21:58.673  1535  1542 W System  : A resource failed to call close. 
+06-28 10:21:58.673  1535  1542 W System  : A resource failed to call close. 
+06-28 10:21:58.685   647   665 D FileUtils: Rounded bytes from 3155017728 to 4000000000
+06-28 10:21:58.687  3020  5561 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+06-28 10:21:58.688  3020  5561 W libc    : Access denied finding property "service.adb.tls.port"
+06-28 10:21:58.683  3020  3020 W binder:3020_9: type=1400 audit(0.0:56): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=52 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+06-28 10:21:58.700  1218  2388 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-28 10:21:58.700  1218  2388 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+06-28 10:21:58.705  1535 12360 I GamesModuleInfoProvider: (REDACTED) Retrieved module info: %s
+06-28 10:21:58.719 12025 12025 I flutter : AudioManager: Stopped background music
+06-28 10:21:58.720   647  1803 I MediaFocusControl: abandonAudioFocus() from uid/pid 10230/12025 clientId=android.media.AudioManager@edad431xyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@eb97716 callingPack=com.taphn.jungle_runner
+06-28 10:21:58.722   524 12329 D CCodecBuffers: [c2.android.mp3.decoder#485:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 0
+06-28 10:21:58.722   524 12329 D CCodecBuffers: [c2.android.mp3.decoder#485:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 1
+06-28 10:21:58.722   524 12329 D CCodecBuffers: [c2.android.mp3.decoder#485:1D-Output.Impl[N]] Client returned a buffer it does not own according to our record: 2
+06-28 10:21:58.723   524 12328 D MediaCodec: keep callback message for reclaim
+06-28 10:21:58.723   524 12329 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+06-28 10:21:58.736  1535  1879 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+06-28 10:21:58.736  1535  1879 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@261133035@26.11.33 (260400-887465546):204)
+06-28 10:21:58.736  1535  1879 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@261133035@26.11.33 (260400-887465546):4)
+06-28 10:21:58.785 12025 12291 D AidlBufferPool: bufferpool2 0xb4007084fc10ce08 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+06-28 10:21:58.785 12025 12291 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+06-28 10:21:58.788  1535  1879 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+06-28 10:21:58.789  1535  1879 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@261133035@26.11.33 (260400-887465546):204)
+06-28 10:21:58.789  1535  1879 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@261133035@26.11.33 (260400-887465546):4)
+06-28 10:21:58.941   647  1804 E AppOps  : package com.google.android.play.games not found, can't check for attributionTag null
+06-28 10:21:58.943  1535 12360 I ScopedIdsTransformer: Data holder does not have a player id field. Doing nothing.
+06-28 10:21:58.949 12025 12025 I flutter : [PlayGames] Score submitted: 33
+06-28 10:21:59.148  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 10:21:59.149  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:59.150  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 10:21:59.150  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:59.151  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:59.152  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:59.153  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:59.153  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:59.154  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:59.155  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:59.155  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-28 10:21:59.156  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-MlkitBarcodeUi.optional_261133100400.apk has no usable artifacts
+06-28 10:21:59.156  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-28 10:21:59.156  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-28 10:21:59.156  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000015/dl-TfliteDynamiteDynamite.integ_260580502100400.apk has no usable artifacts
+06-28 10:21:59.156  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-28 10:21:59.157  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261133100400.apk has no usable artifacts
+06-28 10:21:59.158  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-PlayCloudSearch.optional_261133100000.apk has no usable artifacts
+06-28 10:21:59.159  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-TfliteDynamiteDynamite.integ_252130102100400.apk has no usable artifacts
+06-28 10:21:59.162  3776  3776 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/10FF5D5C646CC9E2F04BD9D73A072BD012EF1A7A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:59.162  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-Appsearch.optional_261133100400.apk has no usable artifacts
+06-28 10:21:59.163  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_260235100400.apk has no usable artifacts
+06-28 10:21:59.164  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-VisionOcr.optional_260235100000.apk has no usable artifacts
+06-28 10:21:59.164  3776  3776 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/B6402974DF4684369D814F4D7E0A178D1E5CD2F5/the.apk has no usable artifacts
+06-28 10:21:59.165  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261133100400.apk has no usable artifacts
+06-28 10:21:59.165  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261133100000.apk has no usable artifacts
+06-28 10:21:59.166  3776  3776 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/7C26F94942E0B3DC400FC8F3A2AF71B87FD5F04D/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:21:59.166   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:59.166  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+06-28 10:21:59.166   647  1803 E AppOps  : attributionTag  not declared in manifest of com.taphn.jungle_runner
+06-28 10:21:59.167  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000017/dl-Games.optional_261133100000.apk has no usable artifacts
+06-28 10:21:59.168  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_260235100000.apk has no usable artifacts
+06-28 10:21:59.253  1535  1535 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.safebrowsing.SafeBrowsingService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+06-28 10:21:59.299   470   551 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+06-28 10:21:59.688   528   626 D AidlBufferPoolAcc: evictor expired: 2, evicted: 0
+06-28 10:21:59.688   524  4307 D AidlBufferPoolAcc: evictor expired: 1, evicted: 0
+06-28 10:22:00.778   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:00.781   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 10:22:00.783   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 10:22:01.522  1535  1535 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ads.identifier.service.EVENT_ATTESTATION dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+06-28 10:22:02.171   432  4278 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 45764544
+06-28 10:22:02.171   432  4278 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+06-28 10:22:02.171   432 12283 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+06-28 10:22:02.171   432  4278 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: stopping PCM stream
+06-28 10:22:03.690   524  4307 D AidlBufferPool: bufferpool2 0xb4007d6842021168 : 9(73728 size) total buffers - 4(32768 size) used buffers - 477/486 (recycle/alloc) - 26/966 (fetch/transfer)
+06-28 10:22:03.690   524  4307 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+06-28 10:22:03.690   528   626 D AidlBufferPool: bufferpool2 0xb4007e78f0040758 : 4(18432 size) total buffers - 1(4608 size) used buffers - 475/483 (recycle/alloc) - 9/483 (fetch/transfer)
+06-28 10:22:03.690   528   626 D AidlBufferPoolAcc: evictor expired: 3, evicted: 1
+06-28 10:22:03.783   647   828 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-28 10:22:03.783   647   828 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-28 10:22:03.784   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:03.785  1636  2196 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[13662ff3-ad7b]>Handler" thread_id=63 ]
+06-28 10:22:03.785  1636  2002 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=57 ]
+06-28 10:22:03.786   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:03.786   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:03.786   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:03.786   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:03.786   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:03.786   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:03.786  2398  2687 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+06-28 10:22:03.788 12025 12291 D AidlBufferPool: bufferpool2 0xb4007084fc07ae68 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+06-28 10:22:03.788 12025 12291 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+06-28 10:22:03.788  1218  2388 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-28 10:22:03.788  1218  2388 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+06-28 10:22:03.792  1636  2196 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=63 ]
+06-28 10:22:04.675   647   748 D ActivityManager: freezing 1524 com.google.android.apps.wellbeing
+06-28 10:22:04.680   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+06-28 10:22:04.683   647   805 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+06-28 10:22:04.683   647   805 D InetDiagMessage: Destroyed live tcp sockets for uids={10160} in 3ms
+06-28 10:22:05.172   647   748 D ActivityManager: freezing 3792 com.android.keychain
+06-28 10:22:05.210   647   748 D ActivityManager: freezing 3605 com.android.settings
+06-28 10:22:05.211   647   748 D ActivityManager: freezing 3090 com.android.dynsystem:dynsystem
+06-28 10:22:05.212   647   748 D ActivityManager: freezing 3053 com.android.dynsystem
+06-28 10:22:06.798   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:06.805   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 10:22:06.830   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 10:22:08.250  1063  1186 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+06-28 10:22:08.250  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+06-28 10:22:08.250  1063  1186 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+06-28 10:22:08.251  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+06-28 10:22:08.251  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-28 10:22:08.251  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1)
+06-28 10:22:08.254  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) lastNotifiedSignalStrength level: 0
+06-28 10:22:08.254  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) currSignalStrength level: 0
+06-28 10:22:08.564 12025 12032 I n.jungle_runner: Background young concurrent mark compact GC freed 7818KB AllocSpace bytes, 12(768KB) LOS objects, 49% free, 8548KB/16MB, paused 5.410ms,6.119ms total 41.654ms
+06-28 10:22:09.429  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 10:22:09.432  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:09.438  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 10:22:09.448  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:09.451  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:09.455  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:09.457  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:09.459  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:09.461  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:09.465  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:09.466  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-28 10:22:09.468  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-MlkitBarcodeUi.optional_261133100400.apk has no usable artifacts
+06-28 10:22:09.471  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-28 10:22:09.472  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-28 10:22:09.473  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000015/dl-TfliteDynamiteDynamite.integ_260580502100400.apk has no usable artifacts
+06-28 10:22:09.473  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-28 10:22:09.475  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261133100400.apk has no usable artifacts
+06-28 10:22:09.479  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-PlayCloudSearch.optional_261133100000.apk has no usable artifacts
+06-28 10:22:09.481  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-TfliteDynamiteDynamite.integ_252130102100400.apk has no usable artifacts
+06-28 10:22:09.488  3776  3776 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/10FF5D5C646CC9E2F04BD9D73A072BD012EF1A7A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:09.492  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-Appsearch.optional_261133100400.apk has no usable artifacts
+06-28 10:22:09.496  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_260235100400.apk has no usable artifacts
+06-28 10:22:09.507  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-VisionOcr.optional_260235100000.apk has no usable artifacts
+06-28 10:22:09.532  3776  3784 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/B6402974DF4684369D814F4D7E0A178D1E5CD2F5/the.apk has no usable artifacts
+06-28 10:22:09.547  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261133100400.apk has no usable artifacts
+06-28 10:22:09.553  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261133100000.apk has no usable artifacts
+06-28 10:22:09.556  3776  3776 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/7C26F94942E0B3DC400FC8F3A2AF71B87FD5F04D/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:09.556  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+06-28 10:22:09.565  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000017/dl-Games.optional_261133100000.apk has no usable artifacts
+06-28 10:22:09.595  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_260235100000.apk has no usable artifacts
+06-28 10:22:09.808   647   828 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-28 10:22:09.808   647   828 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-28 10:22:09.814   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:09.817   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:09.817   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:09.817   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:09.817   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:09.821   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:09.821   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:09.824  1636  2196 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[13662ff3-ad7b]>Handler" thread_id=63 ]
+06-28 10:22:09.825  1636  2002 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=57 ]
+06-28 10:22:09.842  2398  2687 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+06-28 10:22:09.861  1636  2196 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=63 ]
+06-28 10:22:09.861  1218  2388 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-28 10:22:09.861  1218  2388 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+06-28 10:22:12.847   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:12.872   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 10:22:12.874   998  1163 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+06-28 10:22:13.767   647   748 D ActivityManager: freezing 3020 com.google.android.gms.unstable
+06-28 10:22:15.859   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:15.873   647   828 I AdbWifiNetworkMonitor: Wi-Fi network available
+06-28 10:22:15.904   647   828 I AdbWifiNetworkMonitor: Received the same Wi-Fi SSID. Ignoring.
+06-28 10:22:15.916  1218  2393 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-28 10:22:15.916  1218  2393 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+06-28 10:22:15.923   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:15.923   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:15.923   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:15.923   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:15.925  1636  2002 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=57 ]
+06-28 10:22:15.926  1636  2196 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[13662ff3-ad7b]>Handler" thread_id=63 ]
+06-28 10:22:15.932   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:15.932   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:15.932  2398  2687 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+06-28 10:22:15.933   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:15.933   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:15.933   647   805 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+06-28 10:22:15.956  1636  2196 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=63 ]
+06-28 10:22:17.251 12119 12206 E ashmem  : readlink(/proc/self/fd/77) failed: Operation not permitted
+06-28 10:22:18.292  1063  1186 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+06-28 10:22:18.292  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+06-28 10:22:18.315  1063  1186 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+06-28 10:22:18.315  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+06-28 10:22:18.316  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-28 10:22:18.316  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1)
+06-28 10:22:18.316  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) lastNotifiedSignalStrength level: 0
+06-28 10:22:18.316  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) currSignalStrength level: 0
+06-28 10:22:18.880   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:19.229  3776  3783 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 10:22:19.232  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:19.238  3776  3783 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 10:22:19.240  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:19.248  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:19.250  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:19.256  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:19.257  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:19.262  3776  3776 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:19.264  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:19.264  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-28 10:22:19.268  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-MlkitBarcodeUi.optional_261133100400.apk has no usable artifacts
+06-28 10:22:19.282  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-28 10:22:19.284  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-28 10:22:19.285  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000015/dl-TfliteDynamiteDynamite.integ_260580502100400.apk has no usable artifacts
+06-28 10:22:19.286  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-28 10:22:19.289  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261133100400.apk has no usable artifacts
+06-28 10:22:19.291  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-PlayCloudSearch.optional_261133100000.apk has no usable artifacts
+06-28 10:22:19.294  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-TfliteDynamiteDynamite.integ_252130102100400.apk has no usable artifacts
+06-28 10:22:19.297  3776  3783 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/10FF5D5C646CC9E2F04BD9D73A072BD012EF1A7A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:19.301  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-Appsearch.optional_261133100400.apk has no usable artifacts
+06-28 10:22:19.307  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_260235100400.apk has no usable artifacts
+06-28 10:22:19.314  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-VisionOcr.optional_260235100000.apk has no usable artifacts
+06-28 10:22:19.316  3776  3776 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/B6402974DF4684369D814F4D7E0A178D1E5CD2F5/the.apk has no usable artifacts
+06-28 10:22:19.321  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261133100400.apk has no usable artifacts
+06-28 10:22:19.323  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261133100000.apk has no usable artifacts
+06-28 10:22:19.330  3776  3776 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/7C26F94942E0B3DC400FC8F3A2AF71B87FD5F04D/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:19.330  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+06-28 10:22:19.334  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000017/dl-Games.optional_261133100000.apk has no usable artifacts
+06-28 10:22:19.336  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_260235100000.apk has no usable artifacts
+06-28 10:22:21.536  1535  1535 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ads.service.CACHE xflg=0x4 pkg=com.google.android.gms }
+06-28 10:22:21.887   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:24.901   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:27.533  1535  1535 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS xflg=0x4 pkg=com.google.android.gms }
+06-28 10:22:27.947   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:28.070   647  2062 I AppSearchIcing: icing-search-engine.cc:2487: Persisting data to disk with mode 3
+06-28 10:22:28.336  1063  1186 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+06-28 10:22:28.336  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+06-28 10:22:28.337  1063  1186 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+06-28 10:22:28.337  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+06-28 10:22:28.337  1063  1186 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+06-28 10:22:28.337  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1)
+06-28 10:22:28.337  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) lastNotifiedSignalStrength level: 0
+06-28 10:22:28.337  1063  1186 D SatelliteController: updateLastNotifiedCarrierRoamingNtnSignalStrengthAndNotify(1) currSignalStrength level: 0
+06-28 10:22:28.695   647  2062 I AppSearchIcing: icing-search-engine.cc:2502: PersistToDisk completed.
+06-28 10:22:30.050  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 10:22:30.056  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:30.064  3776  3784 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/oat/arm64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+06-28 10:22:30.087  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:30.093  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:30.145  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:30.148  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:30.187 12025 12032 I n.jungle_runner: Background young concurrent mark compact GC freed 8559KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 8581KB/16MB, paused 422us,7.039ms total 198.857ms
+06-28 10:22:30.193  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:30.200  3776  3784 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:30.202  3776  3783 I artd    : GetBestInfo: dm (/data/app/~~1VmbTRV-GXTYyiUj0aYEjg==/com.google.android.gms-RyXmtXrHqrOe1aHRqEex2Q==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:30.204  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+06-28 10:22:30.205  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-MlkitBarcodeUi.optional_261133100400.apk has no usable artifacts
+06-28 10:22:30.210  3776  3776 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+06-28 10:22:30.210  3776  4465 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+06-28 10:22:30.213  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000015/dl-TfliteDynamiteDynamite.integ_260580502100400.apk has no usable artifacts
+06-28 10:22:30.237  3776  4465 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-AdsFdrDynamite.integ_260480602100000.apk has no usable artifacts
+06-28 10:22:30.245  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-IdentityCredentialsPlatform.optional_261133100400.apk has no usable artifacts
+06-28 10:22:30.255  3776  4465 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-PlayCloudSearch.optional_261133100000.apk has no usable artifacts
+06-28 10:22:30.258  3776  3784 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000d/dl-TfliteDynamiteDynamite.integ_252130102100400.apk has no usable artifacts
+06-28 10:22:30.270  3776  3783 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/10FF5D5C646CC9E2F04BD9D73A072BD012EF1A7A/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:30.272  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-Appsearch.optional_261133100400.apk has no usable artifacts
+06-28 10:22:30.285  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitOcrCommon.optional_260235100400.apk has no usable artifacts
+06-28 10:22:30.289  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000008/dl-VisionOcr.optional_260235100000.apk has no usable artifacts
+06-28 10:22:30.297  3776  4465 I artd    : GetBestInfo: /data/user/0/com.google.android.gms/app_dg_cache/B6402974DF4684369D814F4D7E0A178D1E5CD2F5/the.apk has no usable artifacts
+06-28 10:22:30.303  3776  4465 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-MlkitOcrCommon.optional_261133100400.apk has no usable artifacts
+06-28 10:22:30.306  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-VisionOcr.optional_261133100000.apk has no usable artifacts
+06-28 10:22:30.308  3776  3784 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/7C26F94942E0B3DC400FC8F3A2AF71B87FD5F04D/oat/arm64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+06-28 10:22:30.308  3776  4465 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+06-28 10:22:30.315  3776  3783 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000017/dl-Games.optional_261133100000.apk has no usable artifacts
+06-28 10:22:30.317  3776  4465 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-PlayCloudSearch.optional_260235100000.apk has no usable artifacts
+06-28 10:22:30.957   647   799 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+06-28 10:22:31.809 12399 12399 W libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+06-28 10:22:31.810 12399 12399 W libbinder.BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+06-28 10:22:31.810 12399 12399 W libbinder.ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+06-28 10:22:31.821   474   583 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+06-28 10:22:31.821   474   583 W skia    : AGTM parsing failed flags.readFromStream(s) at 159

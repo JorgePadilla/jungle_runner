@@ -1,0 +1,9 @@
+06-28 04:00:12.024 12488 12525 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+06-28 04:00:12.166  1055  1423 E DatabaseUtils: Writing exception to parcel
+06-28 04:00:12.166  1055  1423 E DatabaseUtils: java.lang.SecurityException: No permission to access APN settings
+06-28 04:00:12.169  8223  8253 E RequestContextBuilder: java.lang.SecurityException: No permission to access APN settings
+06-28 04:00:12.169  8223  8253 E RequestContextBuilder: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3383)
+06-28 04:00:12.169  8223  8253 E RequestContextBuilder: 	at android.os.Parcel.createException(Parcel.java:3367)
+06-28 04:00:12.169  8223  8253 E RequestContextBuilder: 	at android.os.Parcel.readException(Parcel.java:3350)
+06-28 04:00:12.169  8223  8253 E RequestContextBuilder: 	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:225)
+06-28 04:00:12.169  8223  8253 E RequestContextBuilder: 	at android.database.DatabaseUtils.readExceptionFromParcel(DatabaseUtils.java:177)

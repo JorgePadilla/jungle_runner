@@ -1,0 +1,15 @@
+06-28 03:55:46.751 22684 22684 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+06-28 03:55:46.899   650   726 W WindowManager: Exception thrown during dispatchAppVisibility Window{6590526 u0 com.taphn.jungle_runner/com.taphn.jungle_runner.MainActivity EXITING}
+06-28 03:55:46.899   650   726 W WindowManager: android.os.DeadObjectException
+06-28 03:55:47.233 11438 11460 W dpdi    : java.io.FileNotFoundException: /proc/11438/dmabuf_rss: open failed: ENOENT (No such file or directory)
+06-28 03:55:47.233 11438 11460 W dpdi    : Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+06-28 03:55:48.522 12488 12524 W GLSUser : [AppCertManager] Exception while requesting key: 
+06-28 03:55:48.522 12488 12524 W GLSUser : java.util.concurrent.ExecutionException: cwpv: Parsing Exception
+06-28 03:55:48.522 12488 12524 W GLSUser : Caused by: cwpv: Parsing Exception
+06-28 03:55:48.621 18950 20491 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+06-28 03:55:48.621 18950 17478 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+06-28 03:55:48.630 18950 19884 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+06-28 03:55:48.684 18950 20491 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+06-28 03:55:48.685 18950 17478 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+06-28 03:55:48.686 18950 19884 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+06-28 03:55:53.491 12488 24523 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
